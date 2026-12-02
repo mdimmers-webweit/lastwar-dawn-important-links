@@ -27,9 +27,9 @@
     "VSLastDate": "2026-11-27",
     "VSWeekMode": "push",
     "VSWeekMin": "7.200.000",
-    "GameDate": "2026-11-28",
+    "GameDate": "2026-12-01",
     "VSWeekYear": "2026",
-    "VSWeekNumber": "48"
+    "VSWeekNumber": "49"
   },
   "members": [
     {
@@ -45,40 +45,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.4667832966761254,
+      "season_display": "46,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6191150,
+          "pct": 0.8138700284604413,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 12000,
+          "pct": 0.000306041909991238,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 12000,
+          "pct": 0.0036385566937163034,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 81407,
+          "pct": 0.009521718646413428,
           "weight": 0.3
         }
       },
-      "activity": 0.6,
-      "activity_display": "60,0%",
+      "activity": 0.6583741538366439,
+      "activity_display": "65,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DiViNE10",
@@ -142,40 +142,40 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.5031888966117427,
+      "season_display": "50,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5003940,
+          "pct": 0.6578029590971533,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 583776,
+          "pct": 0.17700850603591073,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 527960,
+          "pct": 0.06175250993846271,
           "weight": 0.3
         }
       },
-      "activity": 0.6002537576850004,
-      "activity_display": "60,0%",
+      "activity": 0.6713698714991103,
+      "activity_display": "67,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Icey786",
@@ -239,40 +239,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.5918117623988632,
+      "season_display": "59,2%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1311727,
+          "pct": 0.172435701093065,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 524833,
+          "pct": 0.15913621876943407,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 5972866,
+          "pct": 0.6986125218314001,
           "weight": 0.3
         }
       },
-      "activity": 0.6018527240729451,
-      "activity_display": "60,2%",
+      "activity": 0.7039868409125472,
+      "activity_display": "70,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "mandarin",
@@ -336,40 +336,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.66802327302054,
+      "season_display": "66,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7607050,
+          "pct": 1.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 243760,
+          "pct": 0.006216731331622015,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 243760,
+          "pct": 0.07391121497169051,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 4121100,
+          "pct": 0.4820218742090284,
           "weight": 0.3
         }
       },
-      "activity": 0.6012143014893623,
-      "activity_display": "60,1%",
+      "activity": 0.7300224470465513,
+      "activity_display": "73,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "GrummelGriesgram",
@@ -433,40 +433,40 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.4042445928649436,
+      "season_display": "40,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3047890,
+          "pct": 0.4006664870087616,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 169284,
+          "pct": 0.0043173332242463945,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 169284,
+          "pct": 0.0513291192782559,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 223689,
+          "pct": 0.026163643449550692,
           "weight": 0.3
         }
       },
-      "activity": 0.6,
-      "activity_display": "60,0%",
+      "activity": 0.6364856075027303,
+      "activity_display": "63,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "LaLaLanD",
@@ -530,40 +530,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.4671521282818366,
+      "season_display": "46,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6321970,
+          "pct": 0.8310672336845426,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 184030,
+          "pct": 0.004693407724640628,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 8549612,
+          "pct": 1.0,
           "weight": 0.3
         }
       },
-      "activity": 0.25139678283454475,
-      "activity_display": "25,1%",
+      "activity": 0.41490002773318757,
+      "activity_display": "41,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sosiskaa",
@@ -627,40 +627,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.4613555836268028,
+      "season_display": "46,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4597110,
+          "pct": 0.6043223062816729,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 6300,
+          "pct": 0.00016067200274539996,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 6300,
+          "pct": 0.0019102422642010594,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1136697,
+          "pct": 0.13295305096886267,
           "weight": 0.3
         }
       },
-      "activity": 0.6004030350625328,
-      "activity_display": "60,0%",
+      "activity": 0.6568774893319138,
+      "activity_display": "65,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gabi Vampira",
@@ -719,40 +719,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.4263082310152111,
+      "season_display": "42,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6310600,
+          "pct": 0.8295725675524678,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 68212,
+          "pct": 0.001739644230360194,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 68212,
+          "pct": 0.02068276909931471,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 7234139,
+          "pct": 0.8461365264295034,
           "weight": 0.3
         }
       },
-      "activity": 0.35434479663739277,
-      "activity_display": "35,4%",
+      "activity": 0.5035526774927166,
+      "activity_display": "50,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Banu89",
@@ -816,40 +816,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.4625597307760564,
+      "season_display": "46,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6183000,
+          "pct": 0.812798653880282,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.6008214808714398,
-      "activity_display": "60,1%",
+      "activity": 0.6577173866430597,
+      "activity_display": "65,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Königinnenreich",
@@ -913,40 +913,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1238067197302478,
+      "season_display": "12,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4457810,
+          "pct": 0.5860103456661913,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 188224,
+          "pct": 0.022015501990031827,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3433323519055867,
+      "activity_display": "34,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Juliani86",
@@ -1010,40 +1010,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.10033806911388872,
+      "season_display": "10,0%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3399230,
+          "pct": 0.44685259068890043,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 17340,
+          "pct": 0.00044223055993733895,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 17340,
+          "pct": 0.005257714422420058,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 265089,
+          "pct": 0.031005968457983823,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.33511832418986104,
+      "activity_display": "33,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Bazïinga",
@@ -1107,40 +1107,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.20533938099210927,
+      "season_display": "20,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7218270,
+          "pct": 0.9488921461013139,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 443467,
+          "pct": 0.0518698392394883,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3718687833472382,
+      "activity_display": "37,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DesertSniper",
@@ -1204,40 +1204,40 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.0485431115412739,
+      "season_display": "4,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1736400,
+          "pct": 0.22826194122557364,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 9780,
+          "pct": 0.000249424156642859,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 9780,
+          "pct": 0.0029654237053787875,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 55607,
+          "pct": 0.006504037844056549,
           "weight": 0.3
         }
       },
-      "activity": 0.4571552985739378,
-      "activity_display": "45,7%",
+      "activity": 0.47414538761338365,
+      "activity_display": "47,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Bruna Laïs",
@@ -1301,40 +1301,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.11294389426380962,
+      "season_display": "11,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4040030,
+          "pct": 0.5310902386601902,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 36480,
+          "pct": 0.0009303674063733635,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 36480,
+          "pct": 0.011061212348897563,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 91806,
+          "pct": 0.010738031152758745,
           "weight": 0.3
         }
       },
-      "activity": 0.30008233911309456,
-      "activity_display": "30,0%",
+      "activity": 0.33961270210542793,
+      "activity_display": "34,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Andressita MD",
@@ -1398,40 +1398,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.4705079619399317,
+      "season_display": "47,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6543030,
+          "pct": 0.8601271189225784,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 52000,
+          "pct": 0.0013261816099620315,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 52000,
+          "pct": 0.01576707900610398,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 8364005,
+          "pct": 0.9782905937719747,
           "weight": 0.3
         }
       },
-      "activity": 0.30182151656920825,
-      "activity_display": "30,2%",
+      "activity": 0.46649930324818434,
+      "activity_display": "46,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cmdr William T Riker",
@@ -1495,40 +1495,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.19509469103033078,
+      "season_display": "19,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5157450,
+          "pct": 0.6779829237352193,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 112990,
+          "pct": 0.034260043401917094,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1402709,
+          "pct": 0.16406697754237268,
           "weight": 0.3
         }
       },
-      "activity": 0.30092179423977905,
-      "activity_display": "30,1%",
+      "activity": 0.36920493610039484,
+      "activity_display": "36,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Eisen024",
@@ -1592,40 +1592,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.15870771701104205,
+      "season_display": "15,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4782410,
+          "pct": 0.6286812890673783,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 19300,
+          "pct": 0.0004922174052359079,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 19300,
+          "pct": 0.005852012015727055,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 886806,
+          "pct": 0.10372470703933699,
           "weight": 0.3
         }
       },
-      "activity": 0.40375253700890956,
-      "activity_display": "40,4%",
+      "activity": 0.45930023796277425,
+      "activity_display": "45,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "0 AÇOUGUEIRO",
@@ -1684,40 +1684,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.11605732214500068,
+      "season_display": "11,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4343020,
+          "pct": 0.5709203962114091,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 53385,
+          "pct": 0.006244143009062867,
           "weight": 0.3
         }
       },
-      "activity": 0.3000051765063287,
-      "activity_display": "30,0%",
+      "activity": 0.34062523925707894,
+      "activity_display": "34,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rico 2026",
@@ -1781,40 +1781,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.38707021921241963,
+      "season_display": "38,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 378886,
+          "pct": 0.11488318262128294,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1499182,
+          "pct": 0.1753508814201159,
           "weight": 0.3
         }
       },
-      "activity": 0.6842718935605476,
-      "activity_display": "68,4%",
+      "activity": 0.7147464702848946,
+      "activity_display": "71,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lana 67",
@@ -1878,40 +1878,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.16879358078682044,
+      "season_display": "16,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6330090,
+          "pct": 0.8321346645545908,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 24636,
+          "pct": 0.0006283040412120117,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 24636,
+          "pct": 0.007469956892199571,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3913718045065402,
-      "activity_display": "39,1%",
+      "activity": 0.4504495577819273,
+      "activity_display": "45,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Relapse94",
@@ -1975,40 +1975,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.16776102321699785,
+      "season_display": "16,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4702600,
+          "pct": 0.6181897056020402,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 82309,
+          "pct": 0.002099166964122401,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 82309,
+          "pct": 0.024957163575257936,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1032112,
+          "pct": 0.1207203321039598,
           "weight": 0.3
         }
       },
-      "activity": 0.3004179410253072,
-      "activity_display": "30,0%",
+      "activity": 0.35913429915125644,
+      "activity_display": "35,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Everton 123456",
@@ -2072,40 +2072,40 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.010756574189716166,
+      "season_display": "1,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 118251,
+          "pct": 0.035855247299053886,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.30003339489933656,
-      "activity_display": "30,0%",
+      "activity": 0.30379819586573725,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "damboddambod",
@@ -2169,40 +2169,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1564510736459205,
+      "season_display": "15,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5665160,
+          "pct": 0.7447249590840076,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 62293,
+          "pct": 0.0015886890582570159,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 62293,
+          "pct": 0.018888051010139142,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 43373,
+          "pct": 0.005073095714752903,
           "weight": 0.3
         }
       },
-      "activity": 0.36252601120197286,
-      "activity_display": "36,3%",
+      "activity": 0.4172838869780451,
+      "activity_display": "41,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ougat",
@@ -2266,40 +2266,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.18475885789209773,
+      "season_display": "18,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6298580,
+          "pct": 0.8279924543679876,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 192431,
+          "pct": 0.004907662565126994,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 192431,
+          "pct": 0.05834759192737683,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 19224,
+          "pct": 0.0022485230908724277,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.36466560026223416,
+      "activity_display": "36,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Megalocasiadon",
@@ -2358,40 +2358,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.10067698107754415,
+      "season_display": "10,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3630420,
+          "pct": 0.4772441353744224,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 26816,
+          "pct": 0.0006839016548604199,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 26816,
+          "pct": 0.008130961358224699,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 75581,
+          "pct": 0.008840284214067259,
           "weight": 0.3
         }
       },
-      "activity": 0.4341784789014076,
-      "activity_display": "43,4%",
+      "activity": 0.46941542227854804,
+      "activity_display": "46,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jazzcat78",
@@ -2455,40 +2455,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.22042272088992243,
+      "season_display": "22,0%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5621210,
+          "pct": 0.73894742377137,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 104188,
+          "pct": 0.0026571578765139255,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 104188,
+          "pct": 0.031591162067076184,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1784716,
+          "pct": 0.20874818646740928,
           "weight": 0.3
         }
       },
-      "activity": 0.37681737708446283,
-      "activity_display": "37,7%",
+      "activity": 0.4539653293959357,
+      "activity_display": "45,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Filippos4Paok",
@@ -2552,40 +2552,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.10863952784299948,
+      "season_display": "10,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4084830,
+          "pct": 0.5369795124259733,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 8694,
+          "pct": 0.00022172736378865194,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 8694,
+          "pct": 0.002636134324597462,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 11640,
+          "pct": 0.0013614652922261268,
           "weight": 0.3
         }
       },
-      "activity": 0.4142953150718306,
-      "activity_display": "41,4%",
+      "activity": 0.4523191498168804,
+      "activity_display": "45,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Dani Earth",
@@ -2649,40 +2649,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09663530865850667,
+      "season_display": "9,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3399610,
+          "pct": 0.44690254435030663,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 75520,
+          "pct": 0.001926023753544858,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 75520,
+          "pct": 0.02289865012578794,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.33382235803047733,
+      "activity_display": "33,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Itamar1130",
@@ -2746,40 +2746,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.15737618437423612,
+      "season_display": "15,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5694280,
+          "pct": 0.7485529870317665,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 9500,
+          "pct": 0.00024228317874306344,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 9500,
+          "pct": 0.002880524049192074,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 192451,
+          "pct": 0.022509910391255182,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3550816645309826,
+      "activity_display": "35,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Squatislav",
@@ -2843,40 +2843,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.34145268480246205,
+      "season_display": "34,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5277390,
+          "pct": 0.6937498767590591,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 39210316,
+          "pct": 1.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 10316,
+          "pct": 0.0031279459043647823,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 50281,
+          "pct": 0.005881085597802567,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.4195084396808617,
+      "activity_display": "42,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Alex000392",
@@ -2940,40 +2940,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.10506872589636287,
+      "season_display": "10,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3836470,
+          "pct": 0.5043308509869134,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 700,
+          "pct": 1.7852444749488883e-05,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 700,
+          "pct": 0.00021224914046678438,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 117851,
+          "pct": 0.013784368226300796,
           "weight": 0.3
         }
       },
-      "activity": 0.29452125,
-      "activity_display": "29,5%",
+      "activity": 0.33129530406372704,
+      "activity_display": "33,1%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Erdbeermarmelade",
@@ -3037,40 +3037,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13116384291636024,
+      "season_display": "13,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4956800,
+          "pct": 0.651606075942711,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 7710,
+          "pct": 0.00019663192716937042,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 7710,
+          "pct": 0.002337772675712725,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 2906,
+          "pct": 0.0003398984655677942,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.34590734502072606,
+      "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Optimus Bob",
@@ -3134,40 +3134,40 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13714888668647193,
+      "season_display": "13,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4525680,
+          "pct": 0.5949323325073451,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 43131,
+          "pct": 0.0010999911349860072,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 43131,
+          "pct": 0.013077882396389824,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 399525,
+          "pct": 0.04673019079696248,
           "weight": 0.3
         }
       },
-      "activity": 0.300283351860761,
-      "activity_display": "30,0%",
+      "activity": 0.3482854622010262,
+      "activity_display": "34,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lord Rembe",
@@ -3231,40 +3231,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.07653237954761628,
+      "season_display": "7,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2734410,
+          "pct": 0.35945734548872427,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 900,
+          "pct": 2.295314324934285e-05,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 900,
+          "pct": 0.00027289175202872276,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 129796,
+          "pct": 0.015181507652043158,
           "weight": 0.3
         }
       },
-      "activity": 0.30007147141911955,
-      "activity_display": "30,0%",
+      "activity": 0.32685780426078526,
+      "activity_display": "32,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Hassleham",
@@ -3328,40 +3328,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14340737935978584,
+      "season_display": "14,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5255730,
+          "pct": 0.6909025180589059,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 54410,
+          "pct": 0.0013876450268852716,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 54410,
+          "pct": 0.01649782247542534,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.300214909143241,
-      "activity_display": "30,0%",
+      "activity": 0.35040749191916604,
+      "activity_display": "35,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "JazzHandsThomas",
@@ -3425,40 +3425,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1325777879370935,
+      "season_display": "13,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4834640,
+          "pct": 0.6355472883706562,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 12897,
+          "pct": 0.00032891854276308305,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 12897,
+          "pct": 0.003910538806571598,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 120532,
+          "pct": 0.014097949708127106,
           "weight": 0.3
         }
       },
-      "activity": 0.41259096002516393,
-      "activity_display": "41,3%",
+      "activity": 0.45899318580314663,
+      "activity_display": "45,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Diniz Infaaaa",
@@ -3522,40 +3522,40 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1012270331944149,
+      "season_display": "10,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3799060,
+          "pct": 0.4994130444784772,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 13995,
+          "pct": 0.00035692137752728136,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 13995,
+          "pct": 0.004243466744046639,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3354294616180452,
+      "activity_display": "33,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Fred67290",
@@ -3619,40 +3619,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09438856424087422,
+      "season_display": "9,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3379640,
+          "pct": 0.44427734798640733,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 55710,
+          "pct": 0.01689199945057794,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 13266,
+          "pct": 0.0015516493613979207,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.33303599748430596,
+      "activity_display": "33,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AndreResende",
@@ -3716,40 +3716,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1283977668624018,
+      "season_display": "12,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4347760,
+          "pct": 0.5715435024089496,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 66645,
+          "pct": 0.001699680257613838,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 66645,
+          "pct": 0.02020763423772692,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 219065,
+          "pct": 0.02562280019257014,
           "weight": 0.3
         }
       },
-      "activity": 0.30014025065903954,
-      "activity_display": "30,0%",
+      "activity": 0.34507946906088016,
+      "activity_display": "34,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "chalako77",
@@ -3813,40 +3813,40 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14366377667023517,
+      "season_display": "14,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5187600,
+          "pct": 0.6819463523967898,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 51738,
+          "pct": 0.0013194996949272228,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 51738,
+          "pct": 0.01568763718495784,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 65670,
+          "pct": 0.007681050321347916,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3502823218345823,
+      "activity_display": "35,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ringwraiths",
@@ -3910,40 +3910,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.019388310748190984,
+      "season_display": "1,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 22000,
+          "pct": 0.0005610768349839364,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 22000,
+          "pct": 0.006670687271813223,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 492312,
+          "pct": 0.0575829639988341,
           "weight": 0.3
         }
       },
-      "activity": 0.3858096106329314,
-      "activity_display": "38,6%",
+      "activity": 0.39259551939479825,
+      "activity_display": "39,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Millanoo",
@@ -4007,40 +4007,40 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09164783160989065,
+      "season_display": "9,2%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3405030,
+          "pct": 0.4476150413103634,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 1000,
+          "pct": 2.5503492499269834e-05,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 1000,
+          "pct": 0.00030321305780969197,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 57817,
+          "pct": 0.006762529106584018,
           "weight": 0.3
         }
       },
-      "activity": 0.27727572309625154,
-      "activity_display": "27,7%",
+      "activity": 0.3093524641597133,
+      "activity_display": "30,9%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "AJ die Beste",
@@ -4104,40 +4104,40 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09717815648753916,
+      "season_display": "9,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3635280,
+          "pct": 0.47788301641240694,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 7800,
+          "pct": 0.00019892724149430473,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 7800,
+          "pct": 0.0023650618509155974,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 24288,
+          "pct": 0.0028408306716141037,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3340123547706387,
+      "activity_display": "33,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "73Katy",
@@ -4201,40 +4201,40 @@
       "events": "—",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.20322151334489122,
+      "season_display": "20,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7585840,
+          "pct": 0.9972117969515121,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 107701,
+          "pct": 0.012597179848629387,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.37112752967071194,
+      "activity_display": "37,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Random Attacks",
@@ -4293,8 +4293,8 @@
       "thp": 109400000,
       "thp_display": "109.400.000",
       "donations": 0,
-      "kills": "+20.000",
-      "kills_pct": 0.026246305832454082,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -4305,32 +4305,32 @@
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3001979543529139,
+      "activity": 0.3,
       "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
@@ -4366,9 +4366,9 @@
         "level": "10/10",
         "damage": "714M"
       },
-      "kills_abs": 782012,
-      "kills_delta": 20000,
-      "kills_trend": "up",
+      "kills_abs": 762012,
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 10433010,
       "vs_week_sum": 10433010,
@@ -4395,40 +4395,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.010016250451234346,
+      "season_display": "1,0%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 200000,
+          "pct": 0.02629140074010293,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 135596,
+          "pct": 0.015859901010712534,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.303505687657932,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "TheStarks",
@@ -4487,40 +4487,40 @@
       "events": "10/10",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09784670391583711,
+      "season_display": "9,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3719040,
+          "pct": 0.48889385504236205,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1936,
+          "pct": 0.0002264430245489503,
           "weight": 0.3
         }
       },
-      "activity": 0.47068375,
-      "activity_display": "47,1%",
+      "activity": 0.504930096370543,
+      "activity_display": "50,5%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Yuna",
@@ -4584,40 +4584,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13329003655338345,
+      "season_display": "13,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4605800,
+          "pct": 0.6054646676438304,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 78512,
+          "pct": 0.002002330203102673,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 78512,
+          "pct": 0.023805863594754534,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 132658,
+          "pct": 0.015516259685234839,
           "weight": 0.3
         }
       },
-      "activity": 0.2504278609853239,
-      "activity_display": "25,0%",
+      "activity": 0.2970793737790081,
+      "activity_display": "29,7%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "ReflexX",
@@ -4676,40 +4676,40 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09719724348447932,
+      "season_display": "9,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3628960,
+          "pct": 0.47705220814901966,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 18600,
+          "pct": 0.00047436496048641893,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 18600,
+          "pct": 0.005639762875260271,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3340190352195678,
+      "activity_display": "33,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ImpAugustus",
@@ -4768,40 +4768,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14490118992829232,
+      "season_display": "14,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5021900,
+          "pct": 0.6601639268836146,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 31863,
+          "pct": 0.0008126177815042348,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 31863,
+          "pct": 0.009661277660990215,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 279501,
+          "pct": 0.03269165898990504,
           "weight": 0.3
         }
       },
-      "activity": 0.3000564961723216,
-      "activity_display": "30,0%",
+      "activity": 0.35077191264722396,
+      "activity_display": "35,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gubalibre",
@@ -4860,40 +4860,40 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.02404937223897163,
+      "season_display": "2,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 801000,
+          "pct": 0.10529705996411223,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 85210,
+          "pct": 0.009966534153830607,
           "weight": 0.3
         }
       },
-      "activity": 0.30001703397206825,
-      "activity_display": "30,0%",
+      "activity": 0.30843431425570833,
+      "activity_display": "30,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Zettovic",
@@ -4952,40 +4952,40 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.054823193799261385,
+      "season_display": "5,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2076420,
+          "pct": 0.27295995162382264,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 6589,
+          "pct": 0.0007706782483228479,
           "weight": 0.3
         }
       },
-      "activity": 0.0,
-      "activity_display": "0,0%",
+      "activity": 0.019188117829741485,
+      "activity_display": "1,9%",
       "vs_flag": "",
       "ds_master": {
         "name": "Buckioio",
@@ -5044,40 +5044,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.18456012547351988,
+      "season_display": "18,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6810060,
+          "pct": 0.8952300826207268,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 57400,
+          "pct": 0.0014639004694580885,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 57400,
+          "pct": 0.01740442951827632,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3000529626871221,
-      "activity_display": "30,0%",
+      "activity": 0.36464900660285404,
+      "activity_display": "36,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xXxJoKeRxXx",
@@ -5136,40 +5136,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.44395356407504327,
+      "season_display": "44,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3977800,
+          "pct": 0.5229096693199072,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 54199,
+          "pct": 0.0013822637899679258,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 54199,
+          "pct": 0.016433844520227496,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 973659,
+          "pct": 0.11388341365666653,
           "weight": 0.3
         }
       },
-      "activity": 0.6340634377292117,
-      "activity_display": "63,4%",
+      "activity": 0.6844471851554768,
+      "activity_display": "68,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DUNGEON KEEPER",
@@ -5228,40 +5228,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1351268135236982,
+      "season_display": "13,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4937400,
+          "pct": 0.6490558100709211,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 53446,
+          "pct": 0.0013630596601159756,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 55440,
+          "pct": 0.016810131924969322,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3472943847332944,
+      "activity_display": "34,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tomatofake",
@@ -5320,40 +5320,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.06298539357647921,
+      "season_display": "6,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2341200,
+          "pct": 0.3077671370636449,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 13500,
+          "pct": 0.0003442971487401428,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 13500,
+          "pct": 0.004093376280430842,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 3850,
+          "pct": 0.0004503128329098443,
           "weight": 0.3
         }
       },
-      "activity": 0.27120249999999996,
-      "activity_display": "27,1%",
+      "activity": 0.2932473877517677,
+      "activity_display": "29,3%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Nakama Tskulaxo",
@@ -5412,40 +5412,40 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.10417757212059867,
+      "season_display": "10,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3962420,
+          "pct": 0.5208878606029933,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.28950916666666665,
-      "activity_display": "29,0%",
+      "activity": 0.32597131690887615,
+      "activity_display": "32,6%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "RubiA",
@@ -5504,40 +5504,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14292515720757532,
+      "season_display": "14,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5170540,
+          "pct": 0.6797036959136591,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 39313,
+          "pct": 0.001002618800623795,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 39313,
+          "pct": 0.01192021494167242,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 91419,
+          "pct": 0.010692765940723391,
           "weight": 0.3
         }
       },
-      "activity": 0.33038506431862136,
-      "activity_display": "33,0%",
+      "activity": 0.3804088693412727,
+      "activity_display": "38,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Draurg v2",
@@ -5596,40 +5596,40 @@
       "events": "",
       "ds": null,
       "cs": false,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1573069361694661,
+      "season_display": "15,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5790510,
+          "pct": 0.7612030944978672,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 34236,
+          "pct": 0.0008731375692050021,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 34236,
+          "pct": 0.010380802247172614,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 50655,
+          "pct": 0.005924830272999523,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.35505742765931314,
+      "activity_display": "35,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Southwest01",
@@ -5688,40 +5688,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.010843611551447608,
+      "season_display": "1,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 354000,
+          "pct": 0.046535779309982185,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 43787,
+          "pct": 0.005121518964837235,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.30379526404300666,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Xx RvE Xx",
@@ -5780,40 +5780,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.34913733560898597,
+      "season_display": "34,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 67940,
+          "pct": 0.0017327072804003926,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 67940,
+          "pct": 0.020600295147590472,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1214350,
+          "pct": 0.14203568536209596,
           "weight": 0.3
         }
       },
-      "activity": 0.6000017914868938,
-      "activity_display": "60,0%",
+      "activity": 0.6171998589500389,
+      "activity_display": "61,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "User1904",
@@ -5872,40 +5872,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.05358908017522432,
+      "season_display": "5,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 151991,
+          "pct": 0.04608565586955289,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1133205,
+          "pct": 0.13254461138119483,
           "weight": 0.3
         }
       },
-      "activity": 0.30086931654082155,
-      "activity_display": "30,1%",
+      "activity": 0.31962549460215006,
+      "activity_display": "32,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Outerspace Chase",
@@ -5964,40 +5964,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.2285300749483612,
+      "season_display": "22,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7288080,
+          "pct": 0.9580691595296469,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 159746,
+          "pct": 0.048437073132867055,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 637947,
+          "pct": 0.07461707034190558,
           "weight": 0.3
         }
       },
-      "activity": 0.33763317379092284,
-      "activity_display": "33,8%",
+      "activity": 0.4176187000228493,
+      "activity_display": "41,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "WT1110",
@@ -6056,40 +6056,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.11018663720672026,
+      "season_display": "11,0%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2772810,
+          "pct": 0.364505294430824,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 152592,
+          "pct": 0.0038916289274485826,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 152592,
+          "pct": 0.04626788691729652,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 644837,
+          "pct": 0.07542295486625591,
           "weight": 0.3
         }
       },
-      "activity": 0.3003868423964644,
-      "activity_display": "30,0%",
+      "activity": 0.3389521654188165,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Valério",
@@ -6148,40 +6148,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.005100531743579969,
+      "season_display": "0,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 194000,
+          "pct": 0.02550265871789984,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.30178518611025296,
+      "activity_display": "30,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "iamJazzyy",
@@ -6240,40 +6240,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.05862298788623711,
+      "season_display": "5,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2229740,
+          "pct": 0.29311493943118555,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.2880905,
-      "activity_display": "28,8%",
+      "activity": 0.30860854576018304,
+      "activity_display": "30,9%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Mr Xanor",
@@ -6332,40 +6332,40 @@
       "events": "",
       "ds": false,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13637605145712342,
+      "season_display": "13,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4877930,
+          "pct": 0.6412380620608514,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 231650,
+          "pct": 0.027094796816510502,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3477316180099932,
+      "activity_display": "34,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Noxnanni",
@@ -6414,7 +6414,7 @@
     {
       "role": "R1",
       "name": "CANONDA",
-      "active": true,
+      "active": false,
       "t1": "",
       "thp": null,
       "thp_display": "",
@@ -6424,40 +6424,40 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.05108419163802,
+      "season_display": "5,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1943000,
+          "pct": 0.25542095819009997,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.20103625,
-      "activity_display": "20,1%",
+      "activity": 0.218915717073307,
+      "activity_display": "21,9%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "CANONDA",
@@ -6516,40 +6516,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13349278711856397,
+      "season_display": "13,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5070370,
+          "pct": 0.6665356478529785,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 5291,
+          "pct": 0.0006188584932275289,
           "weight": 0.3
         }
       },
-      "activity": 0.48214285714285715,
-      "activity_display": "48,2%",
+      "activity": 0.5288653326343545,
+      "activity_display": "52,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jiintan",
@@ -6608,40 +6608,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.06726563593004982,
+      "season_display": "6,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 2472220,
+          "pct": 0.32499063368848635,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 23604,
+          "pct": 0.0006019844369527652,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 23604,
+          "pct": 0.007157041016539969,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3000701550226727,
-      "activity_display": "30,0%",
+      "activity": 0.3236131275981901,
+      "activity_display": "32,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lawima",
@@ -6700,40 +6700,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.4672114686500406,
+      "season_display": "46,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3816467,
+          "pct": 0.5017013165418921,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 298011,
+          "pct": 0.007600321303199903,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 3298011,
+          "pct": 1.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1862423,
+          "pct": 0.21783713693674053,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.4635240140275142,
+      "activity_display": "46,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "blubbb123",
@@ -6792,40 +6792,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.09440810542677294,
+      "season_display": "9,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3575010,
+          "pct": 0.4699601027993769,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 3592,
+          "pct": 9.160854505737725e-05,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 3592,
+          "pct": 0.0010891413036524136,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 2024,
+          "pct": 0.0002367358893011753,
           "weight": 0.3
         }
       },
-      "activity": 0.3000002375452235,
-      "activity_display": "30,0%",
+      "activity": 0.333043074444594,
+      "activity_display": "33,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "BlackHeiX",
@@ -6884,40 +6884,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.2063980211897359,
+      "season_display": "20,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7186800,
+          "pct": 0.9447551941948588,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 98396,
+          "pct": 0.002509441647958155,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 98396,
+          "pct": 0.02983495203624245,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 227836,
+          "pct": 0.026648694700999297,
           "weight": 0.3
         }
       },
-      "activity": 0.3464285714285714,
-      "activity_display": "34,6%",
+      "activity": 0.41866787884497897,
+      "activity_display": "41,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Munsoned",
@@ -6976,40 +6976,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14858399203033543,
+      "season_display": "14,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5331030,
+          "pct": 0.7008012304375546,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 35386,
+          "pct": 0.0009024665855791624,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 35386,
+          "pct": 0.01072949726365376,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 143189,
+          "pct": 0.016748011488708494,
           "weight": 0.3
         }
       },
-      "activity": 0.30010458918236205,
-      "activity_display": "30,0%",
+      "activity": 0.3521089863929795,
+      "activity_display": "35,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Masterzin",
@@ -7068,40 +7068,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13014769528549103,
+      "season_display": "13,0%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4686000,
+          "pct": 0.6160075193406117,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 1020,
+          "pct": 2.6013562349255232e-05,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 1020,
+          "pct": 0.0003092773189658858,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 195165,
+          "pct": 0.022827351697363576,
           "weight": 0.3
         }
       },
-      "activity": 0.44298394251790185,
-      "activity_display": "44,3%",
+      "activity": 0.4885356358678237,
+      "activity_display": "48,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rodrigo",
@@ -7160,40 +7160,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.013203541451679693,
+      "season_display": "1,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 502200,
+          "pct": 0.06601770725839846,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3046212395080879,
+      "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xJeeane",
@@ -7252,40 +7252,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.20750025034898145,
+      "season_display": "20,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6774510,
+          "pct": 0.8905567861391736,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 105987,
+          "pct": 0.002703038659520112,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 105987,
+          "pct": 0.03213664235807582,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 547383,
+          "pct": 0.06402430893939982,
           "weight": 0.3
         }
       },
-      "activity": 0.31083690853819823,
-      "activity_display": "31,1%",
+      "activity": 0.38346199616034177,
+      "activity_display": "38,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AnnoraX",
@@ -7344,40 +7344,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.2933497081762799,
+      "season_display": "29,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 7423600,
+          "pct": 0.9758842126711406,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 177596,
+          "pct": 0.053849426214770055,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 2337408,
+          "pct": 0.2733934592587359,
           "weight": 0.3
         }
       },
-      "activity": 0.4287272087494542,
-      "activity_display": "42,9%",
+      "activity": 0.5313996066111522,
+      "activity_display": "53,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "rePlay",
@@ -7436,40 +7436,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.104838848889656,
+      "season_display": "10,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3435000,
+          "pct": 0.4515548077112678,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 414026,
+          "pct": 0.0484262911580081,
           "weight": 0.3
         }
       },
-      "activity": 0.46435694815961037,
-      "activity_display": "46,4%",
+      "activity": 0.5010505452709899,
+      "activity_display": "50,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lover Of Manquaca",
@@ -7528,40 +7528,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.15698810510607986,
+      "season_display": "15,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5520010,
+          "pct": 0.7256439749968779,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 337975,
+          "pct": 0.03953103368901419,
           "weight": 0.3
         }
       },
-      "activity": 0.3001046485686679,
-      "activity_display": "30,0%",
+      "activity": 0.35505048535579586,
+      "activity_display": "35,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "SEKRETIK",
@@ -7620,40 +7620,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.13148108869046662,
+      "season_display": "13,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4443030,
+          "pct": 0.5840674111514976,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 40560,
+          "pct": 0.0010344216557703846,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 40560,
+          "pct": 0.012298321624761107,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 306966,
+          "pct": 0.035904085471948906,
           "weight": 0.3
         }
       },
-      "activity": 0.30010122395836253,
-      "activity_display": "30,0%",
+      "activity": 0.34611960500002587,
+      "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Baby Bax Baba Bax",
@@ -7712,40 +7712,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.011073311500721834,
+      "season_display": "1,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 421000,
+          "pct": 0.055343398557916666,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 132,
+          "pct": 1.543929712833752e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.25601562499999997,
-      "activity_display": "25,6%",
+      "activity": 0.25989128402525263,
+      "activity_display": "26,0%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Omori UG)>",
@@ -7804,40 +7804,40 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.017194576084027316,
+      "season_display": "1,7%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 654000,
+          "pct": 0.08597288042013658,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.30892857142857144,
-      "activity_display": "30,9%",
+      "activity": 0.31494667305798096,
+      "activity_display": "31,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MAJØR",
@@ -7896,40 +7896,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.04868906769725377,
+      "season_display": "4,9%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1809500,
+          "pct": 0.23787144819608128,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 14885,
+          "pct": 0.0003796194858516315,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 29606,
+          "pct": 0.003462847202890611,
           "weight": 0.3
         }
       },
-      "activity": 0.36964285714285716,
-      "activity_display": "37,0%",
+      "activity": 0.38668403083689595,
+      "activity_display": "38,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Kaizennnnnnnnnnnn",
@@ -7988,40 +7988,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.011372613853637827,
+      "season_display": "1,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 352000,
+          "pct": 0.04627286530258116,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 7700,
+          "pct": 0.00019637689224437772,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 7700,
+          "pct": 0.002334740545134628,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 39281,
+          "pct": 0.00459447750377444,
           "weight": 0.3
         }
       },
-      "activity": 0.3000353447497128,
-      "activity_display": "30,0%",
+      "activity": 0.30401575959848604,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "PunisherR93",
@@ -8080,40 +8080,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.3,
-      "season_display": "30,0%",
+      "season_activity": 0.5708996580019292,
+      "season_display": "57,1%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5842580,
+          "pct": 0.7680480606805529,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 457639,
+          "pct": 0.011671392803873347,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 57639,
+          "pct": 0.017476897439092837,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 3126670,
+          "pct": 0.36570899357772024,
           "weight": 0.3
         }
       },
-      "activity": 0.6010925892554733,
-      "activity_display": "60,1%",
+      "activity": 0.6959074695561485,
+      "activity_display": "69,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jacknnn2",
@@ -8172,40 +8172,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1335587896413012,
+      "season_display": "13,4%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4699330,
+          "pct": 0.6177598411999395,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 78772,
+          "pct": 0.0020089611111524836,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 78772,
+          "pct": 0.023884698989785055,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 69526,
+          "pct": 0.008132064940490867,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3467455763744554,
+      "activity_display": "34,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Griffeyga",
@@ -8264,40 +8264,40 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.14302155583316004,
+      "season_display": "14,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5436450,
+          "pct": 0.7146594277676629,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 17580,
+          "pct": 0.0004483513981371637,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.350057544541606,
+      "activity_display": "35,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jhonkarther",
@@ -8356,40 +8356,40 @@
       "events": "10/10",
       "ds": false,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.015877069429857893,
+      "season_display": "1,6%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 202200,
+          "pct": 0.026580606148244063,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 13528,
+          "pct": 0.004101866246049513,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 265904,
+          "pct": 0.03110129442131409,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.30555697430045026,
+      "activity_display": "30,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MarchH",
@@ -8453,40 +8453,40 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.03824753048254716,
+      "season_display": "3,8%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 794465,
+          "pct": 0.10443798844492938,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 180711,
+          "pct": 0.004608761633035551,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 180711,
+          "pct": 0.05479393488984725,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.30405740108765356,
-      "activity_display": "30,4%",
+      "activity": 0.3174440367565451,
+      "activity_display": "31,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Deaths Brother",
@@ -8545,40 +8545,40 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.1833269785420646,
+      "season_display": "18,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4676890,
+          "pct": 0.6148099460369,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 6000,
+          "pct": 0.0018192783468581517,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1704770,
+          "pct": 0.19939735276875722,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3641644424897226,
+      "activity_display": "36,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "СТРАННИК",
@@ -8637,40 +8637,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.0947737334285944,
+      "season_display": "9,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 3565610,
+          "pct": 0.46872440696459206,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 10710,
+          "pct": 0.00027314240466717995,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 10710,
+          "pct": 0.003247411849141801,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.20857142857142857,
-      "activity_display": "20,9%",
+      "activity": 0.2417422352714366,
+      "activity_display": "24,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Inlv1",
@@ -8729,40 +8729,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.12310652697467134,
+      "season_display": "12,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 4408470,
+          "pct": 0.5795242571036079,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 27503,
+          "pct": 0.0007014225542074183,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 27503,
+          "pct": 0.008339268728939957,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 129943,
+          "pct": 0.01519870141475426,
           "weight": 0.3
         }
       },
-      "activity": 0.40495916666666665,
-      "activity_display": "40,5%",
+      "activity": 0.4480464511078016,
+      "activity_display": "44,8%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Soster",
@@ -8821,40 +8821,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.2130937511931265,
+      "season_display": "21,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 5235200,
+          "pct": 0.6882037057729343,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 80992,
+          "pct": 0.0020655788645008626,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 80992,
+          "pct": 0.02455783197812257,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 1928580,
+          "pct": 0.22557514890734223,
           "weight": 0.3
         }
       },
-      "activity": 0.3214952523523505,
-      "activity_display": "32,1%",
+      "activity": 0.39607806526994477,
+      "activity_display": "39,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tiane",
@@ -8913,40 +8913,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.05497826178682791,
+      "season_display": "5,5%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 711600,
+          "pct": 0.09354480383328623,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 37600,
+          "pct": 0.0009589313179725458,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 37600,
+          "pct": 0.011400810973644418,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 930690,
+          "pct": 0.1088575715482761,
           "weight": 0.3
         }
       },
-      "activity": 0.30032304170852026,
-      "activity_display": "30,0%",
+      "activity": 0.31956543333391,
+      "activity_display": "32,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Matheus g",
@@ -9005,40 +9005,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.052059711158032776,
+      "season_display": "5,2%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1311680,
+          "pct": 0.17242952261389105,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 65335,
+          "pct": 0.0016662706824397946,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 65335,
+          "pct": 0.019810425131996226,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 321962,
+          "pct": 0.03765808319722579,
           "weight": 0.3
         }
       },
-      "activity": 0.060214919040958666,
-      "activity_display": "6,0%",
+      "activity": 0.3184358179462701,
+      "activity_display": "31,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ßKATERINA ß",
@@ -9076,104 +9076,12 @@
       "vs_week_sum": 14590510,
       "vs_days": {
         "2026-11-27": 14590510,
-        "2026-11-26": 0,
-        "2026-11-25": 0,
-        "2026-11-24": 0,
-        "2026-11-23": 0,
-        "2026-11-21": 0,
+        "2026-11-26": 11998500,
+        "2026-11-25": 15800450,
+        "2026-11-24": 12040350,
+        "2026-11-23": 17204688,
+        "2026-11-21": 20590200,
         "2026-11-20": 15185450
-      }
-    },
-    {
-      "role": "R3",
-      "name": "Clөu",
-      "active": true,
-      "t1": "",
-      "thp": null,
-      "thp_display": "",
-      "donations": 0,
-      "kills": "15.155.009",
-      "kills_pct": null,
-      "events": "",
-      "ds": null,
-      "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
-      "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
-          "weight": 0.2
-        },
-        "conquest": {
-          "label": "Conquest",
-          "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
-          "weight": 0.3
-        },
-        "defeat": {
-          "label": "Defeat",
-          "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
-          "weight": 0.3
-        }
-      },
-      "activity": 0.15,
-      "activity_display": "15,0%",
-      "vs_flag": "",
-      "ds_master": {
-        "name": "Clөu",
-        "role": "R3",
-        "thp": null,
-        "thp_display": "",
-        "preferred_team": "",
-        "preferred_slot": "",
-        "request": "",
-        "registered": null,
-        "registered_display": "",
-        "played": null,
-        "played_display": "",
-        "comment": ""
-      },
-      "cs_master": {
-        "name": "Clөu",
-        "role": "R3",
-        "thp": null,
-        "thp_display": "",
-        "preferred_team": "",
-        "preferred_slot": "",
-        "request": "",
-        "registered": null,
-        "registered_display": "",
-        "played": null,
-        "played_display": "",
-        "comment": ""
-      },
-      "kills_abs": 15155009,
-      "kills_delta": null,
-      "kills_trend": "unknown",
-      "kills_steep": null,
-      "vs_latest": 0,
-      "vs_week_sum": 0,
-      "vs_days": {
-        "2026-11-27": 0,
-        "2026-11-26": 0,
-        "2026-11-25": 0,
-        "2026-11-24": 0,
-        "2026-11-23": 0,
-        "2026-11-21": 0,
-        "2026-11-20": 0
       }
     },
     {
@@ -9189,40 +9097,40 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.05203132968636978,
+      "season_display": "5,2%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 1918710,
+          "pct": 0.2522278675702145,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 45192,
+          "pct": 0.005285853907756282,
           "weight": 0.3
         }
       },
-      "activity": 0.25506341566672774,
-      "activity_display": "25,5%",
+      "activity": 0.27327438105695717,
+      "activity_display": "27,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xxxJOCHARUIxxx",
@@ -9276,45 +9184,45 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "1.150.883",
-      "kills_pct": null,
+      "kills": "+2.411",
+      "kills_pct": 0.002099311084641158,
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.18293478795270565,
+      "season_display": "18,3%",
       "season_cats": {
         "support": {
           "label": "Mutual Assistance",
           "tab": "Season - Mutual Assistance",
-          "pts": null,
-          "pct": null,
+          "pts": 6026300,
+          "pct": 0.7921993414004115,
           "weight": 0.2
         },
         "cleanup": {
           "label": "Clean Up",
           "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": null,
+          "pts": 32238,
+          "pct": 0.000822181591191461,
           "weight": 0.2
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": null,
+          "pts": 32238,
+          "pct": 0.00977498255766885,
           "weight": 0.3
         },
         "defeat": {
           "label": "Defeat",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": null,
+          "pts": 609815,
+          "pct": 0.07132662862361473,
           "weight": 0.3
         }
       },
-      "activity": 0.19139111497723293,
-      "activity_display": "19,1%",
+      "activity": 0.36405103918069076,
+      "activity_display": "36,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "NocBerserk",
@@ -9345,15 +9253,107 @@
         "comment": ""
       },
       "kills_abs": 1150883,
-      "kills_delta": null,
-      "kills_trend": "unknown",
-      "kills_steep": null,
+      "kills_delta": 2411,
+      "kills_trend": "up",
+      "kills_steep": "flat",
       "vs_latest": 8750960,
       "vs_week_sum": 8750960,
       "vs_days": {
         "2026-11-27": 8750960,
         "2026-11-26": 8835423,
         "2026-11-25": 8169800,
+        "2026-11-24": 7887500,
+        "2026-11-23": 9252974,
+        "2026-11-21": 11709126,
+        "2026-11-20": 22070470
+      }
+    },
+    {
+      "role": "R3",
+      "name": "Clөu",
+      "active": true,
+      "t1": "",
+      "thp": null,
+      "thp_display": "",
+      "donations": 0,
+      "kills": "15.155.009",
+      "kills_pct": null,
+      "events": "",
+      "ds": null,
+      "cs": null,
+      "season_activity": 0.0,
+      "season_display": "0,0%",
+      "season_cats": {
+        "support": {
+          "label": "Mutual Assistance",
+          "tab": "Season - Mutual Assistance",
+          "pts": null,
+          "pct": 0.0,
+          "weight": 0.2
+        },
+        "cleanup": {
+          "label": "Clean Up",
+          "tab": "Season - Clean Up",
+          "pts": null,
+          "pct": 0.0,
+          "weight": 0.2
+        },
+        "conquest": {
+          "label": "Conquest",
+          "tab": "Season - Conquest",
+          "pts": null,
+          "pct": 0.0,
+          "weight": 0.3
+        },
+        "defeat": {
+          "label": "Defeat",
+          "tab": "Season - Defeat",
+          "pts": null,
+          "pct": 0.0,
+          "weight": 0.3
+        }
+      },
+      "activity": 0.15,
+      "activity_display": "15,0%",
+      "vs_flag": "",
+      "ds_master": {
+        "name": "Clөu",
+        "role": "R3",
+        "thp": null,
+        "thp_display": "",
+        "preferred_team": "",
+        "preferred_slot": "",
+        "request": "",
+        "registered": null,
+        "registered_display": "",
+        "played": null,
+        "played_display": "",
+        "comment": ""
+      },
+      "cs_master": {
+        "name": "Clөu",
+        "role": "R3",
+        "thp": null,
+        "thp_display": "",
+        "preferred_team": "",
+        "preferred_slot": "",
+        "request": "",
+        "registered": null,
+        "registered_display": "",
+        "played": null,
+        "played_display": "",
+        "comment": ""
+      },
+      "kills_abs": 15155009,
+      "kills_delta": null,
+      "kills_trend": "unknown",
+      "kills_steep": null,
+      "vs_latest": 0,
+      "vs_week_sum": 0,
+      "vs_days": {
+        "2026-11-27": 0,
+        "2026-11-26": 0,
+        "2026-11-25": 0,
         "2026-11-24": 0,
         "2026-11-23": 0,
         "2026-11-21": 0,
@@ -9363,8 +9363,8 @@
   ],
   "summary": {
     "members_total": 99,
-    "members_active": 99,
-    "activity_avg": 0.3433,
+    "members_active": 98,
+    "activity_avg": 0.3938,
     "vs_ok": 87,
     "vs_other": 0,
     "vs_below_quota": 10,
@@ -9869,14 +9869,14 @@
         {
           "name": "ßKATERINA ß",
           "latest": 14590510,
-          "weekly_avg": 2918102,
+          "weekly_avg": 14326900,
           "values": {
             "2026-11-27": 14590510,
-            "2026-11-26": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-23": 0,
-            "2026-11-21": 0,
+            "2026-11-26": 11998500,
+            "2026-11-25": 15800450,
+            "2026-11-24": 12040350,
+            "2026-11-23": 17204688,
+            "2026-11-21": 20590200,
             "2026-11-20": 15185450
           }
         },
@@ -10471,15 +10471,15 @@
         {
           "name": "NocBerserk",
           "latest": 8750960,
-          "weekly_avg": 5151237,
+          "weekly_avg": 8579331,
           "values": {
             "2026-11-27": 8750960,
             "2026-11-26": 8835423,
             "2026-11-25": 8169800,
-            "2026-11-24": 0,
-            "2026-11-23": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0
+            "2026-11-24": 7887500,
+            "2026-11-23": 9252974,
+            "2026-11-21": 11709126,
+            "2026-11-20": 22070470
           }
         },
         {
@@ -10782,51 +10782,51 @@
       "days": [
         {
           "date": "2026-11-23",
-          "dawn": 1497528562,
-          "opponent": 693681471,
-          "delta": 803847091,
+          "dawn": 1523986224,
+          "opponent": 667223809,
+          "delta": 856762415,
           "result": "Win",
-          "necessary": 693681472,
-          "unnecessary": 803847091,
+          "necessary": 667223810,
+          "unnecessary": 856762415,
           "shortfall": 0,
-          "dawn_count": 95,
-          "opp_count": 54
+          "dawn_count": 97,
+          "opp_count": 52
         },
         {
           "date": "2026-11-24",
-          "dawn": 995878461,
-          "opponent": 389794568,
-          "delta": 606083893,
+          "dawn": 1015806311,
+          "opponent": 369866718,
+          "delta": 645939593,
           "result": "Win",
-          "necessary": 389794569,
-          "unnecessary": 606083893,
+          "necessary": 369866719,
+          "unnecessary": 645939593,
           "shortfall": 0,
-          "dawn_count": 94,
-          "opp_count": 50
+          "dawn_count": 96,
+          "opp_count": 48
         },
         {
           "date": "2026-11-25",
-          "dawn": 1224524183,
-          "opponent": 411587956,
-          "delta": 812936227,
+          "dawn": 1240324633,
+          "opponent": 395787506,
+          "delta": 844537127,
           "result": "Win",
-          "necessary": 411587957,
-          "unnecessary": 812936227,
+          "necessary": 395787507,
+          "unnecessary": 844537127,
           "shortfall": 0,
-          "dawn_count": 96,
-          "opp_count": 46
+          "dawn_count": 97,
+          "opp_count": 45
         },
         {
           "date": "2026-11-26",
-          "dawn": 1669064142,
-          "opponent": 1375102107,
-          "delta": 293962035,
+          "dawn": 1681062642,
+          "opponent": 1363103607,
+          "delta": 317959035,
           "result": "Win",
-          "necessary": 1375102108,
-          "unnecessary": 293962035,
+          "necessary": 1363103608,
+          "unnecessary": 317959035,
           "shortfall": 0,
-          "dawn_count": 95,
-          "opp_count": 46
+          "dawn_count": 96,
+          "opp_count": 45
         },
         {
           "date": "2026-11-27",
@@ -11131,6 +11131,20 @@
           }
         },
         {
+          "name": "Sandboxman",
+          "necessary": 41244785,
+          "unnecessary": 38944901,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 14977876,
+            "46.350": 7256350,
+            "46.351": 7724450,
+            "46.352": 39798000,
+            "46.353": 10433010,
+            "": null
+          }
+        },
+        {
           "name": "jhonkarther",
           "necessary": 55699105,
           "unnecessary": 37738921,
@@ -11313,6 +11327,20 @@
           }
         },
         {
+          "name": "ßKATERINA ß",
+          "necessary": 40798500,
+          "unnecessary": 30835998,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 17204688,
+            "46.350": 12040350,
+            "46.351": 15800450,
+            "46.352": 11998500,
+            "46.353": 14590510,
+            "": null
+          }
+        },
+        {
           "name": "Dani Earth",
           "necessary": 43829000,
           "unnecessary": 30651273,
@@ -11351,6 +11379,20 @@
             "46.351": 6542550,
             "46.352": 14859841,
             "46.353": 33593460,
+            "": null
+          }
+        },
+        {
+          "name": "Icey786",
+          "necessary": 38628500,
+          "unnecessary": 28884886,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 8668126,
+            "46.350": 7777550,
+            "46.351": 15171400,
+            "46.352": 9828500,
+            "46.353": 26067810,
             "": null
           }
         },
@@ -11411,16 +11453,16 @@
           }
         },
         {
-          "name": "Icey786",
-          "necessary": 40096626,
-          "unnecessary": 27416760,
+          "name": "DiViNE10",
+          "necessary": 36425000,
+          "unnecessary": 25753419,
           "verdict": "Unnecessary",
           "daily_scores": {
-            "46.349": 8668126,
-            "46.350": 7777550,
-            "46.351": 15171400,
-            "46.352": 9828500,
-            "46.353": 26067810,
+            "46.349": 7758249,
+            "46.350": 8266900,
+            "46.351": 24219400,
+            "46.352": 7625000,
+            "46.353": 14308870,
             "": null
           }
         },
@@ -11435,20 +11477,6 @@
             "46.351": 20809550,
             "46.352": 28824803,
             "46.353": 8419630,
-            "": null
-          }
-        },
-        {
-          "name": "DiViNE10",
-          "necessary": 36983249,
-          "unnecessary": 25195170,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 7758249,
-            "46.350": 8266900,
-            "46.351": 24219400,
-            "46.352": 7625000,
-            "46.353": 14308870,
             "": null
           }
         },
@@ -11481,23 +11509,9 @@
           }
         },
         {
-          "name": "0 AÇOUGUEIRO",
-          "necessary": 44728537,
-          "unnecessary": 23850240,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 7293312,
-            "46.350": 12966000,
-            "46.351": 22625700,
-            "46.352": 15835225,
-            "46.353": 9858540,
-            "": null
-          }
-        },
-        {
           "name": "Banu89",
-          "necessary": 39202294,
-          "unnecessary": 23545820,
+          "necessary": 38552500,
+          "unnecessary": 24195614,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7849794,
@@ -11505,6 +11519,20 @@
             "46.351": 11265600,
             "46.352": 9752500,
             "46.353": 22685320,
+            "": null
+          }
+        },
+        {
+          "name": "0 AÇOUGUEIRO",
+          "necessary": 44635225,
+          "unnecessary": 23943552,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 7293312,
+            "46.350": 12966000,
+            "46.351": 22625700,
+            "46.352": 15835225,
+            "46.353": 9858540,
             "": null
           }
         },
@@ -11622,8 +11650,8 @@
         },
         {
           "name": "RubiA",
-          "necessary": 41813010,
-          "unnecessary": 19434970,
+          "necessary": 41327622,
+          "unnecessary": 19920358,
           "verdict": "Needed more + Unnecessary",
           "daily_scores": {
             "46.349": 7685388,
@@ -11649,6 +11677,20 @@
           }
         },
         {
+          "name": "Masterzin",
+          "necessary": 46884500,
+          "unnecessary": 19337835,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 8897515,
+            "46.350": 9390700,
+            "46.351": 16012600,
+            "46.352": 18084500,
+            "46.353": 13837020,
+            "": null
+          }
+        },
+        {
           "name": "Random Attacks",
           "necessary": 37183755,
           "unnecessary": 19246349,
@@ -11663,16 +11705,16 @@
           }
         },
         {
-          "name": "Masterzin",
-          "necessary": 48582015,
-          "unnecessary": 17640320,
+          "name": "Lord Rembe",
+          "necessary": 38793620,
+          "unnecessary": 17211238,
           "verdict": "Unnecessary",
           "daily_scores": {
-            "46.349": 8897515,
-            "46.350": 9390700,
-            "46.351": 16012600,
-            "46.352": 18084500,
-            "46.353": 13837020,
+            "46.349": 7573788,
+            "46.350": 7295850,
+            "46.351": 7201700,
+            "46.352": 9993620,
+            "46.353": 23939900,
             "": null
           }
         },
@@ -11705,16 +11747,16 @@
           }
         },
         {
-          "name": "Lord Rembe",
-          "necessary": 39167408,
-          "unnecessary": 16837450,
+          "name": "User1904",
+          "necessary": 51324151,
+          "unnecessary": 16259046,
           "verdict": "Unnecessary",
           "daily_scores": {
-            "46.349": 7573788,
-            "46.350": 7295850,
-            "46.351": 7201700,
-            "46.352": 9993620,
-            "46.353": 23939900,
+            "46.349": 9096686,
+            "46.350": 12332650,
+            "46.351": 8218050,
+            "46.352": 22524151,
+            "46.353": 15411660,
             "": null
           }
         },
@@ -11747,23 +11789,9 @@
           }
         },
         {
-          "name": "User1904",
-          "necessary": 52550728,
-          "unnecessary": 15032469,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 9096686,
-            "46.350": 12332650,
-            "46.351": 8218050,
-            "46.352": 22524151,
-            "46.353": 15411660,
-            "": null
-          }
-        },
-        {
           "name": "Hassleham",
-          "necessary": 39515721,
-          "unnecessary": 14992750,
+          "necessary": 39054500,
+          "unnecessary": 15453971,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7661221,
@@ -11771,20 +11799,6 @@
             "46.351": 7810950,
             "46.352": 10254500,
             "46.353": 21390300,
-            "": null
-          }
-        },
-        {
-          "name": "Sandboxman",
-          "necessary": 65241785,
-          "unnecessary": 14947901,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 14977876,
-            "46.350": 7256350,
-            "46.351": 7724450,
-            "46.352": 39798000,
-            "46.353": 10433010,
             "": null
           }
         },
@@ -11817,6 +11831,20 @@
           }
         },
         {
+          "name": "iamJazzyy",
+          "necessary": 39943500,
+          "unnecessary": 13455262,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 8053862,
+            "46.350": 13414150,
+            "46.351": 10368850,
+            "46.352": 11143500,
+            "46.353": 10418400,
+            "": null
+          }
+        },
+        {
           "name": "JazzHandsThomas",
           "necessary": 36983500,
           "unnecessary": 13426963,
@@ -11831,23 +11859,9 @@
           }
         },
         {
-          "name": "iamJazzyy",
-          "necessary": 40797362,
-          "unnecessary": 12601400,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 8053862,
-            "46.350": 13414150,
-            "46.351": 10368850,
-            "46.352": 11143500,
-            "46.353": 10418400,
-            "": null
-          }
-        },
-        {
           "name": "chalako77",
-          "necessary": 46654641,
-          "unnecessary": 12597420,
+          "necessary": 45857544,
+          "unnecessary": 13394517,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7997097,
@@ -11855,6 +11869,20 @@
             "46.351": 16324650,
             "46.352": 17057544,
             "46.353": 9968270,
+            "": null
+          }
+        },
+        {
+          "name": "СТРАННИК",
+          "necessary": 37993500,
+          "unnecessary": 12673370,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 8179450,
+            "46.350": 7504300,
+            "46.351": 9452850,
+            "46.352": 9193500,
+            "46.353": 16336770,
             "": null
           }
         },
@@ -11915,16 +11943,16 @@
           }
         },
         {
-          "name": "СТРАННИК",
-          "necessary": 38972950,
-          "unnecessary": 11693920,
-          "verdict": "Unnecessary",
+          "name": "Soster",
+          "necessary": 32612100,
+          "unnecessary": 11226128,
+          "verdict": "Needed more + Unnecessary",
           "daily_scores": {
-            "46.349": 8179450,
-            "46.350": 7504300,
-            "46.351": 9452850,
-            "46.352": 9193500,
-            "46.353": 16336770,
+            "46.349": 8562028,
+            "46.350": 4151550,
+            "46.351": 17064100,
+            "46.352": 7717000,
+            "46.353": 6343550,
             "": null
           }
         },
@@ -11957,16 +11985,16 @@
           }
         },
         {
-          "name": "Soster",
-          "necessary": 33974128,
-          "unnecessary": 9864100,
-          "verdict": "Needed more + Unnecessary",
+          "name": "Millanoo",
+          "necessary": 37288650,
+          "unnecessary": 9676492,
+          "verdict": "Unnecessary",
           "daily_scores": {
-            "46.349": 8562028,
-            "46.350": 4151550,
-            "46.351": 17064100,
-            "46.352": 7717000,
-            "46.353": 6343550,
+            "46.349": 9010422,
+            "46.350": 8693000,
+            "46.351": 12985850,
+            "46.352": 8488650,
+            "46.353": 7787220,
             "": null
           }
         },
@@ -11981,34 +12009,6 @@
             "46.351": 9570000,
             "46.352": 8520000,
             "46.353": 7345170,
-            "": null
-          }
-        },
-        {
-          "name": "Millanoo",
-          "necessary": 39099072,
-          "unnecessary": 7866070,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 9010422,
-            "46.350": 8693000,
-            "46.351": 12985850,
-            "46.352": 8488650,
-            "46.353": 7787220,
-            "": null
-          }
-        },
-        {
-          "name": "ßKATERINA ß",
-          "necessary": 7200000,
-          "unnecessary": 7390510,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": null,
-            "46.350": null,
-            "46.351": null,
-            "46.352": null,
-            "46.353": 14590510,
             "": null
           }
         },
@@ -12041,9 +12041,23 @@
           }
         },
         {
+          "name": "NocBerserk",
+          "necessary": 37635423,
+          "unnecessary": 5261234,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 9252974,
+            "46.350": 7887500,
+            "46.351": 8169800,
+            "46.352": 8835423,
+            "46.353": 8750960,
+            "": null
+          }
+        },
+        {
           "name": "Tomatofake",
-          "necessary": 36121017,
-          "unnecessary": 5057550,
+          "necessary": 36003135,
+          "unnecessary": 5175432,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7317882,
@@ -12070,8 +12084,8 @@
         },
         {
           "name": "Juliani86",
-          "necessary": 36622201,
-          "unnecessary": 4641650,
+          "necessary": 36551906,
+          "unnecessary": 4711945,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7270295,
@@ -12097,6 +12111,34 @@
           }
         },
         {
+          "name": "Lover Of Manquaca",
+          "necessary": 36335000,
+          "unnecessary": 3874336,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 8656516,
+            "46.350": 7205850,
+            "46.351": 8128950,
+            "46.352": 7535000,
+            "46.353": 8683020,
+            "": null
+          }
+        },
+        {
+          "name": "Jiintan",
+          "necessary": 39398500,
+          "unnecessary": 3170335,
+          "verdict": "Unnecessary",
+          "daily_scores": {
+            "46.349": 7974055,
+            "46.350": 7862100,
+            "46.351": 7994700,
+            "46.352": 10598500,
+            "46.353": 8139480,
+            "": null
+          }
+        },
+        {
           "name": "Omori UG)>",
           "necessary": 47187562,
           "unnecessary": 2726650,
@@ -12111,44 +12153,16 @@
           }
         },
         {
-          "name": "NocBerserk",
-          "necessary": 23235423,
-          "unnecessary": 2520760,
-          "verdict": "Unnecessary",
+          "name": "Nakama Tskulaxo",
+          "necessary": 33150524,
+          "unnecessary": 2190449,
+          "verdict": "Needed more + Unnecessary",
           "daily_scores": {
-            "46.349": null,
-            "46.350": null,
-            "46.351": 8169800,
-            "46.352": 8835423,
-            "46.353": 8750960,
-            "": null
-          }
-        },
-        {
-          "name": "Lover Of Manquaca",
-          "necessary": 37791516,
-          "unnecessary": 2417820,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 8656516,
-            "46.350": 7205850,
-            "46.351": 8128950,
-            "46.352": 7535000,
-            "46.353": 8683020,
-            "": null
-          }
-        },
-        {
-          "name": "Jiintan",
-          "necessary": 40172555,
-          "unnecessary": 2396280,
-          "verdict": "Unnecessary",
-          "daily_scores": {
-            "46.349": 7974055,
-            "46.350": 7862100,
-            "46.351": 7994700,
-            "46.352": 10598500,
-            "46.353": 8139480,
+            "46.349": 7797099,
+            "46.350": 7957250,
+            "46.351": 8036100,
+            "46.352": 7806224,
+            "46.353": 3744300,
             "": null
           }
         },
@@ -12167,23 +12181,9 @@
           }
         },
         {
-          "name": "Nakama Tskulaxo",
-          "necessary": 33747623,
-          "unnecessary": 1593350,
-          "verdict": "Needed more + Unnecessary",
-          "daily_scores": {
-            "46.349": 7797099,
-            "46.350": 7957250,
-            "46.351": 8036100,
-            "46.352": 7806224,
-            "46.353": 3744300,
-            "": null
-          }
-        },
-        {
           "name": "Fred67290",
-          "necessary": 38827290,
-          "unnecessary": 1353980,
+          "necessary": 38438781,
+          "unnecessary": 1742489,
           "verdict": "Unnecessary",
           "daily_scores": {
             "46.349": 7588509,
@@ -12196,8 +12196,8 @@
         },
         {
           "name": "CANONDA",
-          "necessary": 24538725,
-          "unnecessary": 922150,
+          "necessary": 24124350,
+          "unnecessary": 1336525,
           "verdict": "Needed more + Unnecessary",
           "daily_scores": {
             "46.349": 7614375,
@@ -12408,7 +12408,7 @@
           }
         },
         {
-          "name": "Clone",
+          "name": "ClønE",
           "latest": 62856324,
           "weekly_avg": 9861670,
           "values": {
@@ -12441,18 +12441,6 @@
             "2026-11-25": null,
             "2026-11-24": null,
             "2026-11-23": 60097406
-          }
-        },
-        {
-          "name": "❤ Katarina ❤",
-          "latest": 57043988,
-          "weekly_avg": null,
-          "values": {
-            "2026-11-27": null,
-            "2026-11-26": 11998500,
-            "2026-11-25": 15800450,
-            "2026-11-24": 12040350,
-            "2026-11-23": 17204688
           }
         },
         {
@@ -12849,18 +12837,6 @@
             "2026-11-25": 3864800,
             "2026-11-24": 3663525,
             "2026-11-23": 933500
-          }
-        },
-        {
-          "name": "NocB",
-          "latest": 17140474,
-          "weekly_avg": null,
-          "values": {
-            "2026-11-27": null,
-            "2026-11-26": null,
-            "2026-11-25": null,
-            "2026-11-24": 7887500,
-            "2026-11-23": 9252974
           }
         },
         {
@@ -14059,7 +14035,7 @@
           "values": {
             "2026-KW43": 2281321,
             "2026-KW44": 2307839,
-            "2026-KW45": 2580370,
+            "2026-KW45": 2380370,
             "2026-KW46": 2381190,
             "2026-KW47": 2382355,
             "2026-KW48": 2392922
@@ -14379,7 +14355,7 @@
             "2026-KW43": 1312599,
             "2026-KW44": 1312653,
             "2026-KW45": 1312653,
-            "2026-KW46": 1526033,
+            "2026-KW46": 1312653,
             "2026-KW47": 1312653,
             "2026-KW48": 1312653
           }
@@ -14465,10 +14441,10 @@
           "name": "NocBerserk",
           "values": {
             "2026-KW43": null,
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
+            "2026-KW44": 1092309,
+            "2026-KW45": 1094969,
+            "2026-KW46": 1094969,
+            "2026-KW47": 1148472,
             "2026-KW48": 1150883
           }
         },
@@ -14546,7 +14522,7 @@
             "2026-KW45": 760695,
             "2026-KW46": 762012,
             "2026-KW47": 762012,
-            "2026-KW48": 782012
+            "2026-KW48": 762012
           }
         },
         {
@@ -15042,6 +15018,21 @@
           }
         },
         {
+          "name": "TheStarks",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 0
+          }
+        },
+        {
           "name": "blubbb123",
           "latest": 0,
           "weekly_avg": 0,
@@ -15057,7 +15048,7 @@
           }
         },
         {
-          "name": "TheStarks",
+          "name": "AJ die Beste",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15087,21 +15078,6 @@
           }
         },
         {
-          "name": "AJ die Beste",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
-          }
-        },
-        {
           "name": "GrummelGriesgram",
           "latest": 0,
           "weekly_avg": 0,
@@ -15112,21 +15088,6 @@
             "2026-11-24": 0,
             "2026-11-22": 0,
             "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
-          }
-        },
-        {
-          "name": "Optimus Bob",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 2900,
             "2026-11-20": 0,
             "2026-11-19": 0
           }
@@ -15147,7 +15108,7 @@
           }
         },
         {
-          "name": "Mr Xanor",
+          "name": "Optimus Bob",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15156,7 +15117,7 @@
             "2026-11-25": 0,
             "2026-11-24": 0,
             "2026-11-22": 0,
-            "2026-11-21": 0,
+            "2026-11-21": 2900,
             "2026-11-20": 0,
             "2026-11-19": 0
           }
@@ -15177,7 +15138,22 @@
           }
         },
         {
-          "name": "BlackHeiX",
+          "name": "Mr Xanor",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 0
+          }
+        },
+        {
+          "name": "Zettovic",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15207,7 +15183,7 @@
           }
         },
         {
-          "name": "Zettovic",
+          "name": "BlackHeiX",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15327,21 +15303,6 @@
           }
         },
         {
-          "name": "Outerspace Chase",
-          "latest": 0,
-          "weekly_avg": 800,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 2350,
-            "2026-11-25": 850,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 3300,
-            "2026-11-20": 0,
-            "2026-11-19": 2850
-          }
-        },
-        {
           "name": "Lana 67",
           "latest": 2350,
           "weekly_avg": 962,
@@ -15354,6 +15315,21 @@
             "2026-11-21": 1700,
             "2026-11-20": 950,
             "2026-11-19": 850
+          }
+        },
+        {
+          "name": "Outerspace Chase",
+          "latest": 0,
+          "weekly_avg": 800,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 2350,
+            "2026-11-25": 850,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 3300,
+            "2026-11-20": 0,
+            "2026-11-19": 2850
           }
         },
         {
@@ -15372,21 +15348,6 @@
           }
         },
         {
-          "name": "Gubalibre",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
-          }
-        },
-        {
           "name": "Lawima",
           "latest": 0,
           "weekly_avg": 0,
@@ -15402,18 +15363,18 @@
           }
         },
         {
-          "name": "mandarin",
+          "name": "Gubalibre",
           "latest": 0,
-          "weekly_avg": 938,
+          "weekly_avg": 0,
           "values": {
             "2026-11-28": 0,
             "2026-11-27": 0,
-            "2026-11-25": 2250,
-            "2026-11-24": 1500,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
             "2026-11-22": 0,
-            "2026-11-21": 2300,
-            "2026-11-20": 1200,
-            "2026-11-19": 2100
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 0
           }
         },
         {
@@ -15432,18 +15393,18 @@
           }
         },
         {
-          "name": "Filippos4Paok",
-          "latest": 2150,
-          "weekly_avg": 538,
+          "name": "mandarin",
+          "latest": 0,
+          "weekly_avg": 938,
           "values": {
-            "2026-11-28": 2150,
+            "2026-11-28": 0,
             "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
+            "2026-11-25": 2250,
+            "2026-11-24": 1500,
             "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
+            "2026-11-21": 2300,
+            "2026-11-20": 1200,
+            "2026-11-19": 2100
           }
         },
         {
@@ -15458,6 +15419,21 @@
             "2026-11-22": 0,
             "2026-11-21": 0,
             "2026-11-20": 2300,
+            "2026-11-19": 0
+          }
+        },
+        {
+          "name": "Filippos4Paok",
+          "latest": 2150,
+          "weekly_avg": 538,
+          "values": {
+            "2026-11-28": 2150,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
             "2026-11-19": 0
           }
         },
@@ -15477,21 +15453,6 @@
           }
         },
         {
-          "name": "DesertSniper",
-          "latest": 0,
-          "weekly_avg": 500,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 2000,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 950
-          }
-        },
-        {
           "name": "Erdbeermarmelade",
           "latest": 0,
           "weekly_avg": 1062,
@@ -15504,6 +15465,21 @@
             "2026-11-21": 1800,
             "2026-11-20": 0,
             "2026-11-19": 850
+          }
+        },
+        {
+          "name": "DesertSniper",
+          "latest": 0,
+          "weekly_avg": 500,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 2000,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 950
           }
         },
         {
@@ -15537,36 +15513,6 @@
           }
         },
         {
-          "name": "User1904",
-          "latest": 0,
-          "weekly_avg": 450,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 1800,
-            "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
-          }
-        },
-        {
-          "name": "Alex000392",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 1800,
-            "2026-11-20": 1200,
-            "2026-11-19": 800
-          }
-        },
-        {
           "name": "Königinnenreich",
           "latest": 0,
           "weekly_avg": 0,
@@ -15590,6 +15536,36 @@
             "2026-11-27": 0,
             "2026-11-25": 1800,
             "2026-11-24": 1850,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 0
+          }
+        },
+        {
+          "name": "Alex000392",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 1800,
+            "2026-11-20": 1200,
+            "2026-11-19": 800
+          }
+        },
+        {
+          "name": "User1904",
+          "latest": 0,
+          "weekly_avg": 450,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 1800,
             "2026-11-22": 0,
             "2026-11-21": 0,
             "2026-11-20": 0,
@@ -15792,21 +15768,6 @@
           }
         },
         {
-          "name": "Megalocasiadon",
-          "latest": 0,
-          "weekly_avg": 262,
-          "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 1050,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
-            "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
-          }
-        },
-        {
           "name": "Nakama Tskulaxo",
           "latest": 0,
           "weekly_avg": 0,
@@ -15818,6 +15779,21 @@
             "2026-11-22": 0,
             "2026-11-21": 0,
             "2026-11-20": 1050,
+            "2026-11-19": 0
+          }
+        },
+        {
+          "name": "Megalocasiadon",
+          "latest": 0,
+          "weekly_avg": 262,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 1050,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
             "2026-11-19": 0
           }
         },
@@ -15834,6 +15810,21 @@
             "2026-11-21": 1050,
             "2026-11-20": 850,
             "2026-11-19": 1100
+          }
+        },
+        {
+          "name": "NocBerserk",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-11-28": 0,
+            "2026-11-27": 0,
+            "2026-11-25": 0,
+            "2026-11-24": 0,
+            "2026-11-22": 0,
+            "2026-11-21": 0,
+            "2026-11-20": 0,
+            "2026-11-19": 1000
           }
         },
         {
@@ -16077,21 +16068,6 @@
           }
         },
         {
-          "name": "MAJØR",
-          "latest": 250,
-          "weekly_avg": 862,
-          "values": {
-            "2026-11-28": 250,
-            "2026-11-27": 550,
-            "2026-11-25": 1700,
-            "2026-11-24": 950,
-            "2026-11-22": 1650,
-            "2026-11-21": 0,
-            "2026-11-20": 2350,
-            "2026-11-19": 600
-          }
-        },
-        {
           "name": "СТРАННИК",
           "latest": 0,
           "weekly_avg": 0,
@@ -16107,22 +16083,22 @@
           }
         },
         {
-          "name": "Hassleham",
-          "latest": 0,
-          "weekly_avg": 0,
+          "name": "MAJØR",
+          "latest": 250,
+          "weekly_avg": 862,
           "values": {
-            "2026-11-28": 0,
-            "2026-11-27": 0,
-            "2026-11-25": 0,
-            "2026-11-24": 0,
-            "2026-11-22": 0,
+            "2026-11-28": 250,
+            "2026-11-27": 550,
+            "2026-11-25": 1700,
+            "2026-11-24": 950,
+            "2026-11-22": 1650,
             "2026-11-21": 0,
-            "2026-11-20": 0,
-            "2026-11-19": 0
+            "2026-11-20": 2350,
+            "2026-11-19": 600
           }
         },
         {
-          "name": "NocBerserk",
+          "name": "Hassleham",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -16148,13 +16124,13 @@
     },
     "ocr_issues_summary": {
       "by_status": {
-        "NO MATCH": 235,
-        "SIM": 191,
-        "ALIAS": 87,
-        "MATCH": 128
+        "NO MATCH": 341,
+        "SIM": 405,
+        "ALIAS": 100,
+        "MATCH": 130
       },
-      "no_match": 235,
-      "rows": 641
+      "no_match": 341,
+      "rows": 976
     },
     "ds_master": {
       "columns": [
@@ -17458,7 +17434,7 @@
           "comment": ""
         },
         {
-          "name": "Clone",
+          "name": "ClønE",
           "role": "R3",
           "thp": null,
           "thp_display": "",
@@ -17724,7 +17700,7 @@
           "comment": ""
         },
         {
-          "name": "NocB",
+          "name": "NocBerserk",
           "role": "R3",
           "thp": null,
           "thp_display": "",
@@ -19181,7 +19157,7 @@
           "comment": ""
         },
         {
-          "name": "Clone",
+          "name": "ClønE",
           "role": "R3",
           "thp": null,
           "thp_display": "",
@@ -19447,7 +19423,7 @@
           "comment": "S"
         },
         {
-          "name": "NocB",
+          "name": "NocBerserk",
           "role": "R3",
           "thp": null,
           "thp_display": "",
@@ -20109,11 +20085,11 @@
       ]
     }
   },
-  "generated_at": "2026-11-28T04:57:41Z",
-  "stand_berlin": "28.11.2026, 05:57",
+  "generated_at": "2026-12-02T00:01:36Z",
+  "stand_berlin": "02.12.2026, 01:01",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-11-28T04:57:41",
+  "snapshot": "2026-12-02T00:01:36",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20371,37 +20347,170 @@
       "source": "archive"
     },
     {
-      "date": "2026-11-28",
-      "avg": 0.3433,
-      "n": 99,
+      "date": "2026-12-01",
+      "avg": 0.3956,
+      "n": 98,
       "source": "live"
     }
   ],
   "presence": {
-    "as_of": "2026-11-28T05:57:46+01:00",
+    "as_of": "2026-12-02T01:01:41+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-11-28",
-      "sampled": 67,
+      "sampled": 66,
       "offline": [
         {
+          "name": "0 AÇOUGUEIRO",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "AnnoraX",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Bruna Laïs",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Buckioio",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "chalako77",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "damboddambod",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Dani Earth",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "DesertSniper",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Draurg v2",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Erdbeermarmelade",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
           "name": "Gubalibre",
-          "hours_offline": 10.0
+          "hours_offline": 18.0
         },
         {
           "name": "iamJazzyy",
-          "hours_offline": 10.0
+          "hours_offline": 18.0
         },
         {
-          "name": "СТРАННИК",
+          "name": "Lord Rembe",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Masterzin",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Omori UG)>",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Ougat",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "rePlay",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Ringwraiths",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Sosiskaa",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Southwest01",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Tomatofake",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Valério",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Zettovic",
+          "hours_offline": 18.0,
+          "inferred": true
+        },
+        {
+          "name": "Andressita MD",
+          "hours_offline": 12.0
+        },
+        {
+          "name": "xJeeane",
+          "hours_offline": 11.0
+        },
+        {
+          "name": "AndreResende",
           "hours_offline": 9.0
         },
         {
-          "name": "Eisen024",
+          "name": "RubiA",
+          "hours_offline": 9.0
+        },
+        {
+          "name": "Yuna",
+          "hours_offline": 9.0
+        },
+        {
+          "name": "Jazzcat78",
+          "hours_offline": 8.0
+        },
+        {
+          "name": "Lover Of Manquaca",
+          "hours_offline": 8.0
+        },
+        {
+          "name": "Rodrigo",
+          "hours_offline": 8.0
+        },
+        {
+          "name": "Xx RvE Xx",
           "hours_offline": 8.0
         }
       ],
-      "offline_count": 4
+      "offline_count": 32
     },
     "gifts": {
       "date": "2026-11-28",
@@ -20502,9 +20611,6 @@
         },
         {
           "name": "Buckioio"
-        },
-        {
-          "name": "CANONDA"
         },
         {
           "name": "chalako77"
@@ -20723,124 +20829,16 @@
           "name": "СТРАННИК"
         }
       ],
-      "no_gift_count": 85
+      "no_gift_count": 84
     },
     "absences": {
       "threshold_hours": 8,
-      "iso_week": "2026-W48",
-      "snapshots": 7,
-      "per_member": [
-        {
-          "name": "CANONDA",
-          "count": 5
-        },
-        {
-          "name": "Buckioio",
-          "count": 4
-        },
-        {
-          "name": "Gubalibre",
-          "count": 4
-        },
-        {
-          "name": "ImpAugustus",
-          "count": 4
-        },
-        {
-          "name": "СТРАННИК",
-          "count": 4
-        },
-        {
-          "name": "Fred67290",
-          "count": 3
-        },
-        {
-          "name": "iamJazzyy",
-          "count": 3
-        },
-        {
-          "name": "TheStarks",
-          "count": 3
-        },
-        {
-          "name": "Xx RvE Xx",
-          "count": 3
-        },
-        {
-          "name": "ßKATERINA ß",
-          "count": 3
-        },
-        {
-          "name": "Eisen024",
-          "count": 2
-        },
-        {
-          "name": "Jazzcat78",
-          "count": 2
-        },
-        {
-          "name": "Lawima",
-          "count": 2
-        },
-        {
-          "name": "Mr Xanor",
-          "count": 2
-        },
-        {
-          "name": "Optimus Bob",
-          "count": 2
-        },
-        {
-          "name": "ReflexX",
-          "count": 2
-        },
-        {
-          "name": "Soster",
-          "count": 2
-        },
-        {
-          "name": "AJ die Beste",
-          "count": 1
-        },
-        {
-          "name": "AndreResende",
-          "count": 1
-        },
-        {
-          "name": "Andressita MD",
-          "count": 1
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "count": 1
-        },
-        {
-          "name": "Deaths Brother",
-          "count": 1
-        },
-        {
-          "name": "Filippos4Paok",
-          "count": 1
-        },
-        {
-          "name": "Random Attacks",
-          "count": 1
-        },
-        {
-          "name": "SEKRETIK",
-          "count": 1
-        },
-        {
-          "name": "Squatislav",
-          "count": 1
-        },
-        {
-          "name": "Yuna",
-          "count": 1
-        }
-      ],
-      "week_total": 60,
-      "vs_cycle_total": 60,
+      "iso_week": "2026-W49",
+      "snapshots": 0,
+      "per_member": [],
+      "week_total": 0,
+      "rejected_readings": 265,
+      "vs_cycle_total": 0,
       "vs_cycle_note": "current_iso_week"
     }
   }
