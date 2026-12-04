@@ -19878,11 +19878,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T05:52:38Z",
-  "stand_berlin": "03.12.2026, 06:52",
+  "generated_at": "2026-12-04T00:10:05Z",
+  "stand_berlin": "04.12.2026, 01:10",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-03T05:52:38",
+  "snapshot": "2026-12-04T00:10:05",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20147,149 +20147,18 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-03T06:52:44+01:00",
+    "as_of": "2026-12-04T01:10:10+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-03",
-      "sampled": 72,
+      "sampled": 71,
       "offline": [
         {
           "name": "Icey786",
           "hours_offline": 24.0
-        },
-        {
-          "name": "73Katy",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "AnnoraX",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Cmdr William T Riker",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "damboddambod",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "DesertSniper",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Everton 123456",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Filippos4Paok",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Griffeyga",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Itamar1130",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Kaizennnnnnnnnnnn",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Mr Xanor",
-          "hours_offline": 13.0
-        },
-        {
-          "name": "Munsoned",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Omori ⵙⴰ",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "rePlay",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Sandboxman",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "SEKRETIK",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "TheStarks",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "WT1110",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "Zettovic",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "СТРАННИК",
-          "hours_offline": 13.0,
-          "inferred": true
-        },
-        {
-          "name": "ImpAugustus",
-          "hours_offline": 12.0
-        },
-        {
-          "name": "Eisen024",
-          "hours_offline": 9.0
-        },
-        {
-          "name": "xXxJoKeRxXx",
-          "hours_offline": 9.0
-        },
-        {
-          "name": "ßKATERINA ß",
-          "hours_offline": 9.0
-        },
-        {
-          "name": "AJ die Beste",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Deaths Brother",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Noxnanni",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Random Attacks",
-          "hours_offline": 8.0
         }
       ],
-      "offline_count": 29
+      "offline_count": 1
     },
     "gifts": {
       "date": "2026-12-03",
@@ -20599,11 +20468,11 @@
     "absences": {
       "threshold_hours": 8,
       "iso_week": "2026-W49",
-      "snapshots": 3,
+      "snapshots": 4,
       "per_member": [
         {
           "name": "Icey786",
-          "count": 2,
+          "count": 3,
           "max_hours": 24.0,
           "max_hours_lower_bound": false
         },
@@ -20872,9 +20741,9 @@
           "max_hours_lower_bound": false
         }
       ],
-      "week_total": 56,
+      "week_total": 57,
       "rejected_readings": 265,
-      "vs_cycle_total": 56,
+      "vs_cycle_total": 57,
       "vs_cycle_note": "current_iso_week"
     }
   }
