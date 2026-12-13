@@ -20856,11 +20856,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T05:52:49Z",
-  "stand_berlin": "12.12.2026, 06:52",
+  "generated_at": "2026-12-13T00:11:08Z",
+  "stand_berlin": "13.12.2026, 01:11",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-12T05:52:49",
+  "snapshot": "2026-12-13T00:11:08",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -21125,7 +21125,7 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-12T06:52:56+01:00",
+    "as_of": "2026-12-13T01:11:29+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-12",
@@ -21133,138 +21133,122 @@
       "offline": [
         {
           "name": "Icey786",
-          "hours_offline": 240.0
+          "hours_offline": 10.0
+        },
+        {
+          "name": "0 AÇOUGUEIRO",
+          "hours_offline": 9.0,
+          "inferred": true
+        },
+        {
+          "name": "Alex000392",
+          "hours_offline": 9.0,
+          "inferred": true
         },
         {
           "name": "AnnoraX",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
+        },
+        {
+          "name": "Baby Bax Baba Bax",
+          "hours_offline": 9.0
         },
         {
           "name": "Banu89",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Cmdr William T Riker",
-          "hours_offline": 14.0,
+          "name": "Bazïinga",
+          "hours_offline": 9.0
+        },
+        {
+          "name": "Bruna Laïs",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "DesertSniper",
-          "hours_offline": 14.0,
-          "inferred": true
-        },
-        {
-          "name": "Draurg v2",
-          "hours_offline": 14.0,
-          "inferred": true
-        },
-        {
-          "name": "Everton 123456",
-          "hours_offline": 14.0,
+          "name": "chalako77",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
           "name": "Filippos4Paok",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Griffeyga",
-          "hours_offline": 14.0,
+          "name": "Hassleham",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Inlv1",
-          "hours_offline": 14.0,
-          "inferred": true
+          "name": "iamJazzyy",
+          "hours_offline": 9.0
         },
         {
           "name": "Itamar1130",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Millanoo",
-          "hours_offline": 14.0,
+          "name": "Jiintan",
+          "hours_offline": 9.0,
+          "inferred": true
+        },
+        {
+          "name": "Lover Of Manquaca",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
           "name": "Munsoned",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "NocBerserk",
-          "hours_offline": 14.0,
+          "name": "Ougat",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Random Attacks",
-          "hours_offline": 14.0,
+          "name": "Outerspace Chase",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "ReflexX",
-          "hours_offline": 14.0,
+          "name": "Rodrigo",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Sandboxman",
-          "hours_offline": 14.0,
+          "name": "Tiane",
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
           "name": "Valério",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
           "name": "WT1110",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
           "name": "xJeeane",
-          "hours_offline": 14.0,
+          "hours_offline": 9.0,
           "inferred": true
         },
         {
-          "name": "Xx RvE Xx",
-          "hours_offline": 14.0
-        },
-        {
-          "name": "СТРАННИК",
-          "hours_offline": 14.0,
+          "name": "ßKATERINA ß",
+          "hours_offline": 9.0,
           "inferred": true
-        },
-        {
-          "name": "Tomatofake",
-          "hours_offline": 12.0
-        },
-        {
-          "name": "Mr Xanor",
-          "hours_offline": 11.0
-        },
-        {
-          "name": "Zettovic",
-          "hours_offline": 9.0
-        },
-        {
-          "name": "JazzHandsThomas",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Lawima",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "SEKRETIK",
-          "hours_offline": 8.0
         }
       ],
-      "offline_count": 28
+      "offline_count": 24
     },
     "gifts": {
       "date": "2026-12-12",
@@ -21532,8 +21516,20 @@
     "absences": {
       "threshold_hours": 8,
       "iso_week": "2026-W50",
-      "snapshots": 10,
+      "snapshots": 11,
       "per_member": [
+        {
+          "name": "Outerspace Chase",
+          "count": 5,
+          "max_hours": 24.8,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "chalako77",
+          "count": 5,
+          "max_hours": 24.6,
+          "max_hours_lower_bound": true
+        },
         {
           "name": "Random Attacks",
           "count": 4,
@@ -21553,21 +21549,39 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Outerspace Chase",
+          "name": "Alex000392",
           "count": 4,
-          "max_hours": 24.8,
+          "max_hours": 20.4,
           "max_hours_lower_bound": true
         },
         {
-          "name": "chalako77",
+          "name": "Baby Bax Baba Bax",
           "count": 4,
-          "max_hours": 24.6,
-          "max_hours_lower_bound": true
+          "max_hours": 14.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "iamJazzyy",
+          "count": 4,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": false
         },
         {
           "name": "СТРАННИК",
           "count": 4,
           "max_hours": 11.3,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "ßKATERINA ß",
+          "count": 4,
+          "max_hours": 9.7,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Tiane",
+          "count": 3,
+          "max_hours": 30.0,
           "max_hours_lower_bound": true
         },
         {
@@ -21583,15 +21597,33 @@
           "max_hours_lower_bound": true
         },
         {
+          "name": "Hassleham",
+          "count": 3,
+          "max_hours": 24.0,
+          "max_hours_lower_bound": true
+        },
+        {
           "name": "MarchH",
           "count": 3,
           "max_hours": 24.0,
           "max_hours_lower_bound": false
         },
         {
-          "name": "Alex000392",
+          "name": "Ougat",
           "count": 3,
-          "max_hours": 20.4,
+          "max_hours": 24.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Valério",
+          "count": 3,
+          "max_hours": 21.4,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Lover Of Manquaca",
+          "count": 3,
+          "max_hours": 20.3,
           "max_hours_lower_bound": true
         },
         {
@@ -21601,27 +21633,9 @@
           "max_hours_lower_bound": false
         },
         {
-          "name": "Baby Bax Baba Bax",
-          "count": 3,
-          "max_hours": 14.0,
-          "max_hours_lower_bound": false
-        },
-        {
-          "name": "iamJazzyy",
-          "count": 3,
-          "max_hours": 12.0,
-          "max_hours_lower_bound": false
-        },
-        {
           "name": "Lawima",
           "count": 3,
           "max_hours": 9.8,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "ßKATERINA ß",
-          "count": 3,
-          "max_hours": 9.7,
           "max_hours_lower_bound": true
         },
         {
@@ -21632,12 +21646,6 @@
         },
         {
           "name": "Deaths Brother",
-          "count": 2,
-          "max_hours": 30.0,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "Tiane",
           "count": 2,
           "max_hours": 30.0,
           "max_hours_lower_bound": true
@@ -21667,12 +21675,6 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Hassleham",
-          "count": 2,
-          "max_hours": 24.0,
-          "max_hours_lower_bound": true
-        },
-        {
           "name": "Jazzcat78",
           "count": 2,
           "max_hours": 24.0,
@@ -21686,12 +21688,6 @@
         },
         {
           "name": "Omori UG)>",
-          "count": 2,
-          "max_hours": 24.0,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "Ougat",
           "count": 2,
           "max_hours": 24.0,
           "max_hours_lower_bound": true
@@ -21715,19 +21711,13 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Valério",
-          "count": 2,
-          "max_hours": 21.4,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "Inlv1",
+          "name": "0 AÇOUGUEIRO",
           "count": 2,
           "max_hours": 20.3,
           "max_hours_lower_bound": true
         },
         {
-          "name": "Lover Of Manquaca",
+          "name": "Inlv1",
           "count": 2,
           "max_hours": 20.3,
           "max_hours_lower_bound": true
@@ -21755,6 +21745,12 @@
           "count": 2,
           "max_hours": 12.0,
           "max_hours_lower_bound": false
+        },
+        {
+          "name": "Bazïinga",
+          "count": 2,
+          "max_hours": 11.0,
+          "max_hours_lower_bound": true
         },
         {
           "name": "Yuna",
@@ -21835,12 +21831,6 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "0 AÇOUGUEIRO",
-          "count": 1,
-          "max_hours": 20.3,
-          "max_hours_lower_bound": true
-        },
-        {
           "name": "Erdbeermarmelade",
           "count": 1,
           "max_hours": 20.3,
@@ -21877,12 +21867,6 @@
           "max_hours_lower_bound": false
         },
         {
-          "name": "Bazïinga",
-          "count": 1,
-          "max_hours": 11.0,
-          "max_hours_lower_bound": true
-        },
-        {
           "name": "BlackHeiX",
           "count": 1,
           "max_hours": 11.0,
@@ -21895,16 +21879,52 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Zettovic",
+          "name": "Icey786",
           "count": 1,
-          "max_hours": 9.0,
+          "max_hours": 10.0,
           "max_hours_lower_bound": false
         },
         {
           "name": "Banu89",
           "count": 1,
-          "max_hours": 8.3,
+          "max_hours": 9.0,
           "max_hours_lower_bound": true
+        },
+        {
+          "name": "Bruna Laïs",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Filippos4Paok",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Jiintan",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Munsoned",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Rodrigo",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Zettovic",
+          "count": 1,
+          "max_hours": 9.0,
+          "max_hours_lower_bound": false
         },
         {
           "name": "AJ die Beste",
@@ -21919,9 +21939,9 @@
           "max_hours_lower_bound": false
         }
       ],
-      "week_total": 127,
+      "week_total": 146,
       "rejected_readings": 313,
-      "vs_cycle_total": 127,
+      "vs_cycle_total": 146,
       "vs_cycle_note": "current_iso_week"
     }
   }
