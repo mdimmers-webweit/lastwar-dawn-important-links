@@ -6,8 +6,6 @@
     "KPI VS": "30%",
     "VS min (Fri–Sat / Push)": "7.200.000",
     "VS min (Save Mon–Thu)": "7.200.000",
-    "Season Mutual Assistance": "20%",
-    "Season Clean Up": "20%",
     "Season Conquest": "30%",
     "Season Defeat": "30%"
   },
@@ -18,8 +16,7 @@
     "weight_vs": 0.3,
     "vs_min_daily": 7200000,
     "vs_min_save": 7200000,
-    "season_support": 0.2,
-    "season_cleanup": 0.2,
+    "season_crystal": 0.4,
     "season_conquest": 0.3,
     "season_defeat": 0.3
   },
@@ -45,22 +42,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.5412446779030025,
-      "season_display": "54,1%",
+      "season_activity": 0.36935394479459094,
+      "season_display": "36,9%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 13273710,
-          "pct": 0.8218338675514648,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 271755,
-          "pct": 0.03761979799059294,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -70,15 +60,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2251045,
           "pct": 0.05400117821450341,
           "weight": 0.3
         }
       },
-      "activity": 0.6898430542977533,
-      "activity_display": "69,0%",
+      "activity": 0.6296812977098092,
+      "activity_display": "63,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DiViNE10",
@@ -142,22 +132,15 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.23364461552715973,
-      "season_display": "23,4%",
+      "season_activity": 0.11867242163972416,
+      "season_display": "11,9%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7979520,
-          "pct": 0.49404723945334533,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 583776,
-          "pct": 0.08081372998383243,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -167,15 +150,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 623812,
           "pct": 0.01496486431161785,
           "weight": 0.3
         }
       },
-      "activity": 0.0817756154345059,
-      "activity_display": "8,2%",
+      "activity": 0.04153534757390345,
+      "activity_display": "4,2%",
       "vs_flag": "",
       "ds_master": {
         "name": "Icey786",
@@ -242,19 +225,12 @@
       "season_activity": 0.6,
       "season_display": "60,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -264,7 +240,7 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
@@ -339,19 +315,12 @@
       "season_activity": 0.3,
       "season_display": "30,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -361,7 +330,7 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
@@ -433,22 +402,15 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.4942612477241439,
-      "season_display": "49,4%",
+      "season_activity": 0.3854770286388087,
+      "season_display": "38,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7942970,
-          "pct": 0.49178426792096996,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 376622,
-          "pct": 0.052136827505705856,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -458,15 +420,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1641296,
           "pct": 0.03937367658076653,
           "weight": 0.3
         }
       },
-      "activity": 0.6679914367034503,
-      "activity_display": "66,8%",
+      "activity": 0.629916960023583,
+      "activity_display": "63,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "LaLaLanD",
@@ -530,22 +492,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.2320717790579549,
-      "season_display": "23,2%",
+      "season_activity": 0.01377863255677225,
+      "season_display": "1,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15634251,
-          "pct": 0.9679853609578901,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 891988,
-          "pct": 0.12348037154802309,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -555,15 +510,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1914546,
           "pct": 0.045928775189240836,
           "weight": 0.3
         }
       },
-      "activity": 0.4020841322478327,
-      "activity_display": "40,2%",
+      "activity": 0.3256815309724187,
+      "activity_display": "32,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sosiskaa",
@@ -627,22 +582,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.49681491406323025,
-      "season_display": "49,7%",
+      "season_activity": 0.39415487169013586,
+      "season_display": "39,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7467910,
-          "pct": 0.4623712102966133,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 367897,
-          "pct": 0.05092900156885861,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -652,15 +600,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3084212,
           "pct": 0.07398833957708975,
           "weight": 0.3
         }
       },
-      "activity": 0.6727151256315373,
-      "activity_display": "67,3%",
+      "activity": 0.6367841108009543,
+      "activity_display": "63,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gabi Vampira",
@@ -719,22 +667,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.20877636173125919,
-      "season_display": "20,9%",
+      "season_activity": 0.04557139792840094,
+      "season_display": "4,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12658950,
-          "pct": 0.7837713674353753,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 232990,
-          "pct": 0.032253451578915744,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -744,15 +685,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.451268511816424,
-      "activity_display": "45,1%",
+      "activity": 0.3941467744854237,
+      "activity_display": "39,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Banu89",
@@ -816,22 +757,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.48133781952164434,
-      "season_display": "48,1%",
+      "season_activity": 0.3312740009302723,
+      "season_display": "33,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 11835820,
-          "pct": 0.7328077625805429,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 126497,
-          "pct": 0.01751133037631703,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -841,15 +775,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 907620,
           "pct": 0.02177324281435848,
           "weight": 0.3
         }
       },
-      "activity": 0.676196353248048,
-      "activity_display": "67,6%",
+      "activity": 0.6236740167410679,
+      "activity_display": "62,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Königinnenreich",
@@ -913,22 +847,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.13328439476005677,
-      "season_display": "13,3%",
+      "season_activity": 0.005212351848570966,
+      "season_display": "0,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10334620,
-          "pct": 0.6398618565777555,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 3600,
-          "pct": 0.0004983579796733623,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -938,15 +865,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 626418,
           "pct": 0.015027380640890252,
           "weight": 0.3
         }
       },
-      "activity": 0.34765016924479336,
-      "activity_display": "34,8%",
+      "activity": 0.3028249542257733,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Juliani86",
@@ -1010,22 +937,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.10742786619187149,
-      "season_display": "10,7%",
+      "season_activity": 0.03063637748548786,
+      "season_display": "3,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 5894590,
-          "pct": 0.3649600373467696,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 137232,
-          "pct": 0.01899740618514857,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1035,15 +955,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 527268,
           "pct": 0.012648833423945228,
           "weight": 0.3
         }
       },
-      "activity": 0.337599753167155,
-      "activity_display": "33,8%",
+      "activity": 0.31072273211992074,
+      "activity_display": "31,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Bazïinga",
@@ -1107,22 +1027,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.2559491565312675,
-      "season_display": "25,6%",
+      "season_activity": 0.02216260487647999,
+      "season_display": "2,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15430870,
-          "pct": 0.9553931471897361,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 1542551,
-          "pct": 0.21353961108420133,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1132,15 +1045,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3079502,
           "pct": 0.07387534958826664,
           "weight": 0.3
         }
       },
-      "activity": 0.3924977887194205,
-      "activity_display": "39,2%",
+      "activity": 0.31067249564024485,
+      "activity_display": "31,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DesertSniper",
@@ -1204,22 +1117,15 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.09869636260019783,
-      "season_display": "9,9%",
+      "season_activity": 0.05541129846088336,
+      "season_display": "5,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 2886800,
-          "pct": 0.17873450669387597,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 272268,
-          "pct": 0.037690814002696395,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1229,15 +1135,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 299767,
           "pct": 0.007191225048733829,
           "weight": 0.3
         }
       },
-      "activity": 0.3046898366620924,
-      "activity_display": "30,5%",
+      "activity": 0.28954006421333234,
+      "activity_display": "29,0%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Bruna Laïs",
@@ -1301,22 +1207,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.15559474629604403,
-      "season_display": "15,6%",
+      "season_activity": 0.038121142886088644,
+      "season_display": "3,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9091830,
-          "pct": 0.5629152521804706,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 176640,
-          "pct": 0.024452764869306313,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1326,15 +1225,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 496255,
           "pct": 0.011904850722592569,
           "weight": 0.3
         }
       },
-      "activity": 0.35457342588547747,
-      "activity_display": "35,5%",
+      "activity": 0.31345766469199304,
+      "activity_display": "31,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Andressita MD",
@@ -1398,22 +1297,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.362053237774126,
-      "season_display": "36,2%",
+      "season_activity": 0.16470989812688483,
+      "season_display": "16,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15205880,
-          "pct": 0.941463025026422,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 326900,
-          "pct": 0.04525367320978393,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1423,15 +1315,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 14002068,
           "pct": 0.33590095686207755,
           "weight": 0.3
         }
       },
-      "activity": 0.5767186332209441,
-      "activity_display": "57,7%",
+      "activity": 0.5076484643444097,
+      "activity_display": "50,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cmdr William T Riker",
@@ -1495,22 +1387,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.34032280993731,
-      "season_display": "34,0%",
+      "season_activity": 0.16455176812525713,
+      "season_display": "16,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12641540,
-          "pct": 0.7826934376302137,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 694646,
-          "pct": 0.09616177143005068,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1520,15 +1405,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3985558,
           "pct": 0.0956110730093089,
           "weight": 0.3
         }
       },
-      "activity": 0.41660229707904345,
-      "activity_display": "41,7%",
+      "activity": 0.35508243244482496,
+      "activity_display": "35,5%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Eisen024",
@@ -1592,22 +1477,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.19525194569903792,
-      "season_display": "19,5%",
+      "season_activity": 0.05453824656088056,
+      "season_display": "5,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10984810,
-          "pct": 0.6801179840917125,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 169400,
-          "pct": 0.02345051159907433,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1617,15 +1495,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2974185,
           "pct": 0.07134885985304729,
           "weight": 0.3
         }
       },
-      "activity": 0.3697965297956136,
-      "activity_display": "37,0%",
+      "activity": 0.3205467350972585,
+      "activity_display": "32,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "0 AÇOUGUEIRO",
@@ -1684,22 +1562,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16515051855967527,
-      "season_display": "16,5%",
+      "season_activity": 0.06406345671520634,
+      "season_display": "6,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7941390,
-          "pct": 0.4916864431597893,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 99318,
-          "pct": 0.013748866062555277,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1709,15 +1580,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 6202393,
           "pct": 0.14879157446847507,
           "weight": 0.3
         }
       },
-      "activity": 0.358402948776308,
-      "activity_display": "35,8%",
+      "activity": 0.3230224771307439,
+      "activity_display": "32,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rico 2026",
@@ -1781,22 +1652,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.5209295444648905,
-      "season_display": "52,1%",
+      "season_activity": 0.49735610456416335,
+      "season_display": "49,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 851440,
-          "pct": 0.11786719950363546,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1806,15 +1670,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 4282412,
           "pct": 0.1027324169885222,
           "weight": 0.3
         }
       },
-      "activity": 0.6879285776255968,
-      "activity_display": "68,8%",
+      "activity": 0.6796778736603424,
+      "activity_display": "68,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lana 67",
@@ -1878,22 +1742,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.5080238025801236,
-      "season_display": "50,8%",
+      "season_activity": 0.30702885856026013,
+      "season_display": "30,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 16151330,
-          "pct": 1.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 35936,
-          "pct": 0.004974720099317208,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -1903,15 +1760,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 41685109,
           "pct": 1.0,
           "weight": 0.3
         }
       },
-      "activity": 0.4795857457074088,
-      "activity_display": "48,0%",
+      "activity": 0.4092375153004566,
+      "activity_display": "40,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Relapse94",
@@ -1975,22 +1832,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.24373996666020636,
-      "season_display": "24,4%",
+      "season_activity": 0.0662300143891834,
+      "season_display": "6,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 13578020,
-          "pct": 0.8406750403836711,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 338610,
-          "pct": 0.04687472097144367,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2000,15 +1850,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.38619101372271225,
-      "activity_display": "38,6%",
+      "activity": 0.32406253042785427,
+      "activity_display": "32,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Everton 123456",
@@ -2072,22 +1922,15 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.06610036378584387,
-      "season_display": "6,6%",
+      "season_activity": 0.06082842852476035,
+      "season_display": "6,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 190415,
-          "pct": 0.02635967630541758,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2097,15 +1940,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3277066,
           "pct": 0.07861478783706671,
           "weight": 0.3
         }
       },
-      "activity": 0.33002260969196195,
-      "activity_display": "33,0%",
+      "activity": 0.3281774323505827,
+      "activity_display": "32,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "damboddambod",
@@ -2169,22 +2012,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.18086385626205456,
-      "season_display": "18,1%",
+      "season_activity": 0.03972972405418498,
+      "season_display": "4,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 11038510,
-          "pct": 0.6834427876837388,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 160568,
-          "pct": 0.022227873355609013,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2194,15 +2030,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1156570,
           "pct": 0.027745399442280456,
           "weight": 0.3
         }
       },
-      "activity": 0.36789957294511577,
-      "activity_display": "36,8%",
+      "activity": 0.3185026266723614,
+      "activity_display": "31,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ougat",
@@ -2266,22 +2102,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.2278616196677685,
-      "season_display": "22,8%",
+      "season_activity": 0.04388309503985093,
+      "season_display": "4,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 14362420,
-          "pct": 0.8892407003014613,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 221421,
-          "pct": 0.030651922838126545,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2291,15 +2120,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 79830,
           "pct": 0.001915072358333044,
           "weight": 0.3
         }
       },
-      "activity": 0.37975156688371897,
-      "activity_display": "38,0%",
+      "activity": 0.3153590832639478,
+      "activity_display": "31,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Megalocasiadon",
@@ -2358,22 +2187,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.10487573912396557,
-      "season_display": "10,5%",
+      "season_activity": 0.00767350029031102,
+      "season_display": "0,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7789770,
-          "pct": 0.48229898095079476,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 26816,
-          "pct": 0.0037122132174780232,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2383,15 +2205,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 337435,
           "pct": 0.008094857086735697,
           "weight": 0.3
         }
       },
-      "activity": 0.28063386038987614,
-      "activity_display": "28,1%",
+      "activity": 0.24661307679809708,
+      "activity_display": "24,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jazzcat78",
@@ -2455,22 +2277,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.30967395171937034,
-      "season_display": "31,0%",
+      "season_activity": 0.1318780464640833,
+      "season_display": "13,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 13313150,
-          "pct": 0.8242757717166326,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 467402,
-          "pct": 0.06470375455980247,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2480,15 +2295,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 5621531,
           "pct": 0.13485705411013799,
           "weight": 0.3
         }
       },
-      "activity": 0.4157700615857057,
-      "activity_display": "41,6%",
+      "activity": 0.3535414947463552,
+      "activity_display": "35,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Filippos4Paok",
@@ -2552,22 +2367,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.07716238448729439,
-      "season_display": "7,7%",
+      "season_activity": 0.004160290460373512,
+      "season_display": "0,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 5873730,
-          "pct": 0.36366850284156166,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 9694,
-          "pct": 0.0013419672930426595,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2577,15 +2385,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 314612,
           "pct": 0.0075473474232729005,
           "weight": 0.3
         }
       },
-      "activity": 0.328120502994341,
-      "activity_display": "32,8%",
+      "activity": 0.3025697700849187,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Dani Earth",
@@ -2649,22 +2457,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.08839485680282458,
-      "season_display": "8,8%",
+      "season_activity": 0.015536545343969444,
+      "season_display": "1,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 5714940,
-          "pct": 0.3538371143429055,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 75520,
-          "pct": 0.01045444295137009,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2674,15 +2475,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 106339,
           "pct": 0.002551006883537236,
           "weight": 0.3
         }
       },
-      "activity": 0.2760232099040044,
-      "activity_display": "27,6%",
+      "activity": 0.2505228008934051,
+      "activity_display": "25,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Itamar1130",
@@ -2746,22 +2547,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.19771144263444954,
-      "season_display": "19,8%",
+      "season_activity": 0.04585499716926866,
+      "season_display": "4,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 11874510,
-          "pct": 0.7352032309413529,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 173940,
-          "pct": 0.024078996384551292,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2771,15 +2565,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1644257,
           "pct": 0.03944470914061902,
           "weight": 0.3
         }
       },
-      "activity": 0.3691990049220573,
-      "activity_display": "36,9%",
+      "activity": 0.316049249009244,
+      "activity_display": "31,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Squatislav",
@@ -2843,22 +2637,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1506187037931875,
-      "season_display": "15,1%",
+      "season_activity": 0.03545014303307981,
+      "season_display": "3,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9009190,
-          "pct": 0.5577986456842873,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 130346,
-          "pct": 0.018044158116251135,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2868,15 +2655,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1383289,
           "pct": 0.03318424812083375,
           "weight": 0.3
         }
       },
-      "activity": 0.3590677973484783,
-      "activity_display": "35,9%",
+      "activity": 0.31875880108244065,
+      "activity_display": "31,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Alex000392",
@@ -2940,22 +2727,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16338598478572133,
-      "season_display": "16,3%",
+      "season_activity": 0.05508268842333559,
+      "season_display": "5,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8177280,
-          "pct": 0.5062914323464384,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 254456,
-          "pct": 0.0352250494654903,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -2965,15 +2745,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 738198,
           "pct": 0.017708913751430997,
           "weight": 0.3
         }
       },
-      "activity": 0.36363045067767524,
-      "activity_display": "36,4%",
+      "activity": 0.32572429695084026,
+      "activity_display": "32,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Erdbeermarmelade",
@@ -3037,22 +2817,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.12833310742460288,
-      "season_display": "12,8%",
+      "season_activity": 0.0028872328891647843,
+      "season_display": "0,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10113350,
-          "pct": 0.6261620560040566,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 7710,
-          "pct": 0.0010673166731337844,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3062,15 +2835,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 191641,
           "pct": 0.0045973491397131765,
           "weight": 0.3
         }
       },
-      "activity": 0.344916587598611,
-      "activity_display": "34,5%",
+      "activity": 0.30101053151120766,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Optimus Bob",
@@ -3134,22 +2907,15 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.02087837088050204,
-      "season_display": "2,1%",
+      "season_activity": 0.01929384168413058,
+      "season_display": "1,9%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 57231,
-          "pct": 0.007922645981857279,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3159,14 +2925,14 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1125472,
           "pct": 0.02699937764346496,
           "weight": 0.3
         }
       },
-      "activity": 0.3073074298081757,
+      "activity": 0.3067528445894457,
       "activity_display": "30,7%",
       "vs_flag": "OK",
       "ds_master": {
@@ -3231,22 +2997,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.06278219459377957,
-      "season_display": "6,3%",
+      "season_activity": 0.01640251157518967,
+      "season_display": "1,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 3572210,
-          "pct": 0.22117125958048037,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 77490,
-          "pct": 0.010727155512469125,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3256,15 +3015,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 173125,
           "pct": 0.004153161744161446,
           "weight": 0.3
         }
       },
-      "activity": 0.26197376810782286,
-      "activity_display": "26,2%",
+      "activity": 0.24574087905131636,
+      "activity_display": "24,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Hassleham",
@@ -3328,22 +3087,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1939450535075581,
-      "season_display": "19,4%",
+      "season_activity": 0.04153494238977398,
+      "season_display": "4,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12308130,
-          "pct": 0.7620505555889205,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3353,15 +3105,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 689748,
           "pct": 0.016546628197613687,
           "weight": 0.3
         }
       },
-      "activity": 0.3713387091835069,
-      "activity_display": "37,1%",
+      "activity": 0.31799517029228247,
+      "activity_display": "31,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "JazzHandsThomas",
@@ -3425,22 +3177,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.13014502311842369,
-      "season_display": "13,0%",
+      "season_activity": 0.013862342351235077,
+      "season_display": "1,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9252150,
-          "pct": 0.5728413697200169,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 61922,
-          "pct": 0.008572034115926094,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3450,15 +3195,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 243272,
           "pct": 0.005835944917404438,
           "weight": 0.3
         }
       },
-      "activity": 0.3460786369243238,
-      "activity_display": "34,6%",
+      "activity": 0.3053796986558078,
+      "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Diniz Infaaaa",
@@ -3522,22 +3267,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.10640594890472416,
-      "season_display": "10,6%",
+      "season_activity": 0.006384283377875643,
+      "season_display": "0,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8045900,
-          "pct": 0.4981571177110492,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 14095,
-          "pct": 0.001951209923193345,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3547,15 +3285,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 504027,
           "pct": 0.012091296198841653,
           "weight": 0.3
         }
       },
-      "activity": 0.33724208211665346,
-      "activity_display": "33,7%",
+      "activity": 0.3022344991822565,
+      "activity_display": "30,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Fred67290",
@@ -3619,22 +3357,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.09438876746825733,
-      "season_display": "9,4%",
+      "season_activity": 0.027986503555024446,
+      "season_display": "2,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 5051240,
-          "pct": 0.312744523206448,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 139178,
-          "pct": 0.01926679635971645,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3644,15 +3375,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 106179,
           "pct": 0.002547168582430719,
           "weight": 0.3
         }
       },
-      "activity": 0.33303606861389007,
-      "activity_display": "33,3%",
+      "activity": 0.30979527624425857,
+      "activity_display": "31,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AndreResende",
@@ -3716,22 +3447,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3558923828508299,
-      "season_display": "35,6%",
+      "season_activity": 0.05794156393994146,
+      "season_display": "5,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7910180,
-          "pct": 0.48975409455444224,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 7223723,
-          "pct": 1.0,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3741,15 +3465,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1970696,
           "pct": 0.0472757789838093,
           "weight": 0.3
         }
       },
-      "activity": 0.42972530081047144,
-      "activity_display": "43,0%",
+      "activity": 0.3254425141916605,
+      "activity_display": "32,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "chalako77",
@@ -3813,22 +3537,15 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.16523620287385835,
-      "season_display": "16,5%",
+      "season_activity": 0.04127539331046112,
+      "season_display": "4,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9615800,
-          "pct": 0.5953565433930209,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 176602,
-          "pct": 0.024447504423965316,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3838,15 +3555,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 935572,
           "pct": 0.022443794017667076,
           "weight": 0.3
         }
       },
-      "activity": 0.3578326710058504,
-      "activity_display": "35,8%",
+      "activity": 0.3144463876586614,
+      "activity_display": "31,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ringwraiths",
@@ -3910,22 +3627,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.06331335368541198,
-      "season_display": "6,3%",
+      "season_activity": 0.007555064807435192,
+      "season_display": "0,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 4139000,
-          "pct": 0.2562637256498381,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 162734,
-          "pct": 0.02252771874004582,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -3935,15 +3645,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1049779,
           "pct": 0.025183549358117306,
           "weight": 0.3
         }
       },
-      "activity": 0.3221596737898942,
-      "activity_display": "32,2%",
+      "activity": 0.3026442726826023,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Millanoo",
@@ -4007,22 +3717,15 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.09476466095466952,
-      "season_display": "9,5%",
+      "season_activity": 0.0006121670114462763,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7603440,
-          "pct": 0.47076246971611624,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4032,15 +3735,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 57883,
           "pct": 0.0013885773934284302,
           "weight": 0.3
         }
       },
-      "activity": 0.2807162473394057,
-      "activity_display": "28,1%",
+      "activity": 0.24776287445927755,
+      "activity_display": "24,8%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "AJ die Beste",
@@ -4104,22 +3807,15 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.11157408670073776,
-      "season_display": "11,2%",
+      "season_activity": 0.00207078263847169,
+      "season_display": "0,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8843120,
-          "pct": 0.5475165203113304,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4129,15 +3825,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 287736,
           "pct": 0.006902608794905634,
           "weight": 0.3
         }
       },
-      "activity": 0.3393995085619038,
-      "activity_display": "33,9%",
+      "activity": 0.3010733521401107,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "73Katy",
@@ -4201,22 +3897,15 @@
       "events": "—",
       "ds": null,
       "cs": true,
-      "season_activity": 0.1973432519465299,
-      "season_display": "19,7%",
+      "season_activity": 0.0007915128637423018,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15872860,
-          "pct": 0.982758695413938,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4226,15 +3915,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 109981,
           "pct": 0.0026383762124743393,
           "weight": 0.3
         }
       },
-      "activity": 0.3691759366815453,
-      "activity_display": "36,9%",
+      "activity": 0.30038282800256966,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Random Attacks",
@@ -4298,22 +3987,15 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.07804173522183816,
-      "season_display": "7,8%",
+      "season_activity": 0.041364106926767244,
+      "season_display": "4,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 2516800,
-          "pct": 0.15582617654397501,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 199100,
-          "pct": 0.02756196493137957,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4323,15 +4005,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 336452,
           "pct": 0.00807127552431253,
           "weight": 0.3
         }
       },
-      "activity": 0.3290213041870984,
-      "activity_display": "32,9%",
+      "activity": 0.3161841342838236,
+      "activity_display": "31,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sandboxman",
@@ -4395,22 +4077,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0578380495654766,
-      "season_display": "5,8%",
+      "season_activity": 0.0009758592690737596,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 4592000,
-          "pct": 0.2843109514820142,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4420,15 +4095,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 135596,
           "pct": 0.0032528642302458656,
           "weight": 0.3
         }
       },
-      "activity": 0.3202433173479168,
-      "activity_display": "32,0%",
+      "activity": 0.3003415507441758,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "TheStarks",
@@ -4487,22 +4162,15 @@
       "events": "10/10",
       "ds": null,
       "cs": true,
-      "season_activity": 0.008752522949074979,
-      "season_display": "0,9%",
+      "season_activity": 0.0010896988968142683,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 618824,
-          "pct": 0.038314120261303555,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4512,15 +4180,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1936,
           "pct": 4.6443443388860996e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.21510463303217622,
-      "activity_display": "21,5%",
+      "activity": 0.212422644613885,
+      "activity_display": "21,2%",
       "vs_flag": "1/4 below",
       "ds_master": {
         "name": "Yuna",
@@ -4584,22 +4252,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16330027750450102,
-      "season_display": "16,3%",
+      "season_activity": 0.051019596344312586,
+      "season_display": "5,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8542840,
-          "pct": 0.5289248625345405,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 234616,
-          "pct": 0.03247854326640155,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4609,15 +4270,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 712838,
           "pct": 0.017100543026047983,
           "weight": 0.3
         }
       },
-      "activity": 0.2479181554599087,
-      "activity_display": "24,8%",
+      "activity": 0.20861991705384275,
+      "activity_display": "20,9%",
       "vs_flag": "3/5 below",
       "ds_master": {
         "name": "ReflexX",
@@ -4676,22 +4337,15 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.11571269345364331,
-      "season_display": "11,6%",
+      "season_activity": 0.01202269385856111,
+      "season_display": "1,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8319370,
-          "pct": 0.5150888502680584,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 24280,
-          "pct": 0.003361147707352566,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4701,15 +4355,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1010680,
           "pct": 0.024245588514594026,
           "weight": 0.3
         }
       },
-      "activity": 0.3405707174878976,
-      "activity_display": "34,1%",
+      "activity": 0.3042792176296188,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ImpAugustus",
@@ -4768,22 +4422,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.1564886727068907,
-      "season_display": "15,6%",
+      "season_activity": 0.03185689224596626,
+      "season_display": "3,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9802320,
-          "pct": 0.6069048183648034,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 117415,
-          "pct": 0.016254083939818843,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4793,15 +4440,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1235442,
           "pct": 0.029637489972738226,
           "weight": 0.3
         }
       },
-      "activity": 0.360231908563456,
-      "activity_display": "36,0%",
+      "activity": 0.31661078540213244,
+      "activity_display": "31,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gubalibre",
@@ -4860,22 +4507,15 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.019253817764625362,
-      "season_display": "1,9%",
+      "season_activity": 0.0010633653374877824,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 1469000,
-          "pct": 0.0909522621356879,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4885,15 +4525,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 147755,
           "pct": 0.003544551124959275,
           "weight": 0.3
         }
       },
-      "activity": 0.3067388362176189,
-      "activity_display": "30,7%",
+      "activity": 0.3003721778681207,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Zettovic",
@@ -4952,22 +4592,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.24464232788999968,
-      "season_display": "24,5%",
+      "season_activity": 0.047028327914274456,
+      "season_display": "4,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15505290,
-          "pct": 0.9600008172701567,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 202764,
-          "pct": 0.028069182608469346,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -4977,15 +4610,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1023918,
           "pct": 0.02456315995239451,
           "weight": 0.3
         }
       },
-      "activity": 0.38739833172638216,
-      "activity_display": "38,7%",
+      "activity": 0.3182334317348784,
+      "activity_display": "31,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xXxJoKeRxXx",
@@ -5044,22 +4677,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.4495067387091092,
-      "season_display": "45,0%",
+      "season_activity": 0.3318705359132703,
+      "season_display": "33,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9298250,
-          "pct": 0.5756956238278829,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 90191,
-          "pct": 0.012485390151311173,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5069,15 +4695,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1977227,
           "pct": 0.04743245363710096,
           "weight": 0.3
         }
       },
-      "activity": 0.6640097403137238,
-      "activity_display": "66,4%",
+      "activity": 0.6228370693351803,
+      "activity_display": "62,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DUNGEON KEEPER",
@@ -5136,22 +4762,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.159674122264359,
-      "season_display": "16,0%",
+      "season_activity": 0.02510231459831057,
+      "season_display": "2,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10594130,
-          "pct": 0.6559292640296496,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 122296,
-          "pct": 0.016929774300592646,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5161,15 +4780,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 164236,
           "pct": 0.003939920128312487,
           "weight": 0.3
         }
       },
-      "activity": 0.3558859427925256,
-      "activity_display": "35,6%",
+      "activity": 0.3087858101094087,
+      "activity_display": "30,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tomatofake",
@@ -5228,22 +4847,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.04438595605605558,
-      "season_display": "4,4%",
+      "season_activity": 0.002668223947252261,
+      "season_display": "0,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 3338800,
-          "pct": 0.20671981812024148,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 13500,
-          "pct": 0.0018688424237751089,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5253,15 +4865,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3850,
           "pct": 9.235912037557584e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.31553508461961943,
-      "activity_display": "31,6%",
+      "activity": 0.3009338783815383,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Nakama Tskulaxo",
@@ -5320,22 +4932,15 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.09658747450278414,
-      "season_display": "9,7%",
+      "season_activity": 0.003117278078404609,
+      "season_display": "0,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7525420,
-          "pct": 0.46593190777477766,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 10251,
-          "pct": 0.0014190743471198992,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5345,15 +4950,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 154547,
           "pct": 0.0037074870069309404,
           "weight": 0.3
         }
       },
-      "activity": 0.3367885769490905,
-      "activity_display": "33,7%",
+      "activity": 0.30407400820055763,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "RubiA",
@@ -5412,22 +5017,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.15631124408642894,
-      "season_display": "15,6%",
+      "season_activity": 0.0342891138360657,
+      "season_display": "3,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9590290,
-          "pct": 0.5937771069007939,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 117989,
-          "pct": 0.01633354435102232,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5437,15 +5035,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1557800,
           "pct": 0.037370659148330404,
           "weight": 0.3
         }
       },
-      "activity": 0.3561466813653604,
-      "activity_display": "35,6%",
+      "activity": 0.31343893577773324,
+      "activity_display": "31,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Draurg v2",
@@ -5504,22 +5102,15 @@
       "events": "",
       "ds": null,
       "cs": false,
-      "season_activity": 0.22565779787144188,
-      "season_display": "22,6%",
+      "season_activity": 0.043008508452411116,
+      "season_display": "4,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12081290,
-          "pct": 0.7480058917748569,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 1193652,
-          "pct": 0.16524055532029674,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5529,15 +5120,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 713007,
           "pct": 0.01710459723159174,
           "weight": 0.3
         }
       },
-      "activity": 0.32175604780129613,
-      "activity_display": "32,2%",
+      "activity": 0.25782879650463536,
+      "activity_display": "25,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Southwest01",
@@ -5596,22 +5187,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.008747378350430704,
-      "season_display": "0,9%",
+      "season_activity": 0.002382577433106868,
+      "season_display": "0,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 514000,
-          "pct": 0.03182400458661918,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5621,15 +5205,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 331060,
           "pct": 0.007941924777022893,
           "weight": 0.3
         }
       },
-      "activity": 0.2547052827716002,
-      "activity_display": "25,5%",
+      "activity": 0.25247760245053685,
+      "activity_display": "25,2%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Xx RvE Xx",
@@ -5688,22 +5272,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3525200034198763,
-      "season_display": "35,3%",
+      "season_activity": 0.3460075720877225,
+      "season_display": "34,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 235220,
-          "pct": 0.03256215666076897,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5713,15 +5290,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.6481520286674445,
-      "activity_display": "64,8%",
+      "activity": 0.6458726777011907,
+      "activity_display": "64,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "User1904",
@@ -5780,22 +5357,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.17437825323303527,
-      "season_display": "17,4%",
+      "season_activity": 0.10150711537621487,
+      "season_display": "10,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 4724480,
-          "pct": 0.29251337196379495,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 518969,
-          "pct": 0.07184231732030699,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5805,15 +5375,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.36924343619139105,
-      "activity_display": "36,9%",
+      "activity": 0.34373853794150394,
+      "activity_display": "34,4%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Outerspace Chase",
@@ -5872,22 +5442,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.21280822374558928,
-      "season_display": "21,3%",
+      "season_activity": 0.014792188740588394,
+      "season_display": "1,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 15156080,
-          "pct": 0.9383796876170569,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 373470,
-          "pct": 0.051700487407947394,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5897,15 +5460,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2055380,
           "pct": 0.04930729580196132,
           "weight": 0.3
         }
       },
-      "activity": 0.4046989299851711,
-      "activity_display": "40,5%",
+      "activity": 0.3353933177334208,
+      "activity_display": "33,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "WT1110",
@@ -5964,22 +5527,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1615409096324582,
-      "season_display": "16,2%",
+      "season_activity": 0.08006698756879543,
+      "season_display": "8,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 5765560,
-          "pct": 0.3569712215650352,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 364064,
-          "pct": 0.05039838875327861,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -5989,15 +5545,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1230868,
           "pct": 0.02952776253985566,
           "weight": 0.3
         }
       },
-      "activity": 0.3568528160326567,
-      "activity_display": "35,7%",
+      "activity": 0.3283369433103747,
+      "activity_display": "32,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Valério",
@@ -6056,22 +5612,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.006574451952772687,
-      "season_display": "0,7%",
+      "season_activity": 2.390781801722049e-05,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 529000,
-          "pct": 0.03275272067377733,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6081,15 +5630,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3322,
           "pct": 7.96927267240683e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.3024692221154624,
-      "activity_display": "30,2%",
+      "activity": 0.300176531668298,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "iamJazzyy",
@@ -6148,22 +5697,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.03310756011142309,
-      "season_display": "3,3%",
+      "season_activity": 0.00047198149343929984,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 2635540,
-          "pct": 0.16317789308991892,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6173,15 +5715,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 65582,
           "pct": 0.0015732716447976662,
           "weight": 0.3
         }
       },
-      "activity": 0.28799189639165973,
-      "activity_display": "28,8%",
+      "activity": 0.2765694438753654,
+      "activity_display": "27,7%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Mr Xanor",
@@ -6240,22 +5782,15 @@
       "events": "",
       "ds": false,
       "cs": true,
-      "season_activity": 0.10873597702973485,
-      "season_display": "10,9%",
+      "season_activity": 0.013112607910725776,
+      "season_display": "1,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7572330,
-          "pct": 0.4688363125513503,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 67040,
-          "pct": 0.009280533043695059,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6265,15 +5800,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3380575919604072,
-      "activity_display": "33,8%",
+      "activity": 0.304589412768754,
+      "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Noxnanni",
@@ -6332,22 +5867,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.12244194514447715,
-      "season_display": "12,2%",
+      "season_activity": 0.004932984582096211,
+      "season_display": "0,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9489630,
-          "pct": 0.5875448028119047,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6357,15 +5885,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 685440,
           "pct": 0.016443281940320704,
           "weight": 0.3
         }
       },
-      "activity": 0.34285468080056697,
-      "activity_display": "34,3%",
+      "activity": 0.30172654460373366,
+      "activity_display": "30,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jiintan",
@@ -6424,22 +5952,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.018355989868997502,
-      "season_display": "1,8%",
+      "season_activity": 0.016328392742142005,
+      "season_display": "1,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 73234,
-          "pct": 0.010137985634277504,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6449,14 +5970,14 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 278495,
           "pct": 0.006680922916622336,
           "weight": 0.3
         }
       },
-      "activity": 0.3064245964541491,
+      "activity": 0.3057149374597497,
       "activity_display": "30,6%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6516,22 +6037,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.4764084953876142,
-      "season_display": "47,6%",
+      "season_activity": 0.462329577909743,
+      "season_display": "46,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 508511,
-          "pct": 0.07039458738935588,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6541,15 +6055,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 8735529,
           "pct": 0.2095599414169698,
           "weight": 0.3
         }
       },
-      "activity": 0.661742973385665,
-      "activity_display": "66,2%",
+      "activity": 0.65681535226841,
+      "activity_display": "65,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "blubbb123",
@@ -6608,22 +6122,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.10479489097771452,
-      "season_display": "10,5%",
+      "season_activity": 0.0011991962924996899,
+      "season_display": "0,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8358010,
-          "pct": 0.5174812229085778,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 3592,
-          "pct": 0.0004972505174963104,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6633,15 +6140,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 69006,
           "pct": 0.0016554112884771394,
           "weight": 0.3
         }
       },
-      "activity": 0.33770445729472065,
-      "activity_display": "33,8%",
+      "activity": 0.3014459641548955,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "BlackHeiX",
@@ -6700,22 +6207,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.29115627193286403,
-      "season_display": "29,1%",
+      "season_activity": 0.1122213458653263,
+      "season_display": "11,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 13230400,
-          "pct": 0.8191523546358102,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 545552,
-          "pct": 0.07552227570187837,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6725,15 +6225,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 766278,
           "pct": 0.01838253559562481,
           "weight": 0.3
         }
       },
-      "activity": 0.4098455090969891,
-      "activity_display": "41,0%",
+      "activity": 0.3472182849733509,
+      "activity_display": "34,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Munsoned",
@@ -6792,22 +6292,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.182875837892473,
-      "season_display": "18,3%",
+      "season_activity": 0.030757219921592735,
+      "season_display": "3,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12112980,
-          "pct": 0.749967959294993,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 76753,
-          "pct": 0.010625130559408216,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6817,15 +6310,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2187747,
           "pct": 0.05248269831800128,
           "weight": 0.3
         }
       },
-      "activity": 0.40159730723890424,
-      "activity_display": "40,2%",
+      "activity": 0.3483557909490962,
+      "activity_display": "34,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Masterzin",
@@ -6884,22 +6377,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16180678533329304,
-      "season_display": "16,2%",
+      "season_activity": 0.03787939176774106,
+      "season_display": "3,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9687480,
-          "pct": 0.5997945680015206,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 143336,
-          "pct": 0.019842399826239185,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -6909,15 +6395,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1367794,
           "pct": 0.03281253264804945,
           "weight": 0.3
         }
       },
-      "activity": 0.5626378318419292,
-      "activity_display": "56,3%",
+      "activity": 0.5192632440939859,
+      "activity_display": "51,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rodrigo",
@@ -6976,22 +6462,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.028021120180856434,
-      "season_display": "2,8%",
+      "season_activity": 0.016781947475242715,
+      "season_display": "1,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 715800,
-          "pct": 0.04431833167918679,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 85800,
-          "pct": 0.011877531848881802,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7001,15 +6480,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3098073920632997,
-      "activity_display": "31,0%",
+      "activity": 0.30587368161633494,
+      "activity_display": "30,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xJeeane",
@@ -7068,22 +6547,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3281385597115075,
-      "season_display": "32,8%",
+      "season_activity": 0.12952206474564681,
+      "season_display": "13,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 14860980,
-          "pct": 0.9201087464623656,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 527142,
-          "pct": 0.07297372836693766,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7093,15 +6565,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3670563,
           "pct": 0.08805453765276229,
           "weight": 0.3
         }
       },
-      "activity": 0.42096977439037814,
-      "activity_display": "42,1%",
+      "activity": 0.3514540011523269,
+      "activity_display": "35,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AnnoraX",
@@ -7160,22 +6632,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1265016425261929,
-      "season_display": "12,7%",
+      "season_activity": 0.1159365641033353,
+      "season_display": "11,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 381596,
-          "pct": 0.052825392114287884,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7185,15 +6650,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 5738477,
           "pct": 0.13766251636765542,
           "weight": 0.3
         }
       },
-      "activity": 0.36585679843454244,
-      "activity_display": "36,6%",
+      "activity": 0.3621590209865423,
+      "activity_display": "36,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "rePlay",
@@ -7252,22 +6717,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1428823876501881,
-      "season_display": "14,3%",
+      "season_activity": 0.02566191342845933,
+      "season_display": "2,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 9210730,
-          "pct": 0.5702768750313442,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 114319,
-          "pct": 0.01582549607729975,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7277,15 +6735,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 458790,
           "pct": 0.011006088529119596,
           "weight": 0.3
         }
       },
-      "activity": 0.3508819517218156,
-      "activity_display": "35,1%",
+      "activity": 0.3098547857442105,
+      "activity_display": "31,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lover Of Manquaca",
@@ -7344,22 +6802,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.09619683322421085,
-      "season_display": "9,6%",
+      "season_activity": 0.003775837553885249,
+      "season_display": "0,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7463610,
-          "pct": 0.462104978351628,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7369,15 +6820,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 524654,
           "pct": 0.012586125179617498,
           "weight": 0.3
         }
       },
-      "activity": 0.2736688916284738,
-      "activity_display": "27,4%",
+      "activity": 0.24132154314385984,
+      "activity_display": "24,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "SEKRETIK",
@@ -7436,22 +6887,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.16748306081852649,
-      "season_display": "16,7%",
+      "season_activity": 0.03465882900603798,
+      "season_display": "3,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10726440,
-          "pct": 0.6641211590624425,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7461,15 +6905,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.35615989963305783,
-      "activity_display": "35,6%",
+      "activity": 0.3096714184986869,
+      "activity_display": "31,0%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Baby Bax Baba Bax",
@@ -7528,22 +6972,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.011572656686878112,
-      "season_display": "1,2%",
+      "season_activity": 7.045681468651071e-06,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 934000,
-          "pct": 0.057828055027047305,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7553,15 +6990,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 979,
           "pct": 2.3485604895503573e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.2895291798404073,
-      "activity_display": "29,0%",
+      "activity": 0.28548121598851406,
+      "activity_display": "28,5%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Omori UG)>",
@@ -7620,22 +7057,15 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.014180875506846805,
-      "season_display": "1,4%",
+      "season_activity": 0.0,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 1145200,
-          "pct": 0.07090437753423402,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7645,15 +7075,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3049633064273964,
-      "activity_display": "30,5%",
+      "activity": 0.3,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MAJØR",
@@ -7712,22 +7142,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0435254793577554,
-      "season_display": "4,4%",
+      "season_activity": 0.0042224501292853715,
+      "season_display": "0,4%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 3140700,
-          "pct": 0.1944545743291729,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 14885,
-          "pct": 0.002060571813177222,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7737,15 +7160,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 182169,
           "pct": 0.0043701217142073446,
           "weight": 0.3
         }
       },
-      "activity": 0.31523391777521437,
-      "activity_display": "31,5%",
+      "activity": 0.30147785754524986,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Kaizennnnnnnnnnnn",
@@ -7804,22 +7227,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.018526227107903172,
-      "season_display": "1,9%",
+      "season_activity": 0.008302043603437222,
+      "season_display": "0,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 734000,
-          "pct": 0.045445173864938675,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 41000,
-          "pct": 0.005675743657391071,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7829,15 +7245,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 39281,
           "pct": 0.0009423269110319467,
           "weight": 0.3
         }
       },
-      "activity": 0.2777025544877661,
-      "activity_display": "27,8%",
+      "activity": 0.27412409026120305,
+      "activity_display": "27,4%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "PunisherR93",
@@ -7896,22 +7312,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.638798093039605,
-      "season_display": "63,9%",
+      "season_activity": 0.3830508080642536,
+      "season_display": "38,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 11094620,
-          "pct": 0.6869168049937683,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 4275141,
-          "pct": 0.5918196198829884,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -7921,15 +7330,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 4062205,
           "pct": 0.09744978716500417,
           "weight": 0.3
         }
       },
-      "activity": 0.7540403254716632,
-      "activity_display": "75,4%",
+      "activity": 0.6645287757302902,
+      "activity_display": "66,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jacknnn2",
@@ -7988,22 +7397,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.1765467652102128,
-      "season_display": "17,7%",
+      "season_activity": 0.04057851987066491,
+      "season_display": "4,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10980340,
-          "pct": 0.6798412266977395,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8013,15 +7415,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1548463,
           "pct": 0.0371466702893832,
           "weight": 0.3
         }
       },
-      "activity": 0.3710448387568286,
-      "activity_display": "37,1%",
+      "activity": 0.32345595288798684,
+      "activity_display": "32,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Griffeyga",
@@ -8080,22 +7482,15 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.13270531695165766,
-      "season_display": "13,3%",
+      "season_activity": 0.005903020685347612,
+      "season_display": "0,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10172650,
-          "pct": 0.6298335802686218,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 30180,
-          "pct": 0.004177901062928354,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8105,15 +7500,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.3474163092959876,
-      "activity_display": "34,7%",
+      "activity": 0.3030355056027791,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jhonkarther",
@@ -8172,22 +7567,15 @@
       "events": "10/10",
       "ds": false,
       "cs": null,
-      "season_activity": 0.027518994135641243,
-      "season_display": "2,8%",
+      "season_activity": 0.00559313191616897,
+      "season_display": "0,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 1738400,
-          "pct": 0.10763200306104823,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 14428,
-          "pct": 0.001997308036313131,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8197,15 +7585,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 385046,
           "pct": 0.009237015549125708,
           "weight": 0.3
         }
       },
-      "activity": 0.30963164794747444,
-      "activity_display": "31,0%",
+      "activity": 0.30195759617065915,
+      "activity_display": "30,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MarchH",
@@ -8269,22 +7657,15 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1836306702345953,
-      "season_display": "18,4%",
+      "season_activity": 0.16086063877021053,
+      "season_display": "16,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 822422,
-          "pct": 0.11385015732192388,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8294,15 +7675,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.49506273844282556,
-      "activity_display": "49,5%",
+      "activity": 0.4870932274302909,
+      "activity_display": "48,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Deaths Brother",
@@ -8361,22 +7742,15 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.14440903628369925,
-      "season_display": "14,4%",
+      "season_activity": 0.0,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 11661990,
-          "pct": 0.7220451814184962,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8386,15 +7760,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.35054316269929475,
-      "activity_display": "35,1%",
+      "activity": 0.3,
+      "activity_display": "30,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "СТРАННИК",
@@ -8453,22 +7827,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.11115004308357299,
-      "season_display": "11,1%",
+      "season_activity": 0.002101113937071528,
+      "season_display": "0,2%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 8782480,
-          "pct": 0.543762030742979,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 10710,
-          "pct": 0.001482614989528253,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8478,15 +7845,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 876,
           "pct": 2.101469855818297e-05,
           "weight": 0.3
         }
       },
-      "activity": 0.3389025150792505,
-      "activity_display": "33,9%",
+      "activity": 0.30073538987797505,
+      "activity_display": "30,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Inlv1",
@@ -8545,22 +7912,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.13476152825269083,
-      "season_display": "13,5%",
+      "season_activity": 0.007278612285749514,
+      "season_display": "0,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10233600,
-          "pct": 0.6336072633027744,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 27503,
-          "pct": 0.003807316531932357,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8570,15 +7930,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 263894,
           "pct": 0.006330653951270704,
           "weight": 0.3
         }
       },
-      "activity": 0.34755409149992,
-      "activity_display": "34,8%",
+      "activity": 0.3029350709114905,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Soster",
@@ -8637,22 +7997,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.2072966364385927,
-      "season_display": "20,7%",
+      "season_activity": 0.07067227268718897,
+      "season_display": "7,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 10596320,
-          "pct": 0.6560648565783747,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 195452,
-          "pct": 0.02705696217864389,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8662,15 +8015,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 4507977,
           "pct": 0.10814358192034475,
           "weight": 0.3
         }
       },
-      "activity": 0.38027488593562936,
-      "activity_display": "38,0%",
+      "activity": 0.33245635862263806,
+      "activity_display": "33,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tiane",
@@ -8729,22 +8082,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.08644228126908836,
-      "season_display": "8,6%",
+      "season_activity": 0.03790807088733085,
+      "season_display": "3,8%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 3737800,
-          "pct": 0.23142366603864822,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 81248,
-          "pct": 0.011247385870139261,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8754,15 +8100,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 3059196,
           "pct": 0.07338822119908575,
           "weight": 0.3
         }
       },
-      "activity": 0.3434701447950607,
-      "activity_display": "34,3%",
+      "activity": 0.3264831711614456,
+      "activity_display": "32,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Matheus g",
@@ -8821,22 +8167,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.07305156433877906,
-      "season_display": "7,3%",
+      "season_activity": 0.03557868201576417,
+      "season_display": "3,6%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 2653480,
-          "pct": 0.16428863753016004,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 166693,
-          "pct": 0.023075774084914385,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8846,15 +8185,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 413317,
           "pct": 0.009915219365265423,
           "weight": 0.3
         }
       },
-      "activity": 0.3108222141852393,
-      "activity_display": "31,1%",
+      "activity": 0.2977067053721841,
+      "activity_display": "29,8%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "ßKATERINA ß",
@@ -8913,22 +8252,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0988307464462679,
-      "season_display": "9,9%",
+      "season_activity": 0.0,
+      "season_display": "0,0%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 7981240,
-          "pct": 0.49415373223133946,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -8938,15 +8270,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": null,
           "pct": 0.0,
           "weight": 0.3
         }
       },
-      "activity": 0.27459410226146513,
-      "activity_display": "27,5%",
+      "activity": 0.24000334100527135,
+      "activity_display": "24,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xxxJOCHARUIxxx",
@@ -9005,22 +8337,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.2070676198073889,
-      "season_display": "20,7%",
+      "season_activity": 0.04332323195687663,
+      "season_display": "4,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 12912000,
-          "pct": 0.7994388078257333,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 139296,
-          "pct": 0.019283131426827967,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -9030,15 +8355,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2234016,
           "pct": 0.05359266302986038,
           "weight": 0.3
         }
       },
-      "activity": 0.34835391463100474,
-      "activity_display": "34,8%",
+      "activity": 0.29104337888332543,
+      "activity_display": "29,1%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "NocBerserk",
@@ -9097,22 +8422,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.038036528110991875,
-      "season_display": "3,8%",
+      "season_activity": 0.03473734291244536,
+      "season_display": "3,5%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 119162,
-          "pct": 0.016495925992732557,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -9122,15 +8440,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1588202,
           "pct": 0.03809998433733255,
           "weight": 0.3
         }
       },
-      "activity": 0.3166343009127947,
-      "activity_display": "31,7%",
+      "activity": 0.31547958609330345,
+      "activity_display": "31,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "pikã",
@@ -9189,22 +8507,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.3361168092177488,
-      "season_display": "33,6%",
+      "season_activity": 0.15687865746279794,
+      "season_display": "15,7%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 13643290,
-          "pct": 0.8447161936509253,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 371838,
-          "pct": 0.05147456512382881,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -9214,15 +8525,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 11692597,
           "pct": 0.28049817501976543,
           "weight": 0.3
         }
       },
-      "activity": 0.4640947773534672,
-      "activity_display": "46,4%",
+      "activity": 0.40136142423923443,
+      "activity_display": "40,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cløwë",
@@ -9281,22 +8592,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03535790306858279,
-      "season_display": "3,5%",
+      "season_activity": 0.03329802341926623,
+      "season_display": "3,3%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": 0.0,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 74400,
-          "pct": 0.010299398246582821,
-          "weight": 0.2
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -9306,15 +8610,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 2604742,
           "pct": 0.062486150629952775,
           "weight": 0.3
         }
       },
-      "activity": 0.2609388194187215,
-      "activity_display": "26,1%",
+      "activity": 0.26021786154146065,
+      "activity_display": "26,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "EXPERT1",
@@ -9373,22 +8677,15 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.10930981670716147,
-      "season_display": "10,9%",
+      "season_activity": 0.03091111947235297,
+      "season_display": "3,1%",
       "season_cats": {
-        "support": {
-          "label": "Mutual Assistance",
-          "tab": "Season - Mutual Assistance",
-          "pts": 6071790,
-          "pct": 0.3759312700563978,
-          "weight": 0.2
-        },
-        "cleanup": {
-          "label": "Clean Up",
-          "tab": "Season - Clean Up",
-          "pts": 116029,
-          "pct": 0.0160622161176446,
-          "weight": 0.2
+        "crystal": {
+          "label": "Crystal Gold",
+          "tab": "Season - Crystal Gold",
+          "pts": null,
+          "pct": null,
+          "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
@@ -9398,15 +8695,15 @@
           "weight": 0.3
         },
         "defeat": {
-          "label": "Defeat",
+          "label": "Kills",
           "tab": "Season - Defeat",
           "pts": 1141695,
           "pct": 0.027388557386283912,
           "weight": 0.3
         }
       },
-      "activity": 0.3389945706756303,
-      "activity_display": "33,9%",
+      "activity": 0.31155502664344736,
+      "activity_display": "31,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "L A O K O",
@@ -9456,7 +8753,7 @@
   "summary": {
     "members_total": 100,
     "members_active": 100,
-    "activity_avg": 0.3832,
+    "activity_avg": 0.3477,
     "vs_ok": 86,
     "vs_other": 0,
     "vs_below_quota": 13,
@@ -20856,11 +20153,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T03:02:07Z",
-  "stand_berlin": "13.12.2026, 04:02",
+  "generated_at": "2026-12-13T19:00:00Z",
+  "stand_berlin": "13.12.2026, 20:00",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-13T03:02:07",
+  "snapshot": "2026-12-13T19:00:00",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -21119,13 +20416,13 @@
     },
     {
       "date": "2026-12-13",
-      "avg": 0.3832,
+      "avg": 0.3477,
       "n": 100,
       "source": "live"
     }
   ],
   "presence": {
-    "as_of": "2026-12-13T04:02:13+01:00",
+    "as_of": "2026-12-13T20:01:02+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-13",
