@@ -20153,11 +20153,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T13:35:48Z",
-  "stand_berlin": "14.12.2026, 14:35",
+  "generated_at": "2026-12-14T13:54:38Z",
+  "stand_berlin": "14.12.2026, 14:54",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-14T13:35:48",
+  "snapshot": "2026-12-14T13:54:38",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20422,7 +20422,7 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-14T14:35:53+01:00",
+    "as_of": "2026-12-14T14:54:47+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-13",
