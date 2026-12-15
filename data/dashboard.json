@@ -24,7 +24,7 @@
     "VSLastDate": "2026-12-11",
     "VSWeekMode": "push",
     "VSWeekMin": "7.200.000",
-    "GameDate": "2026-12-14",
+    "GameDate": "2026-12-15",
     "VSWeekYear": "2026",
     "VSWeekNumber": "51"
   },
@@ -42,21 +42,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.36935394479459094,
-      "season_display": "36,9%",
+      "season_activity": 0.4993017791027198,
+      "season_display": "49,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 13273710,
+          "pct": 0.44599056840713747,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 271755,
-          "pct": 0.17717863776746637,
+          "pct": 0.015683994251712654,
           "weight": 0.3
         },
         "defeat": {
@@ -67,8 +67,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6296812977098092,
-      "activity_display": "63,0%",
+      "activity": 0.6751630397176543,
+      "activity_display": "67,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DiViNE10",
@@ -132,21 +132,21 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.11867242163972416,
-      "season_display": "11,9%",
+      "season_activity": 0.12184031111246867,
+      "season_display": "12,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7979520,
+          "pct": 0.2681082124301436,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 583776,
-          "pct": 0.38060987448746275,
+          "pct": 0.03369188948975293,
           "weight": 0.3
         },
         "defeat": {
@@ -157,8 +157,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.04153534757390345,
-      "activity_display": "4,2%",
+      "activity": 0.042644108889364034,
+      "activity_display": "4,3%",
       "vs_flag": "",
       "ds_master": {
         "name": "Icey786",
@@ -222,33 +222,33 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.6,
-      "season_display": "60,0%",
+      "season_activity": 0.7368449923758038,
+      "season_display": "73,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 29762311,
+          "pct": 1.0,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 1533791,
-          "pct": 1.0,
+          "pct": 0.08852079714201617,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 1429626,
+          "pct": 0.034295844110663116,
           "weight": 0.3
         }
       },
-      "activity": 0.7229311752914098,
-      "activity_display": "72,3%",
+      "activity": 0.7708269226229412,
+      "activity_display": "77,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "mandarin",
@@ -319,7 +319,7 @@
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.4
         },
         "conquest": {
@@ -402,21 +402,21 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.3854770286388087,
-      "season_display": "38,5%",
+      "season_activity": 0.42508504059255203,
+      "season_display": "42,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7942970,
+          "pct": 0.2668801491927156,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 376622,
-          "pct": 0.2455497522152627,
+          "pct": 0.021736259804119605,
           "weight": 0.3
         },
         "defeat": {
@@ -427,8 +427,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.629916960023583,
-      "activity_display": "63,0%",
+      "activity": 0.6437797642073932,
+      "activity_display": "64,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "LaLaLanD",
@@ -492,21 +492,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.01377863255677225,
-      "season_display": "1,4%",
+      "season_activity": 0.23934408386375436,
+      "season_display": "23,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15634251,
+          "pct": 0.5253036634151158,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 891988,
+          "pct": 0.051479953136452566,
           "weight": 0.3
         },
         "defeat": {
@@ -517,8 +517,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3256815309724187,
-      "activity_display": "32,6%",
+      "activity": 0.4046294389298625,
+      "activity_display": "40,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sosiskaa",
@@ -582,21 +582,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.39415487169013586,
-      "season_display": "39,4%",
+      "season_activity": 0.4289336545563187,
+      "season_display": "42,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7467910,
+          "pct": 0.2509183510648753,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 367897,
-          "pct": 0.2398612327233632,
+          "pct": 0.021232707524138767,
           "weight": 0.3
         },
         "defeat": {
@@ -607,8 +607,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6367841108009543,
-      "activity_display": "63,7%",
+      "activity": 0.6489566848041184,
+      "activity_display": "64,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gabi Vampira",
@@ -667,33 +667,33 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.04557139792840094,
-      "season_display": "4,6%",
+      "season_activity": 0.18815121925223827,
+      "season_display": "18,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12658951,
+          "pct": 0.4253349479480945,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 232990,
-          "pct": 0.15190465976133646,
+          "pct": 0.01344672157166025,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 1942974,
+          "pct": 0.04661074533834132,
           "weight": 0.3
         }
       },
-      "activity": 0.3941467744854237,
-      "activity_display": "39,4%",
+      "activity": 0.4440497119487667,
+      "activity_display": "44,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Banu89",
@@ -757,21 +757,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3312740009302723,
-      "season_display": "33,1%",
+      "season_activity": 0.46779340643445955,
+      "season_display": "46,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 11835820,
+          "pct": 0.39767812385268064,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 126497,
-          "pct": 0.08247342695321593,
+          "pct": 0.007300613496932515,
           "weight": 0.3
         },
         "defeat": {
@@ -782,8 +782,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6236740167410679,
-      "activity_display": "62,4%",
+      "activity": 0.6714558086675334,
+      "activity_display": "67,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Königinnenreich",
@@ -847,21 +847,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.005212351848570966,
-      "season_display": "0,5%",
+      "season_activity": 0.14346594195229082,
+      "season_display": "14,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10334620,
+          "pct": 0.34723849233347504,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 3600,
-          "pct": 0.0023471255210129674,
+          "pct": 0.0002077694221124379,
           "weight": 0.3
         },
         "defeat": {
@@ -872,8 +872,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3028249542257733,
-      "activity_display": "30,3%",
+      "activity": 0.35121371076207525,
+      "activity_display": "35,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Juliani86",
@@ -937,21 +937,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.03063637748548786,
-      "season_display": "3,1%",
+      "season_activity": 0.0853929093870077,
+      "season_display": "8,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 5894590,
+          "pct": 0.19805552062136572,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 137232,
-          "pct": 0.08947242486101431,
+          "pct": 0.007920170370926133,
           "weight": 0.3
         },
         "defeat": {
@@ -962,8 +962,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31072273211992074,
-      "activity_display": "31,1%",
+      "activity": 0.3298875182854527,
+      "activity_display": "33,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Bazïinga",
@@ -1027,14 +1027,14 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.02216260487647999,
-      "season_display": "2,2%",
+      "season_activity": 0.22955066691238846,
+      "season_display": "23,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15430870,
+          "pct": 0.5184701550897711,
           "weight": 0.4
         },
         "conquest": {
@@ -1052,8 +1052,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31067249564024485,
-      "activity_display": "31,1%",
+      "activity": 0.3832583173528128,
+      "activity_display": "38,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DesertSniper",
@@ -1117,21 +1117,21 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.05541129846088336,
-      "season_display": "5,5%",
+      "season_activity": 0.04566951035489643,
+      "season_display": "4,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 2886800,
+          "pct": 0.09699515605491792,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 272268,
-          "pct": 0.1775131031542107,
+          "pct": 0.015713601394363678,
           "weight": 0.3
         },
         "defeat": {
@@ -1142,8 +1142,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.28954006421333234,
-      "activity_display": "29,0%",
+      "activity": 0.2861304383762369,
+      "activity_display": "28,6%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Bruna Laïs",
@@ -1207,21 +1207,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.038121142886088644,
-      "season_display": "3,8%",
+      "season_activity": 0.12882234843115195,
+      "season_display": "12,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9091830,
+          "pct": 0.3054813183021977,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 176640,
-          "pct": 0.11516562556436959,
+          "pct": 0.010194552978316953,
           "weight": 0.3
         },
         "defeat": {
@@ -1232,8 +1232,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31345766469199304,
-      "activity_display": "31,3%",
+      "activity": 0.3452030866327652,
+      "activity_display": "34,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Andressita MD",
@@ -1297,21 +1297,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16470989812688483,
-      "season_display": "16,5%",
+      "season_activity": 0.6051345247685241,
+      "season_display": "60,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15205880,
+          "pct": 0.5109105942747524,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": 326900,
-          "pct": 0.21313203689420526,
+          "pts": 17326900,
+          "pct": 1.0,
           "weight": 0.3
         },
         "defeat": {
@@ -1322,8 +1322,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5076484643444097,
-      "activity_display": "50,8%",
+      "activity": 0.6617970836689835,
+      "activity_display": "66,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cmdr William T Riker",
@@ -1387,21 +1387,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16455176812525713,
-      "season_display": "16,5%",
+      "season_activity": 0.21061049704192197,
+      "season_display": "21,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12641541,
+          "pct": 0.42474997993267394,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 694646,
-          "pct": 0.45289482074154824,
+          "pct": 0.04009061055353237,
           "weight": 0.3
         },
         "defeat": {
@@ -1412,8 +1412,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.35508243244482496,
-      "activity_display": "35,5%",
+      "activity": 0.3712029875656576,
+      "activity_display": "37,1%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Eisen024",
@@ -1477,21 +1477,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.05453824656088056,
-      "season_display": "5,5%",
+      "season_activity": 0.17197150088865829,
+      "season_display": "17,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10984810,
+          "pct": 0.36908457814314216,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 169400,
-          "pct": 0.11044529534988795,
+          "pct": 0.009776705584957494,
           "weight": 0.3
         },
         "defeat": {
@@ -1502,8 +1502,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3205467350972585,
-      "activity_display": "32,1%",
+      "activity": 0.3616483741119807,
+      "activity_display": "36,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "0 AÇOUGUEIRO",
@@ -1562,21 +1562,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.06406345671520634,
-      "season_display": "6,4%",
+      "season_activity": 0.1530879007295904,
+      "season_display": "15,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7941390,
+          "pct": 0.26682706191733563,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 99318,
-          "pct": 0.06475328124887941,
+          "pct": 0.005732012073711974,
           "weight": 0.3
         },
         "defeat": {
@@ -1587,8 +1587,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3230224771307439,
-      "activity_display": "32,3%",
+      "activity": 0.3541810325357783,
+      "activity_display": "35,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rico 2026",
@@ -1652,21 +1652,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.49735610456416335,
-      "season_display": "49,7%",
+      "season_activity": 0.7342038035903462,
+      "season_display": "73,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 28917221,
+          "pct": 0.9716053635754294,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 851440,
-          "pct": 0.5551212648920224,
+          "pct": 0.049139776878726144,
           "weight": 0.3
         },
         "defeat": {
@@ -1677,8 +1677,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6796778736603424,
-      "activity_display": "68,0%",
+      "activity": 0.7625745683195063,
+      "activity_display": "76,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lana 67",
@@ -1742,21 +1742,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.30702885856026013,
-      "season_display": "30,7%",
+      "season_activity": 0.5176931124316286,
+      "season_display": "51,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 16151330,
+          "pct": 0.5426772806721898,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 35936,
-          "pct": 0.023429528534200553,
+          "pct": 0.0020740005425090467,
           "weight": 0.3
         },
         "defeat": {
@@ -1767,8 +1767,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4092375153004566,
-      "activity_display": "40,9%",
+      "activity": 0.48297000415543556,
+      "activity_display": "48,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Relapse94",
@@ -1832,21 +1832,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0662300143891834,
-      "season_display": "6,6%",
+      "season_activity": 0.18834883160621532,
+      "season_display": "18,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 13578020,
+          "pct": 0.45621524484439396,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 338610,
-          "pct": 0.22076671463061134,
+          "pct": 0.01954244556152572,
           "weight": 0.3
         },
         "defeat": {
@@ -1857,8 +1857,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32406253042785427,
-      "activity_display": "32,4%",
+      "activity": 0.3668041164538154,
+      "activity_display": "36,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Everton 123456",
@@ -1922,21 +1922,21 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.06082842852476035,
-      "season_display": "6,1%",
+      "season_activity": 0.04896319161815153,
+      "season_display": "4,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1643020,
+          "pct": 0.05520471847767467,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 190415,
-          "pct": 0.12414664057880115,
+          "pct": 0.01098955958653885,
           "weight": 0.3
         },
         "defeat": {
@@ -1947,8 +1947,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3281774323505827,
-      "activity_display": "32,8%",
+      "activity": 0.32402459943326967,
+      "activity_display": "32,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "damboddambod",
@@ -2012,21 +2012,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.03972972405418498,
-      "season_display": "4,0%",
+      "season_activity": 0.15945926261958948,
+      "season_display": "15,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 11038510,
+          "pct": 0.3708888735152321,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 160568,
-          "pct": 0.10468701407166948,
+          "pct": 0.009266977936041646,
           "weight": 0.3
         },
         "defeat": {
@@ -2037,8 +2037,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3185026266723614,
-      "activity_display": "31,9%",
+      "activity": 0.360407965170253,
+      "activity_display": "36,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ougat",
@@ -2102,21 +2102,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.04388309503985093,
-      "season_display": "4,4%",
+      "season_activity": 0.19743652118301536,
+      "season_display": "19,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 14362420,
+          "pct": 0.48257072510263066,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 221421,
-          "pct": 0.14436191110783672,
+          "pct": 0.012779031448210586,
           "weight": 0.3
         },
         "defeat": {
@@ -2127,8 +2127,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3153590832639478,
-      "activity_display": "31,5%",
+      "activity": 0.36910278241405536,
+      "activity_display": "36,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Megalocasiadon",
@@ -2187,21 +2187,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.00767350029031102,
-      "season_display": "0,8%",
+      "season_activity": 0.10758583230930618,
+      "season_display": "10,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7789770,
+          "pct": 0.26173269945334554,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 26816,
-          "pct": 0.017483477214301036,
+          "pct": 0.001547651339824204,
           "weight": 0.3
         },
         "defeat": {
@@ -2212,8 +2212,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.24661307679809708,
-      "activity_display": "24,7%",
+      "activity": 0.2815823930047454,
+      "activity_display": "28,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jazzcat78",
@@ -2277,21 +2277,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1318780464640833,
-      "season_display": "13,2%",
+      "season_activity": 0.227476063580219,
+      "season_display": "22,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 13313150,
+          "pct": 0.44731573431915284,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 467402,
-          "pct": 0.304736434103473,
+          "pct": 0.026975512065054913,
           "weight": 0.3
         },
         "defeat": {
@@ -2302,8 +2302,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3535414947463552,
-      "activity_display": "35,4%",
+      "activity": 0.3870008007370027,
+      "activity_display": "38,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Filippos4Paok",
@@ -2367,21 +2367,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.004160290460373512,
-      "season_display": "0,4%",
+      "season_activity": 0.08137390096708579,
+      "season_display": "8,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 5873730,
+          "pct": 0.1973546341881852,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 9694,
-          "pct": 0.006320287444638807,
+          "pct": 0.0005594768827661035,
           "weight": 0.3
         },
         "defeat": {
@@ -2392,8 +2392,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3025697700849187,
-      "activity_display": "30,3%",
+      "activity": 0.329594533762268,
+      "activity_display": "33,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Dani Earth",
@@ -2457,21 +2457,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.015536545343969444,
-      "season_display": "1,6%",
+      "season_activity": 0.07888060949988984,
+      "season_display": "7,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 5714940,
+          "pct": 0.19201936301250264,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 75520,
-          "pct": 0.049237477596360914,
+          "pct": 0.00435854076609203,
           "weight": 0.3
         },
         "defeat": {
@@ -2482,8 +2482,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2505228008934051,
-      "activity_display": "25,1%",
+      "activity": 0.27269322334797724,
+      "activity_display": "27,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Itamar1130",
@@ -2547,21 +2547,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.04585499716926866,
-      "season_display": "4,6%",
+      "season_activity": 0.17443626655917002,
+      "season_display": "17,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 11874510,
+          "pct": 0.39897809010866125,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 173940,
-          "pct": 0.11340528142360987,
+          "pct": 0.010038725911732624,
           "weight": 0.3
         },
         "defeat": {
@@ -2572,8 +2572,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.316049249009244,
-      "activity_display": "31,6%",
+      "activity": 0.3610526932957095,
+      "activity_display": "36,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Squatislav",
@@ -2637,21 +2637,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.03545014303307981,
-      "season_display": "3,5%",
+      "season_activity": 0.1332939614085042,
+      "season_display": "13,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9009190,
+          "pct": 0.3027046522025793,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 130346,
-          "pct": 0.08498289532276562,
+          "pct": 0.00752275363740773,
           "weight": 0.3
         },
         "defeat": {
@@ -2662,8 +2662,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31875880108244065,
-      "activity_display": "31,9%",
+      "activity": 0.3530041375138392,
+      "activity_display": "35,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Alex000392",
@@ -2727,21 +2727,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.05508268842333559,
-      "season_display": "5,5%",
+      "season_activity": 0.11961949855820675,
+      "season_display": "12,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8177280,
+          "pct": 0.2747528577333931,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 254456,
-          "pct": 0.16590004765968766,
+          "pct": 0.014685604464734027,
           "weight": 0.3
         },
         "defeat": {
@@ -2752,8 +2752,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32572429695084026,
-      "activity_display": "32,6%",
+      "activity": 0.34831218049804513,
+      "activity_display": "34,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Erdbeermarmelade",
@@ -2817,21 +2817,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0028872328891647843,
-      "season_display": "0,3%",
+      "season_activity": 0.1374342653205767,
+      "season_display": "13,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10113350,
+          "pct": 0.33980392181238883,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 7710,
-          "pct": 0.005026760490836105,
+          "pct": 0.00044497284569080446,
           "weight": 0.3
         },
         "defeat": {
@@ -2842,8 +2842,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30101053151120766,
-      "activity_display": "30,1%",
+      "activity": 0.34810199286220184,
+      "activity_display": "34,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Optimus Bob",
@@ -2907,21 +2907,21 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.01929384168413058,
-      "season_display": "1,9%",
+      "season_activity": 0.025797054694630554,
+      "season_display": "2,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1243048,
+          "pct": 0.041765842712953305,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 57231,
-          "pct": 0.037313427970303646,
+          "pct": 0.003303014388032481,
           "weight": 0.3
         },
         "defeat": {
@@ -2932,8 +2932,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3067528445894457,
-      "activity_display": "30,7%",
+      "activity": 0.30902896914312067,
+      "activity_display": "30,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lord Rembe",
@@ -2997,21 +2997,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.01640251157518967,
-      "season_display": "1,6%",
+      "season_activity": 0.05059746665133073,
+      "season_display": "5,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3572210,
+          "pct": 0.12002461771197807,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 77490,
-          "pct": 0.05052187683980412,
+          "pct": 0.004472236810970225,
           "weight": 0.3
         },
         "defeat": {
@@ -3022,8 +3022,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.24574087905131636,
-      "activity_display": "24,6%",
+      "activity": 0.25770911332796576,
+      "activity_display": "25,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Hassleham",
@@ -3087,21 +3087,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.04153494238977398,
-      "season_display": "4,2%",
+      "season_activity": 0.17362028775014576,
+      "season_display": "17,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12308130,
+          "pct": 0.4135475232417268,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 186974,
-          "pct": 0.12190317976829959,
+          "pct": 0.010790966647236378,
           "weight": 0.3
         },
         "defeat": {
@@ -3112,8 +3112,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31799517029228247,
-      "activity_display": "31,8%",
+      "activity": 0.3642250411684126,
+      "activity_display": "36,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "JazzHandsThomas",
@@ -3177,21 +3177,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.013862342351235077,
-      "season_display": "1,4%",
+      "season_activity": 0.12717010703203502,
+      "season_display": "12,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9252150,
+          "pct": 0.3108679967761912,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 61922,
-          "pct": 0.04037186292004582,
+          "pct": 0.003573749487790661,
           "weight": 0.3
         },
         "defeat": {
@@ -3202,8 +3202,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3053796986558078,
-      "activity_display": "30,5%",
+      "activity": 0.34503741629408774,
+      "activity_display": "34,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Diniz Infaaaa",
@@ -3267,21 +3267,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.006384283377875643,
-      "season_display": "0,6%",
+      "season_activity": 0.1120068513548133,
+      "season_display": "11,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8045900,
+          "pct": 0.2703385499869281,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 14095,
-          "pct": 0.00918964839407716,
+          "pct": 0.0008134750012985588,
           "weight": 0.3
         },
         "defeat": {
@@ -3292,8 +3292,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3022344991822565,
-      "activity_display": "30,2%",
+      "activity": 0.3392023979741846,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Fred67290",
@@ -3357,21 +3357,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.027986503555024446,
-      "season_display": "2,8%",
+      "season_activity": 0.07106163392014458,
+      "season_display": "7,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 5051240,
+          "pct": 0.16971934739879574,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 139178,
-          "pct": 0.0907411766009841,
+          "pct": 0.008032481286323577,
           "weight": 0.3
         },
         "defeat": {
@@ -3382,8 +3382,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30979527624425857,
-      "activity_display": "31,0%",
+      "activity": 0.32487157187205057,
+      "activity_display": "32,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AndreResende",
@@ -3447,21 +3447,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.05794156393994146,
-      "season_display": "5,8%",
+      "season_activity": 0.12436766832276462,
+      "season_display": "12,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7910180,
+          "pct": 0.2657784202308752,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 223723,
-          "pct": 0.14586276748266225,
+          "pct": 0.012911888450905818,
           "weight": 0.3
         },
         "defeat": {
@@ -3472,8 +3472,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3254425141916605,
-      "activity_display": "32,5%",
+      "activity": 0.34869165072564856,
+      "activity_display": "34,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "chalako77",
@@ -3537,21 +3537,21 @@
       "events": "10/10",
       "ds": false,
       "cs": true,
-      "season_activity": 0.04127539331046112,
-      "season_display": "4,1%",
+      "season_activity": 0.13902543416185947,
+      "season_display": "13,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9615800,
+          "pct": 0.3230864699989191,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 176602,
-          "pct": 0.11514085035053667,
+          "pct": 0.010192359856639098,
           "weight": 0.3
         },
         "defeat": {
@@ -3562,8 +3562,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3144463876586614,
-      "activity_display": "31,4%",
+      "activity": 0.3486589019566508,
+      "activity_display": "34,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ringwraiths",
@@ -3627,21 +3627,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.007555064807435192,
-      "season_display": "0,8%",
+      "season_activity": 0.0660001419160696,
+      "season_display": "6,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 4139006,
+          "pct": 0.1390687033678265,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 162734,
+          "pct": 0.009391985871679297,
           "weight": 0.3
         },
         "defeat": {
@@ -3652,8 +3652,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3026442726826023,
-      "activity_display": "30,3%",
+      "activity": 0.32310004967062433,
+      "activity_display": "32,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Millanoo",
@@ -3717,21 +3717,21 @@
       "events": "10/10",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0006121670114462763,
-      "season_display": "0,1%",
+      "season_activity": 0.10262272609976433,
+      "season_display": "10,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7603440,
+          "pct": 0.25547209690806605,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 1000,
-          "pct": 0.0006519793113924909,
+          "pct": 5.7713728364566077e-05,
           "weight": 0.3
         },
         "defeat": {
@@ -3742,8 +3742,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.24776287445927755,
-      "activity_display": "24,8%",
+      "activity": 0.28346657014018883,
+      "activity_display": "28,3%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "AJ die Beste",
@@ -3807,21 +3807,21 @@
       "events": "10/10",
       "ds": true,
       "cs": true,
-      "season_activity": 0.00207078263847169,
-      "season_display": "0,2%",
+      "season_activity": 0.12106440036836048,
+      "season_display": "12,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8843120,
+          "pct": 0.29712477636565254,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 8300,
+          "pct": 0.00047902394542589845,
           "weight": 0.3
         },
         "defeat": {
@@ -3832,8 +3832,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3010733521401107,
-      "activity_display": "30,1%",
+      "activity": 0.3427211183455718,
+      "activity_display": "34,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "73Katy",
@@ -3897,14 +3897,14 @@
       "events": "—",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0007915128637423018,
-      "season_display": "0,1%",
+      "season_activity": 0.21411985285723273,
+      "season_display": "21,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15872861,
+          "pct": 0.5333208499837261,
           "weight": 0.4
         },
         "conquest": {
@@ -3922,8 +3922,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30038282800256966,
-      "activity_display": "30,0%",
+      "activity": 0.3750477470002913,
+      "activity_display": "37,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Random Attacks",
@@ -3987,21 +3987,21 @@
       "events": "10/10",
       "ds": null,
       "cs": null,
-      "season_activity": 0.041364106926767244,
-      "season_display": "4,1%",
+      "season_activity": 0.03969395395028086,
+      "season_display": "4,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 2516800,
+          "pct": 0.08456332574442892,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 199100,
-          "pct": 0.12980908089824494,
+          "pct": 0.011490803317385107,
           "weight": 0.3
         },
         "defeat": {
@@ -4012,7 +4012,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3161841342838236,
+      "activity": 0.31559958074205335,
       "activity_display": "31,6%",
       "vs_flag": "OK",
       "ds_master": {
@@ -4077,14 +4077,14 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0009758592690737596,
-      "season_display": "0,1%",
+      "season_activity": 0.0626914968753067,
+      "season_display": "6,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 4592000,
+          "pct": 0.15428909401558233,
           "weight": 0.4
         },
         "conquest": {
@@ -4102,8 +4102,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3003415507441758,
-      "activity_display": "30,0%",
+      "activity": 0.32194202390635734,
+      "activity_display": "32,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "TheStarks",
@@ -4162,21 +4162,21 @@
       "events": "10/10",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0010896988968142683,
-      "season_display": "0,1%",
+      "season_activity": 0.008426041722718778,
+      "season_display": "0,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 618824,
+          "pct": 0.020792202594751463,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 5500,
-          "pct": 0.0035858862126587,
+          "pct": 0.00031742550600511344,
           "weight": 0.3
         },
         "defeat": {
@@ -4187,8 +4187,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.212422644613885,
-      "activity_display": "21,2%",
+      "activity": 0.21499036460295157,
+      "activity_display": "21,5%",
       "vs_flag": "1/4 below",
       "ds_master": {
         "name": "Yuna",
@@ -4252,21 +4252,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.051019596344312586,
-      "season_display": "5,1%",
+      "season_activity": 0.1240065345680712,
+      "season_display": "12,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8542840,
+          "pct": 0.2870355060801562,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 234616,
-          "pct": 0.15296477812166065,
+          "pct": 0.013540564093981034,
           "weight": 0.3
         },
         "defeat": {
@@ -4277,8 +4277,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.20861991705384275,
-      "activity_display": "20,9%",
+      "activity": 0.23416534543215828,
+      "activity_display": "23,4%",
       "vs_flag": "3/5 below",
       "ds_master": {
         "name": "ReflexX",
@@ -4337,21 +4337,21 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.01202269385856111,
-      "season_display": "1,2%",
+      "season_activity": 0.11950486997899956,
+      "season_display": "12,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8319370,
+          "pct": 0.27952701656803464,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 24280,
-          "pct": 0.015830057680609678,
+          "pct": 0.0014012893246916644,
           "weight": 0.3
         },
         "defeat": {
@@ -4362,8 +4362,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3042792176296188,
-      "activity_display": "30,4%",
+      "activity": 0.34189797927177223,
+      "activity_display": "34,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ImpAugustus",
@@ -4422,21 +4422,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03185689224596626,
-      "season_display": "3,2%",
+      "season_activity": 0.14266556679942344,
+      "season_display": "14,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9802320,
+          "pct": 0.32935345645706077,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 117415,
-          "pct": 0.07655215084714932,
+          "pct": 0.006776457415925526,
           "weight": 0.3
         },
         "defeat": {
@@ -4447,8 +4447,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31661078540213244,
-      "activity_display": "31,7%",
+      "activity": 0.3553938214958424,
+      "activity_display": "35,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gubalibre",
@@ -4507,14 +4507,14 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.0010633653374877824,
-      "season_display": "0,1%",
+      "season_activity": 0.020806455852199493,
+      "season_display": "2,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1469000,
+          "pct": 0.04935772628677928,
           "weight": 0.4
         },
         "conquest": {
@@ -4532,8 +4532,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3003721778681207,
-      "activity_display": "30,0%",
+      "activity": 0.3072822595482698,
+      "activity_display": "30,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Zettovic",
@@ -4592,21 +4592,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.047028327914274456,
-      "season_display": "4,7%",
+      "season_activity": 0.21926789453466813,
+      "season_display": "21,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15505291,
+          "pct": 0.5209706665587898,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 202764,
-          "pct": 0.13219793309518701,
+          "pct": 0.011702266418112877,
           "weight": 0.3
         },
         "defeat": {
@@ -4617,8 +4617,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3182334317348784,
-      "activity_display": "31,8%",
+      "activity": 0.3785172800520161,
+      "activity_display": "37,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xXxJoKeRxXx",
@@ -4677,21 +4677,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3318705359132703,
-      "season_display": "33,2%",
+      "season_activity": 0.440758088007127,
+      "season_display": "44,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9298250,
+          "pct": 0.31241693563379536,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 90191,
-          "pct": 0.05880266607380014,
+          "pct": 0.005205258874928579,
           "weight": 0.3
         },
         "defeat": {
@@ -4702,8 +4702,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6228370693351803,
-      "activity_display": "62,3%",
+      "activity": 0.6609477125680301,
+      "activity_display": "66,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DUNGEON KEEPER",
@@ -4762,21 +4762,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.02510231459831057,
-      "season_display": "2,5%",
+      "season_activity": 0.14568258720248403,
+      "season_display": "14,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10594130,
+          "pct": 0.355957909316921,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 122296,
-          "pct": 0.07973446186605607,
+          "pct": 0.007058158124072973,
           "weight": 0.3
         },
         "defeat": {
@@ -4787,8 +4787,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3087858101094087,
-      "activity_display": "30,9%",
+      "activity": 0.3509889055208694,
+      "activity_display": "35,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tomatofake",
@@ -4847,21 +4847,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.002668223947252261,
-      "season_display": "0,3%",
+      "season_activity": 0.04513430783940609,
+      "season_display": "4,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3338800,
+          "pct": 0.11218214875854231,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 13500,
-          "pct": 0.008801720703798628,
+          "pct": 0.0007791353329216421,
           "weight": 0.3
         },
         "defeat": {
@@ -4872,8 +4872,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3009338783815383,
-      "activity_display": "30,1%",
+      "activity": 0.3157970077437921,
+      "activity_display": "31,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Nakama Tskulaxo",
@@ -4932,21 +4932,21 @@
       "events": "",
       "ds": null,
       "cs": true,
-      "season_activity": 0.003117278078404609,
-      "season_display": "0,3%",
+      "season_activity": 0.10242999740676759,
+      "season_display": "10,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7525420,
+          "pct": 0.25285066068962186,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 10251,
-          "pct": 0.006683439921084424,
+          "pct": 0.0005916234294651669,
           "weight": 0.3
         },
         "defeat": {
@@ -4957,8 +4957,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30407400820055763,
-      "activity_display": "30,4%",
+      "activity": 0.3388334599654847,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "RubiA",
@@ -5017,21 +5017,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.0342891138360657,
-      "season_display": "3,4%",
+      "season_activity": 0.14214581155263034,
+      "season_display": "14,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9590290,
+          "pct": 0.32222934569832296,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 117989,
-          "pct": 0.07692638697188861,
+          "pct": 0.0068095850960067875,
           "weight": 0.3
         },
         "defeat": {
@@ -5042,8 +5042,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31343893577773324,
-      "activity_display": "31,3%",
+      "activity": 0.3511887799785309,
+      "activity_display": "35,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Draurg v2",
@@ -5102,21 +5102,21 @@
       "events": "",
       "ds": null,
       "cs": false,
-      "season_activity": 0.043008508452411116,
-      "season_display": "4,3%",
+      "season_activity": 0.17085461415711625,
+      "season_display": "17,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12081290,
+          "pct": 0.4059258032751556,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 193652,
-          "pct": 0.12625709760977866,
+          "pct": 0.01117637892525495,
           "weight": 0.3
         },
         "defeat": {
@@ -5127,8 +5127,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.25782879650463536,
-      "activity_display": "25,8%",
+      "activity": 0.3025749335012822,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Southwest01",
@@ -5187,21 +5187,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.002382577433106868,
-      "season_display": "0,2%",
+      "season_activity": 0.00930449443558068,
+      "season_display": "0,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 514000,
+          "pct": 0.01727016426916579,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 800,
+          "pct": 4.6170982691652864e-05,
           "weight": 0.3
         },
         "defeat": {
@@ -5212,8 +5212,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.25247760245053685,
-      "activity_display": "25,2%",
+      "activity": 0.2549002734014027,
+      "activity_display": "25,5%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Xx RvE Xx",
@@ -5272,33 +5272,33 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.3460075720877225,
-      "season_display": "34,6%",
+      "season_activity": 0.3682806551244043,
+      "season_display": "36,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 2044947,
+          "pct": 0.06870928134579335,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 235220,
-          "pct": 0.1533585736257417,
+          "pct": 0.013575423185913232,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 5102857,
+          "pct": 0.12241438543437658,
           "weight": 0.3
         }
       },
-      "activity": 0.6458726777011907,
-      "activity_display": "64,6%",
+      "activity": 0.6536682567640293,
+      "activity_display": "65,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "User1904",
@@ -5357,33 +5357,33 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.10150711537621487,
-      "season_display": "10,2%",
+      "season_activity": 0.10915420580523588,
+      "season_display": "10,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 4724480,
+          "pct": 0.15874036125756497,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 518969,
-          "pct": 0.3383570512540496,
+          "pct": 0.029951635895630494,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 5095667,
+          "pct": 0.12224190177840245,
           "weight": 0.3
         }
       },
-      "activity": 0.34373853794150394,
-      "activity_display": "34,4%",
+      "activity": 0.34641501959166127,
+      "activity_display": "34,6%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Outerspace Chase",
@@ -5442,33 +5442,33 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.014792188740588394,
-      "season_display": "1,5%",
+      "season_activity": 0.2249534706067875,
+      "season_display": "22,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 15156080,
+          "pct": 0.5092373371140433,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 373470,
+          "pct": 0.021554346132314495,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": 2055380,
-          "pct": 0.04930729580196132,
+          "pts": 2055386,
+          "pct": 0.049307439738252815,
           "weight": 0.3
         }
       },
-      "activity": 0.3353933177334208,
-      "activity_display": "33,5%",
+      "activity": 0.4089497663865905,
+      "activity_display": "40,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "WT1110",
@@ -5527,21 +5527,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.08006698756879543,
-      "season_display": "8,0%",
+      "season_activity": 0.09264984472180912,
+      "season_display": "9,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 5765560,
+          "pct": 0.19372017179714304,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 364064,
-          "pct": 0.23736219602279582,
+          "pct": 0.021011490803317386,
           "weight": 0.3
         },
         "defeat": {
@@ -5552,8 +5552,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3283369433103747,
-      "activity_display": "32,8%",
+      "activity": 0.3327409433139295,
+      "activity_display": "33,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Valério",
@@ -5612,14 +5612,14 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 2.390781801722049e-05,
-      "season_display": "0,0%",
+      "season_activity": 0.007133570773961738,
+      "season_display": "0,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 529000,
+          "pct": 0.01777415738986129,
           "weight": 0.4
         },
         "conquest": {
@@ -5637,8 +5637,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.300176531668298,
-      "activity_display": "30,0%",
+      "activity": 0.30266491370287857,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "iamJazzyy",
@@ -5697,14 +5697,14 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.00047198149343929984,
-      "season_display": "0,0%",
+      "season_activity": 0.0358931556085811,
+      "season_display": "3,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 2635540,
+          "pct": 0.08855293528785449,
           "weight": 0.4
         },
         "conquest": {
@@ -5722,8 +5722,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2765694438753654,
-      "activity_display": "27,7%",
+      "activity": 0.28896685481566503,
+      "activity_display": "28,9%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Mr Xanor",
@@ -5782,33 +5782,33 @@
       "events": "",
       "ds": false,
       "cs": true,
-      "season_activity": 0.013112607910725776,
-      "season_display": "1,3%",
+      "season_activity": 0.11104513893307598,
+      "season_display": "11,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7572330,
+          "pct": 0.25442681517574356,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 67040,
-          "pct": 0.04370869303575259,
+          "pct": 0.0038691283495605098,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 1127398,
+          "pct": 0.027045581193034664,
           "weight": 0.3
         }
       },
-      "activity": 0.304589412768754,
-      "activity_display": "30,5%",
+      "activity": 0.33886579862657656,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Noxnanni",
@@ -5867,21 +5867,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.004932984582096211,
-      "season_display": "0,5%",
+      "season_activity": 0.13257575563836937,
+      "season_display": "13,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9489630,
+          "pct": 0.3188472158630424,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 6000,
+          "pct": 0.00034628237018739647,
           "weight": 0.3
         },
         "defeat": {
@@ -5892,8 +5892,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30172654460373366,
-      "activity_display": "30,2%",
+      "activity": 0.34640151447342926,
+      "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Jiintan",
@@ -5952,21 +5952,21 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.016328392742142005,
-      "season_display": "1,6%",
+      "season_activity": 0.012448186262165541,
+      "season_display": "1,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 682742,
+          "pct": 0.022939818080659126,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 73234,
-          "pct": 0.04774705289051768,
+          "pct": 0.004226607183050632,
           "weight": 0.3
         },
         "defeat": {
@@ -5977,8 +5977,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3057149374597497,
-      "activity_display": "30,6%",
+      "activity": 0.3043568651917579,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lawima",
@@ -6037,21 +6037,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.462329577909743,
-      "season_display": "46,2%",
+      "season_activity": 0.3716724021424091,
+      "season_display": "37,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
           "pts": null,
-          "pct": null,
+          "pct": 0.0,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 508511,
-          "pct": 0.33153865161550694,
+          "pct": 0.02934806572439386,
           "weight": 0.3
         },
         "defeat": {
@@ -6062,8 +6062,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.65681535226841,
-      "activity_display": "65,7%",
+      "activity": 0.6250853407498431,
+      "activity_display": "62,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "blubbb123",
@@ -6122,21 +6122,21 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0011991962924996899,
-      "season_display": "0,1%",
+      "season_activity": 0.11288893683900729,
+      "season_display": "11,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8358010,
+          "pct": 0.28082530284694623,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 3592,
-          "pct": 0.0023419096865218273,
+          "pct": 0.00020730771228552136,
           "weight": 0.3
         },
         "defeat": {
@@ -6147,8 +6147,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3014459641548955,
-      "activity_display": "30,1%",
+      "activity": 0.3405373733461731,
+      "activity_display": "34,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "BlackHeiX",
@@ -6207,21 +6207,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1122213458653263,
-      "season_display": "11,2%",
+      "season_activity": 0.19277466156770426,
+      "season_display": "19,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 13230400,
+          "pct": 0.4445353722699827,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 545552,
-          "pct": 0.3556886172887962,
+          "pct": 0.03148583993674575,
           "weight": 0.3
         },
         "defeat": {
@@ -6232,8 +6232,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3472182849733509,
-      "activity_display": "34,7%",
+      "activity": 0.37541194546918316,
+      "activity_display": "37,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Munsoned",
@@ -6292,21 +6292,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.030757219921592735,
-      "season_display": "3,1%",
+      "season_activity": 0.1798699491299414,
+      "season_display": "18,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12112980,
+          "pct": 0.4069905727414783,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 76753,
-          "pct": 0.05004136808730785,
+          "pct": 0.0044297017931655405,
           "weight": 0.3
         },
         "defeat": {
@@ -6317,8 +6317,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3483557909490962,
-      "activity_display": "34,8%",
+      "activity": 0.4005452461720182,
+      "activity_display": "40,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Masterzin",
@@ -6377,21 +6377,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.03787939176774106,
-      "season_display": "3,8%",
+      "season_activity": 0.1425234503350803,
+      "season_display": "14,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9687480,
+          "pct": 0.325494885125016,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 143336,
-          "pct": 0.09345210657775407,
+          "pct": 0.008272454968863443,
           "weight": 0.3
         },
         "defeat": {
@@ -6402,8 +6402,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5192632440939859,
-      "activity_display": "51,9%",
+      "activity": 0.5558886645925547,
+      "activity_display": "55,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rodrigo",
@@ -6462,21 +6462,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.016781947475242715,
-      "season_display": "1,7%",
+      "season_activity": 0.011105772055939631,
+      "season_display": "1,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 715800,
+          "pct": 0.02405055171958925,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 85800,
-          "pct": 0.05593982491747572,
+          "pct": 0.00495183789367977,
           "weight": 0.3
         },
         "defeat": {
@@ -6487,8 +6487,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30587368161633494,
-      "activity_display": "30,6%",
+      "activity": 0.30388702021957886,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xJeeane",
@@ -6547,21 +6547,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.12952206474564681,
-      "season_display": "13,0%",
+      "season_activity": 0.23527220533625248,
+      "season_display": "23,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 14860980,
+          "pct": 0.4993221124528939,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 527142,
-          "pct": 0.34368567816606044,
+          "pct": 0.030423330197554093,
           "weight": 0.3
         },
         "defeat": {
@@ -6572,8 +6572,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3514540011523269,
-      "activity_display": "35,1%",
+      "activity": 0.3884665503590389,
+      "activity_display": "38,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AnnoraX",
@@ -6632,21 +6632,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.1159365641033353,
-      "season_display": "11,6%",
+      "season_activity": 0.06975974169879776,
+      "season_display": "7,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1626063,
+          "pct": 0.0546349710544991,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 381596,
-          "pct": 0.24879269731012896,
+          "pct": 0.02202332788900496,
           "weight": 0.3
         },
         "defeat": {
@@ -6657,8 +6657,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3621590209865423,
-      "activity_display": "36,2%",
+      "activity": 0.3459971331449541,
+      "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "rePlay",
@@ -6717,21 +6717,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.02566191342845933,
-      "season_display": "2,6%",
+      "season_activity": 0.12907168078150616,
+      "season_display": "12,9%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 9210730,
+          "pct": 0.30947630377224405,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 114319,
-          "pct": 0.07453362289907817,
+          "pct": 0.006597775712908829,
           "weight": 0.3
         },
         "defeat": {
@@ -6742,8 +6742,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3098547857442105,
-      "activity_display": "31,0%",
+      "activity": 0.3460482043177769,
+      "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lover Of Manquaca",
@@ -6802,21 +6802,21 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.003775837553885249,
-      "season_display": "0,4%",
+      "season_activity": 0.10410270088717166,
+      "season_display": "10,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7463610,
+          "pct": 0.2507738730369426,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 1000,
+          "pct": 5.7713728364566077e-05,
           "weight": 0.3
         },
         "defeat": {
@@ -6827,8 +6827,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.24132154314385984,
-      "activity_display": "24,1%",
+      "activity": 0.2764359453105101,
+      "activity_display": "27,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "SEKRETIK",
@@ -6887,33 +6887,33 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03465882900603798,
-      "season_display": "3,5%",
+      "season_activity": 0.1515803624265513,
+      "season_display": "15,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10726440,
+          "pct": 0.3604034646368691,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 177198,
-          "pct": 0.1155294300201266,
+          "pct": 0.01022675723874438,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 604566,
+          "pct": 0.014503164667267632,
           "weight": 0.3
         }
       },
-      "activity": 0.3096714184986869,
-      "activity_display": "31,0%",
+      "activity": 0.35059395519586656,
+      "activity_display": "35,1%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "Baby Bax Baba Bax",
@@ -6972,14 +6972,14 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 7.045681468651071e-06,
-      "season_display": "0,0%",
+      "season_activity": 0.012559834340924565,
+      "season_display": "1,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 934000,
+          "pct": 0.03138197164863978,
           "weight": 0.4
         },
         "conquest": {
@@ -6997,8 +6997,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.28548121598851406,
-      "activity_display": "28,5%",
+      "activity": 0.2898746920193236,
+      "activity_display": "29,0%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "Omori UG)>",
@@ -7057,14 +7057,14 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.01539127791521297,
+      "season_display": "1,5%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1145200,
+          "pct": 0.038478194788032424,
           "weight": 0.4
         },
         "conquest": {
@@ -7082,8 +7082,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3053869472703245,
+      "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MAJØR",
@@ -7142,21 +7142,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0042224501292853715,
-      "season_display": "0,4%",
+      "season_activity": 0.043779189012763675,
+      "season_display": "4,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3140700,
+          "pct": 0.10552607961122373,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 14885,
-          "pct": 0.009704712050077226,
+          "pct": 0.0008590688467065661,
           "weight": 0.3
         },
         "defeat": {
@@ -7167,8 +7167,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30147785754524986,
-      "activity_display": "30,1%",
+      "activity": 0.3153227161544673,
+      "activity_display": "31,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Kaizennnnnnnnnnnn",
@@ -7227,21 +7227,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.008302043603437222,
-      "season_display": "0,8%",
+      "season_activity": 0.010857402281273663,
+      "season_display": "1,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 734000,
+          "pct": 0.02466206337269979,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 41000,
-          "pct": 0.026731151767092128,
+          "pct": 0.0023662628629472094,
           "weight": 0.3
         },
         "defeat": {
@@ -7252,8 +7252,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.27412409026120305,
-      "activity_display": "27,4%",
+      "activity": 0.2750184657984458,
+      "activity_display": "27,5%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "PunisherR93",
@@ -7312,21 +7312,21 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.3830508080642536,
-      "season_display": "38,3%",
+      "season_activity": 0.4831084175431066,
+      "season_display": "48,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 11094620,
+          "pct": 0.37277414378204704,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 275141,
-          "pct": 0.17938623971584133,
+          "pct": 0.015879412935955076,
           "weight": 0.3
         },
         "defeat": {
@@ -7337,8 +7337,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6645287757302902,
-      "activity_display": "66,5%",
+      "activity": 0.6995489390478886,
+      "activity_display": "70,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jacknnn2",
@@ -7397,21 +7397,21 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.04057851987066491,
-      "season_display": "4,1%",
+      "season_activity": 0.161323323430323,
+      "season_display": "16,1%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10980340,
+          "pct": 0.3689343881931749,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 150488,
-          "pct": 0.09811506261283318,
+          "pct": 0.00868522355412682,
           "weight": 0.3
         },
         "defeat": {
@@ -7422,8 +7422,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32345595288798684,
-      "activity_display": "32,3%",
+      "activity": 0.3657166341338672,
+      "activity_display": "36,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Griffeyga",
@@ -7482,33 +7482,33 @@
       "events": "",
       "ds": false,
       "cs": null,
-      "season_activity": 0.005903020685347612,
-      "season_display": "0,6%",
+      "season_activity": 0.14984883675263294,
+      "season_display": "15,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10172650,
+          "pct": 0.34179637461620505,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 30180,
-          "pct": 0.019676735617825375,
+          "pct": 0.0017418003220426043,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 1751851,
+          "pct": 0.042025822698460495,
           "weight": 0.3
         }
       },
-      "activity": 0.3030355056027791,
-      "activity_display": "30,3%",
+      "activity": 0.35341654122632893,
+      "activity_display": "35,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jhonkarther",
@@ -7567,21 +7567,21 @@
       "events": "10/10",
       "ds": false,
       "cs": null,
-      "season_activity": 0.00559313191616897,
-      "season_display": "0,6%",
+      "season_activity": 0.02638468986037908,
+      "season_display": "2,6%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1738400,
+          "pct": 0.05840944273447045,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 14428,
-          "pct": 0.009406757504770859,
+          "pct": 0.0008326936728439594,
           "weight": 0.3
         },
         "defeat": {
@@ -7592,8 +7592,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30195759617065915,
-      "activity_display": "30,2%",
+      "activity": 0.30923464145113266,
+      "activity_display": "30,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "MarchH",
@@ -7657,21 +7657,21 @@
       "events": "",
       "ds": true,
       "cs": true,
-      "season_activity": 0.16086063877021053,
-      "season_display": "16,1%",
+      "season_activity": 0.03747762678174105,
+      "season_display": "3,7%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 1729050,
+          "pct": 0.058095287022570254,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 822422,
-          "pct": 0.5362021292340351,
+          "pct": 0.04746503990904316,
           "weight": 0.3
         },
         "defeat": {
@@ -7682,8 +7682,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4870932274302909,
-      "activity_display": "48,7%",
+      "activity": 0.44390917323432655,
+      "activity_display": "44,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Deaths Brother",
@@ -7742,33 +7742,33 @@
       "events": "",
       "ds": true,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.19802345318153408,
+      "season_display": "19,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 11661990,
+          "pct": 0.3918375155746474,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 147630,
+          "pct": 0.00852027771846089,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 5381876,
+          "pct": 0.12910787878712277,
           "weight": 0.3
         }
       },
-      "activity": 0.3,
-      "activity_display": "30,0%",
+      "activity": 0.3693082086135369,
+      "activity_display": "36,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "СТРАННИК",
@@ -7827,21 +7827,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.002101113937071528,
-      "season_display": "0,2%",
+      "season_activity": 0.1182266586893578,
+      "season_display": "11,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 8782480,
+          "pct": 0.2950873001763875,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 10710,
-          "pct": 0.006982698425013577,
+          "pct": 0.0006181140307845027,
           "weight": 0.3
         },
         "defeat": {
@@ -7852,8 +7852,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30073538987797505,
-      "activity_display": "30,1%",
+      "activity": 0.3413793305412752,
+      "activity_display": "34,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Inlv1",
@@ -7912,21 +7912,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.007278612285749514,
-      "season_display": "0,7%",
+      "season_activity": 0.1399130930520635,
+      "season_display": "14,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10233600,
+          "pct": 0.34384426666329776,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 27503,
-          "pct": 0.017931387001227678,
+          "pct": 0.0015873006712106609,
           "weight": 0.3
         },
         "defeat": {
@@ -7937,8 +7937,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3029350709114905,
-      "activity_display": "30,3%",
+      "activity": 0.3493571391797004,
+      "activity_display": "34,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Soster",
@@ -7997,21 +7997,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.07067227268718897,
-      "season_display": "7,1%",
+      "season_activity": 0.17823975059201383,
+      "season_display": "17,8%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 10596320,
+          "pct": 0.35603149231254255,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 195452,
-          "pct": 0.12743066037028514,
+          "pct": 0.011280263636311169,
           "weight": 0.3
         },
         "defeat": {
@@ -8022,8 +8022,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33245635862263806,
-      "activity_display": "33,2%",
+      "activity": 0.3701049758893267,
+      "activity_display": "37,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tiane",
@@ -8082,21 +8082,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03790807088733085,
-      "season_display": "3,8%",
+      "season_activity": 0.07365855016799204,
+      "season_display": "7,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3737800,
+          "pct": 0.1255883657690426,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 81248,
-          "pct": 0.0529720150920171,
+          "pct": 0.004689125002164265,
           "weight": 0.3
         },
         "defeat": {
@@ -8107,8 +8107,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3264831711614456,
-      "activity_display": "32,6%",
+      "activity": 0.338995838909677,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Matheus g",
@@ -8167,21 +8167,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03557868201576417,
-      "season_display": "3,6%",
+      "season_activity": 0.04152299259034454,
+      "season_display": "4,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 2653480,
+          "pct": 0.08915571106020631,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 166693,
-          "pct": 0.10868038735394848,
+          "pct": 0.009620474522274613,
           "weight": 0.3
         },
         "defeat": {
@@ -8192,8 +8192,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2977067053721841,
-      "activity_display": "29,8%",
+      "activity": 0.29978721407328723,
+      "activity_display": "30,0%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "ßKATERINA ß",
@@ -8252,33 +8252,33 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.0,
-      "season_display": "0,0%",
+      "season_activity": 0.11192493188266024,
+      "season_display": "11,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 7981240,
+          "pct": 0.2681660036413167,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 146422,
+          "pct": 0.008450559534596494,
           "weight": 0.3
         },
         "defeat": {
           "label": "Kills",
           "tab": "Season - Defeat",
-          "pts": null,
-          "pct": 0.0,
+          "pts": 295042,
+          "pct": 0.007077875219181987,
           "weight": 0.3
         }
       },
-      "activity": 0.24000334100527135,
-      "activity_display": "24,0%",
+      "activity": 0.27917706716420243,
+      "activity_display": "27,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "xxxJOCHARUIxxx",
@@ -8337,21 +8337,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.04332323195687663,
-      "season_display": "4,3%",
+      "season_activity": 0.19202449767871377,
+      "season_display": "19,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 12912000,
+          "pct": 0.4338372782946862,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 139296,
-          "pct": 0.0908181101597284,
+          "pct": 0.008039291506270597,
           "weight": 0.3
         },
         "defeat": {
@@ -8362,8 +8362,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.29104337888332543,
-      "activity_display": "29,1%",
+      "activity": 0.34308882188596845,
+      "activity_display": "34,3%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "NocBerserk",
@@ -8422,21 +8422,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03473734291244536,
-      "season_display": "3,5%",
+      "season_activity": 0.06257310556966521,
+      "season_display": "6,3%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3651830,
+          "pct": 0.12269981319662979,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 119162,
-          "pct": 0.077691158704152,
+          "pct": 0.006877283299378423,
           "weight": 0.3
         },
         "defeat": {
@@ -8447,8 +8447,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31547958609330345,
-      "activity_display": "31,5%",
+      "activity": 0.3252221030233304,
+      "activity_display": "32,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "pikã",
@@ -8507,21 +8507,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.15687865746279794,
-      "season_display": "15,7%",
+      "season_activity": 0.2739508144683155,
+      "season_display": "27,4%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 13643290,
+          "pct": 0.458408286910247,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 371838,
-          "pct": 0.24243068318956104,
+          "pct": 0.021460157327623523,
           "weight": 0.3
         },
         "defeat": {
@@ -8532,8 +8532,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.40136142423923443,
-      "activity_display": "40,1%",
+      "activity": 0.4423366791911656,
+      "activity_display": "44,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cløwë",
@@ -8592,21 +8592,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03329802341926623,
-      "season_display": "3,3%",
+      "season_activity": 0.07009209073338069,
+      "season_display": "7,0%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 3724610,
+          "pct": 0.12514518781824435,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 74400,
-          "pct": 0.04850726076760132,
+          "pct": 0.004293901390323716,
           "weight": 0.3
         },
         "defeat": {
@@ -8617,8 +8617,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.26021786154146065,
-      "activity_display": "26,0%",
+      "activity": 0.27309578510140076,
+      "activity_display": "27,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "EXPERT1",
@@ -8677,21 +8677,21 @@
       "events": "",
       "ds": null,
       "cs": null,
-      "season_activity": 0.03091111947235297,
-      "season_display": "3,1%",
+      "season_activity": 0.09182925081394828,
+      "season_display": "9,2%",
       "season_cats": {
         "crystal": {
           "label": "Crystal Gold",
           "tab": "Season - Crystal Gold",
-          "pts": null,
-          "pct": null,
+          "pts": 6071790,
+          "pct": 0.20400935935384856,
           "weight": 0.4
         },
         "conquest": {
           "label": "Conquest",
           "tab": "Season - Conquest",
           "pts": 116029,
-          "pct": 0.07564850752155933,
+          "pct": 0.006696466188412238,
           "weight": 0.3
         },
         "defeat": {
@@ -8702,8 +8702,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31155502664344736,
-      "activity_display": "31,2%",
+      "activity": 0.33287637261300573,
+      "activity_display": "33,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "L A O K O",
@@ -8753,7 +8753,7 @@
   "summary": {
     "members_total": 100,
     "members_active": 100,
-    "activity_avg": 0.3477,
+    "activity_avg": 0.3776,
     "vs_ok": 86,
     "vs_other": 0,
     "vs_below_quota": 13,
@@ -11584,6 +11584,20 @@
           }
         },
         {
+          "name": "Baby Bax Baba Bax",
+          "necessary": 38640840,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.363": 8488424,
+            "46.364": 7820850,
+            "46.365": 6920850,
+            "46.366": 8316406,
+            "46.367": 7094310,
+            "": null
+          }
+        },
+        {
           "name": "PunisherR93",
           "necessary": 42285620,
           "unnecessary": null,
@@ -11594,20 +11608,6 @@
             "46.365": 3746205,
             "46.366": 11237275,
             "46.367": 7259365,
-            "": null
-          }
-        },
-        {
-          "name": "Icey786",
-          "necessary": null,
-          "unnecessary": null,
-          "verdict": "",
-          "daily_scores": {
-            "46.363": null,
-            "46.364": null,
-            "46.365": null,
-            "46.366": null,
-            "46.367": null,
             "": null
           }
         },
@@ -11626,6 +11626,20 @@
           }
         },
         {
+          "name": "Icey786",
+          "necessary": null,
+          "unnecessary": null,
+          "verdict": "",
+          "daily_scores": {
+            "46.363": null,
+            "46.364": null,
+            "46.365": null,
+            "46.366": null,
+            "46.367": null,
+            "": null
+          }
+        },
+        {
           "name": "ReflexX",
           "necessary": 25829023,
           "unnecessary": null,
@@ -11636,20 +11650,6 @@
             "46.365": 3944000,
             "46.366": 9053026,
             "46.367": 8284430,
-            "": null
-          }
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "necessary": 38640840,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.363": 8488424,
-            "46.364": 7820850,
-            "46.365": 6920850,
-            "46.366": 8316406,
-            "46.367": 7094310,
             "": null
           }
         }
@@ -14573,21 +14573,6 @@
           }
         },
         {
-          "name": "Optimus Bob",
-          "latest": 0,
-          "weekly_avg": 1867,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 6150,
-            "2026-12-10": 0,
-            "2026-12-09": 0,
-            "2026-12-08": 5050,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
           "name": "Xx RvE Xx",
           "latest": 0,
           "weekly_avg": 0,
@@ -14598,6 +14583,21 @@
             "2026-12-10": 0,
             "2026-12-09": 0,
             "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 0
+          }
+        },
+        {
+          "name": "Optimus Bob",
+          "latest": 0,
+          "weekly_avg": 1867,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 6150,
+            "2026-12-10": 0,
+            "2026-12-09": 0,
+            "2026-12-08": 5050,
             "2026-12-06": 0,
             "2026-12-05": 0
           }
@@ -14693,16 +14693,16 @@
           }
         },
         {
-          "name": "Lana 67",
+          "name": "Jiintan",
           "latest": 0,
-          "weekly_avg": 1575,
+          "weekly_avg": 3292,
           "values": {
             "2026-12-13": 0,
             "2026-12-12": 3450,
-            "2026-12-11": 1900,
-            "2026-12-10": 1800,
-            "2026-12-09": 1600,
-            "2026-12-08": 700,
+            "2026-12-11": 3350,
+            "2026-12-10": 3550,
+            "2026-12-09": 6100,
+            "2026-12-08": 3300,
             "2026-12-06": 0,
             "2026-12-05": 0
           }
@@ -14723,6 +14723,21 @@
           }
         },
         {
+          "name": "Lana 67",
+          "latest": 0,
+          "weekly_avg": 1575,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 3450,
+            "2026-12-11": 1900,
+            "2026-12-10": 1800,
+            "2026-12-09": 1600,
+            "2026-12-08": 700,
+            "2026-12-06": 0,
+            "2026-12-05": 0
+          }
+        },
+        {
           "name": "73Katy",
           "latest": 0,
           "weekly_avg": 1258,
@@ -14738,37 +14753,7 @@
           }
         },
         {
-          "name": "Jiintan",
-          "latest": 0,
-          "weekly_avg": 3292,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 3450,
-            "2026-12-11": 3350,
-            "2026-12-10": 3550,
-            "2026-12-09": 6100,
-            "2026-12-08": 3300,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
           "name": "ImpAugustus",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 0,
-            "2026-12-10": 0,
-            "2026-12-09": 0,
-            "2026-12-08": 0,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
-          "name": "xXxJoKeRxXx",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -14795,6 +14780,21 @@
             "2026-12-08": 2750,
             "2026-12-06": 0,
             "2026-12-05": 2450
+          }
+        },
+        {
+          "name": "xXxJoKeRxXx",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 0,
+            "2026-12-10": 0,
+            "2026-12-09": 0,
+            "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 0
           }
         },
         {
@@ -14828,21 +14828,6 @@
           }
         },
         {
-          "name": "L A O K O",
-          "latest": 0,
-          "weekly_avg": 1650,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 3050,
-            "2026-12-11": 2050,
-            "2026-12-10": 0,
-            "2026-12-09": 2100,
-            "2026-12-08": 2700,
-            "2026-12-06": 0,
-            "2026-12-05": 2500
-          }
-        },
-        {
           "name": "AJ die Beste",
           "latest": 0,
           "weekly_avg": 0,
@@ -14855,6 +14840,21 @@
             "2026-12-08": 0,
             "2026-12-06": 0,
             "2026-12-05": 0
+          }
+        },
+        {
+          "name": "L A O K O",
+          "latest": 0,
+          "weekly_avg": 1650,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 3050,
+            "2026-12-11": 2050,
+            "2026-12-10": 0,
+            "2026-12-09": 2100,
+            "2026-12-08": 2700,
+            "2026-12-06": 0,
+            "2026-12-05": 2500
           }
         },
         {
@@ -14978,6 +14978,21 @@
           }
         },
         {
+          "name": "Baby Bax Baba Bax",
+          "latest": 0,
+          "weekly_avg": 717,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 2750,
+            "2026-12-11": 100,
+            "2026-12-10": 0,
+            "2026-12-09": 0,
+            "2026-12-08": 1450,
+            "2026-12-06": 2650,
+            "2026-12-05": 0
+          }
+        },
+        {
           "name": "Yuna",
           "latest": 0,
           "weekly_avg": 458,
@@ -15004,21 +15019,6 @@
             "2026-12-09": 2750,
             "2026-12-08": 700,
             "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "latest": 0,
-          "weekly_avg": 717,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 2750,
-            "2026-12-11": 100,
-            "2026-12-10": 0,
-            "2026-12-09": 0,
-            "2026-12-08": 1450,
-            "2026-12-06": 2650,
             "2026-12-05": 0
           }
         },
@@ -15068,21 +15068,6 @@
           }
         },
         {
-          "name": "Kaizennnnnnnnnnnn",
-          "latest": 0,
-          "weekly_avg": 1117,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 2600,
-            "2026-12-10": 0,
-            "2026-12-09": 2050,
-            "2026-12-08": 2050,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
           "name": "Southwest01",
           "latest": 0,
           "weekly_avg": 0,
@@ -15093,6 +15078,21 @@
             "2026-12-10": 0,
             "2026-12-09": 0,
             "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 0
+          }
+        },
+        {
+          "name": "Kaizennnnnnnnnnnn",
+          "latest": 0,
+          "weekly_avg": 1117,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 2600,
+            "2026-12-10": 0,
+            "2026-12-09": 2050,
+            "2026-12-08": 2050,
             "2026-12-06": 0,
             "2026-12-05": 0
           }
@@ -15173,21 +15173,6 @@
           }
         },
         {
-          "name": "Diniz Infaaaa",
-          "latest": 0,
-          "weekly_avg": 1742,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 2400,
-            "2026-12-11": 2100,
-            "2026-12-10": 1950,
-            "2026-12-09": 2250,
-            "2026-12-08": 1750,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
           "name": "Banu89",
           "latest": 0,
           "weekly_avg": 400,
@@ -15198,6 +15183,21 @@
             "2026-12-10": 0,
             "2026-12-09": 0,
             "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 0
+          }
+        },
+        {
+          "name": "Diniz Infaaaa",
+          "latest": 0,
+          "weekly_avg": 1742,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 2400,
+            "2026-12-11": 2100,
+            "2026-12-10": 1950,
+            "2026-12-09": 2250,
+            "2026-12-08": 1750,
             "2026-12-06": 0,
             "2026-12-05": 0
           }
@@ -15323,21 +15323,6 @@
           }
         },
         {
-          "name": "Icey786",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 0,
-            "2026-12-10": 0,
-            "2026-12-09": 0,
-            "2026-12-08": 0,
-            "2026-12-06": 0,
-            "2026-12-05": 0
-          }
-        },
-        {
           "name": "Königinnenreich",
           "latest": 0,
           "weekly_avg": 542,
@@ -15350,6 +15335,21 @@
             "2026-12-08": 0,
             "2026-12-06": 0,
             "2026-12-05": 1600
+          }
+        },
+        {
+          "name": "Icey786",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 0,
+            "2026-12-10": 0,
+            "2026-12-09": 0,
+            "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 0
           }
         },
         {
@@ -15398,7 +15398,7 @@
           }
         },
         {
-          "name": "Fred67290",
+          "name": "Ringwraiths",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15413,7 +15413,7 @@
           }
         },
         {
-          "name": "Ringwraiths",
+          "name": "Fred67290",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15533,21 +15533,6 @@
           }
         },
         {
-          "name": "Tomatofake",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 0,
-            "2026-12-10": 0,
-            "2026-12-09": 0,
-            "2026-12-08": 0,
-            "2026-12-06": 0,
-            "2026-12-05": 1350
-          }
-        },
-        {
           "name": "Millanoo",
           "latest": 0,
           "weekly_avg": 225,
@@ -15560,6 +15545,21 @@
             "2026-12-08": 0,
             "2026-12-06": 0,
             "2026-12-05": 0
+          }
+        },
+        {
+          "name": "Tomatofake",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 0,
+            "2026-12-10": 0,
+            "2026-12-09": 0,
+            "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 1350
           }
         },
         {
@@ -15728,21 +15728,6 @@
           }
         },
         {
-          "name": "AndreResende",
-          "latest": 0,
-          "weekly_avg": 150,
-          "values": {
-            "2026-12-13": 0,
-            "2026-12-12": 0,
-            "2026-12-11": 0,
-            "2026-12-10": 0,
-            "2026-12-09": 900,
-            "2026-12-08": 0,
-            "2026-12-06": 0,
-            "2026-12-05": 5300
-          }
-        },
-        {
           "name": "Alex000392",
           "latest": 0,
           "weekly_avg": 683,
@@ -15755,6 +15740,21 @@
             "2026-12-08": 900,
             "2026-12-06": 0,
             "2026-12-05": 450
+          }
+        },
+        {
+          "name": "AndreResende",
+          "latest": 0,
+          "weekly_avg": 150,
+          "values": {
+            "2026-12-13": 0,
+            "2026-12-12": 0,
+            "2026-12-11": 0,
+            "2026-12-10": 0,
+            "2026-12-09": 900,
+            "2026-12-08": 0,
+            "2026-12-06": 0,
+            "2026-12-05": 5300
           }
         },
         {
@@ -15773,18 +15773,18 @@
           }
         },
         {
-          "name": "chalako77",
+          "name": "Tiane",
           "latest": 0,
-          "weekly_avg": 808,
+          "weekly_avg": 742,
           "values": {
             "2026-12-13": 0,
             "2026-12-12": 800,
-            "2026-12-11": 1150,
-            "2026-12-10": 650,
-            "2026-12-09": 1850,
-            "2026-12-08": 400,
+            "2026-12-11": 850,
+            "2026-12-10": 0,
+            "2026-12-09": 2800,
+            "2026-12-08": 0,
             "2026-12-06": 0,
-            "2026-12-05": 0
+            "2026-12-05": 2700
           }
         },
         {
@@ -15803,18 +15803,18 @@
           }
         },
         {
-          "name": "Tiane",
+          "name": "chalako77",
           "latest": 0,
-          "weekly_avg": 742,
+          "weekly_avg": 808,
           "values": {
             "2026-12-13": 0,
             "2026-12-12": 800,
-            "2026-12-11": 850,
-            "2026-12-10": 0,
-            "2026-12-09": 2800,
-            "2026-12-08": 0,
+            "2026-12-11": 1150,
+            "2026-12-10": 650,
+            "2026-12-09": 1850,
+            "2026-12-08": 400,
             "2026-12-06": 0,
-            "2026-12-05": 2700
+            "2026-12-05": 0
           }
         },
         {
@@ -16024,13 +16024,13 @@
     },
     "ocr_issues_summary": {
       "by_status": {
-        "NO MATCH": 741,
-        "SIM": 918,
-        "ALIAS": 138,
-        "MATCH": 163
+        "NO MATCH": 651,
+        "SIM": 789,
+        "ALIAS": 137,
+        "MATCH": 158
       },
-      "no_match": 741,
-      "rows": 1960
+      "no_match": 651,
+      "rows": 1735
     },
     "ds_master": {
       "columns": [
@@ -20153,11 +20153,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-15T00:09:56Z",
-  "stand_berlin": "15.12.2026, 01:09",
+  "generated_at": "2026-12-15T04:18:11Z",
+  "stand_berlin": "15.12.2026, 05:18",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-15T00:09:56",
+  "snapshot": "2026-12-15T04:18:11",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20415,14 +20415,14 @@
       "source": "archive"
     },
     {
-      "date": "2026-12-14",
-      "avg": 0.3477,
+      "date": "2026-12-15",
+      "avg": 0.3776,
       "n": 100,
       "source": "live"
     }
   ],
   "presence": {
-    "as_of": "2026-12-15T01:10:03+01:00",
+    "as_of": "2026-12-15T05:18:16+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-14",
