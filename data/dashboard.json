@@ -20153,11 +20153,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T13:54:38Z",
-  "stand_berlin": "14.12.2026, 14:54",
+  "generated_at": "2026-12-15T00:09:56Z",
+  "stand_berlin": "15.12.2026, 01:09",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-14T13:54:38",
+  "snapshot": "2026-12-15T00:09:56",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20422,133 +20422,145 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-14T14:54:47+01:00",
+    "as_of": "2026-12-15T01:10:03+01:00",
     "offline_flag_hours": 8,
     "online": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "sampled": 71,
       "offline": [
         {
-          "name": "AnnoraX",
-          "hours_offline": 24.0,
+          "name": "Jiintan",
+          "hours_offline": 13.0
+        },
+        {
+          "name": "73Katy",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Bazïinga",
-          "hours_offline": 24.0,
+          "name": "AnnoraX",
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Baby Bax Baba Bax",
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Bruna Laïs",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "chalako77",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "Cmdr William T Riker",
-          "hours_offline": 24.0,
-          "inferred": true
-        },
-        {
-          "name": "Dani Earth",
-          "hours_offline": 24.0
-        },
-        {
-          "name": "Draurg v2",
-          "hours_offline": 24.0,
-          "inferred": true
-        },
-        {
-          "name": "Everton 123456",
-          "hours_offline": 24.0,
-          "inferred": true
-        },
-        {
-          "name": "Griffeyga",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "Hassleham",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Icey786",
+          "hours_offline": 12.0
+        },
+        {
+          "name": "ImpAugustus",
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Inlv1",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "JazzHandsThomas",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "jhonkarther",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "MAJØR",
-          "hours_offline": 24.0,
+          "name": "Lover Of Manquaca",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Megalocasiadon",
-          "hours_offline": 24.0,
+          "name": "Masterzin",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "Munsoned",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "NocBerserk",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Omori UG)>",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "Ougat",
-          "hours_offline": 24.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "PunisherR93",
-          "hours_offline": 24.0,
+          "name": "Ringwraiths",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Rodrigo",
-          "hours_offline": 24.0,
+          "name": "Sosiskaa",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "WT1110",
-          "hours_offline": 24.0,
-          "inferred": true
-        },
-        {
-          "name": "Zettovic",
-          "hours_offline": 24.0,
-          "inferred": true
-        },
-        {
-          "name": "Mr Xanor",
-          "hours_offline": 17.0
-        },
-        {
-          "name": "ßKATERINA ß",
-          "hours_offline": 13.0
+          "name": "MAJØR",
+          "hours_offline": 11.0
         },
         {
           "name": "Xx RvE Xx",
+          "hours_offline": 11.0
+        },
+        {
+          "name": "AndreResende",
           "hours_offline": 10.0
         },
         {
-          "name": "Lover Of Manquaca",
+          "name": "Alex000392",
           "hours_offline": 8.0
         },
         {
-          "name": "Yuna",
+          "name": "Andressita MD",
+          "hours_offline": 8.0
+        },
+        {
+          "name": "Bazïinga",
+          "hours_offline": 8.0
+        },
+        {
+          "name": "ßKATERINA ß",
           "hours_offline": 8.0
         }
       ],
-      "offline_count": 25
+      "offline_count": 28
     },
     "gifts": {
       "date": "2026-12-13",
@@ -20834,11 +20846,108 @@
     "absences": {
       "threshold_hours": 8,
       "iso_week": "2026-W51",
-      "snapshots": 0,
-      "per_member": [],
-      "week_total": 0,
+      "snapshots": 1,
+      "per_member": [
+        {
+          "name": "Jiintan",
+          "count": 1,
+          "max_hours": 13.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "73Katy",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Baby Bax Baba Bax",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Bruna Laïs",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Icey786",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "ImpAugustus",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Inlv1",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Masterzin",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Omori UG)>",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Ringwraiths",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Sosiskaa",
+          "count": 1,
+          "max_hours": 12.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Xx RvE Xx",
+          "count": 1,
+          "max_hours": 11.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "AndreResende",
+          "count": 1,
+          "max_hours": 10.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "Alex000392",
+          "count": 1,
+          "max_hours": 8.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "Andressita MD",
+          "count": 1,
+          "max_hours": 8.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "ßKATERINA ß",
+          "count": 1,
+          "max_hours": 8.0,
+          "max_hours_lower_bound": false
+        }
+      ],
+      "week_total": 16,
       "rejected_readings": 316,
-      "vs_cycle_total": 0,
+      "vs_cycle_total": 16,
       "vs_cycle_note": "current_iso_week"
     }
   }
