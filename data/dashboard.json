@@ -20153,11 +20153,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T04:17:57Z",
-  "stand_berlin": "16.12.2026, 05:17",
+  "generated_at": "2026-12-17T00:10:19Z",
+  "stand_berlin": "17.12.2026, 01:10",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-16T04:17:57",
+  "snapshot": "2026-12-17T00:10:19",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20422,145 +20422,126 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-16T05:18:02+01:00",
+    "as_of": "2026-12-17T01:10:27+01:00",
     "offline_flag_hours": 8,
     "online": {
-      "date": "2026-12-14",
-      "sampled": 71,
+      "date": "2026-12-16",
+      "sampled": 70,
       "offline": [
         {
-          "name": "Jiintan",
-          "hours_offline": 13.0
-        },
-        {
-          "name": "73Katy",
-          "hours_offline": 12.0,
-          "inferred": true
-        },
-        {
-          "name": "AnnoraX",
-          "hours_offline": 12.0,
-          "inferred": true
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "hours_offline": 12.0,
-          "inferred": true
-        },
-        {
-          "name": "Bruna Laïs",
-          "hours_offline": 12.0,
+          "name": "Alex000392",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "chalako77",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Cmdr William T Riker",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
+          "inferred": true
+        },
+        {
+          "name": "Griffeyga",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Hassleham",
-          "hours_offline": 12.0,
-          "inferred": true
-        },
-        {
-          "name": "Icey786",
-          "hours_offline": 12.0
-        },
-        {
-          "name": "ImpAugustus",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Inlv1",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
+          "inferred": true
+        },
+        {
+          "name": "Itamar1130",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "JazzHandsThomas",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "jhonkarther",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
-          "name": "Lover Of Manquaca",
-          "hours_offline": 12.0,
+          "name": "Megalocasiadon",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
-          "name": "Masterzin",
-          "hours_offline": 12.0,
+          "name": "Millanoo",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Munsoned",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
-          "name": "NocBerserk",
-          "hours_offline": 12.0,
+          "name": "Nakama Tskulaxo",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Omori UG)>",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Ougat",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
+          "inferred": true
+        },
+        {
+          "name": "Outerspace Chase",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
           "name": "Ringwraiths",
-          "hours_offline": 12.0,
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
-          "name": "Sosiskaa",
-          "hours_offline": 12.0,
+          "name": "RubiA",
+          "hours_offline": 20.0
+        },
+        {
+          "name": "Tiane",
+          "hours_offline": 20.0,
           "inferred": true
         },
         {
-          "name": "MAJØR",
-          "hours_offline": 11.0
-        },
-        {
-          "name": "Xx RvE Xx",
-          "hours_offline": 11.0
-        },
-        {
-          "name": "AndreResende",
-          "hours_offline": 10.0
-        },
-        {
-          "name": "Alex000392",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Andressita MD",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "Bazïinga",
-          "hours_offline": 8.0
+          "name": "Zettovic",
+          "hours_offline": 20.0,
+          "inferred": true
         },
         {
           "name": "ßKATERINA ß",
+          "hours_offline": 20.0,
+          "inferred": true
+        },
+        {
+          "name": "Eisen024",
+          "hours_offline": 9.0
+        },
+        {
+          "name": "Xx RvE Xx",
           "hours_offline": 8.0
         }
       ],
-      "offline_count": 28
+      "offline_count": 23
     },
     "gifts": {
       "date": "2026-12-13",
@@ -20846,8 +20827,98 @@
     "absences": {
       "threshold_hours": 8,
       "iso_week": "2026-W51",
-      "snapshots": 1,
+      "snapshots": 2,
       "per_member": [
+        {
+          "name": "Xx RvE Xx",
+          "count": 2,
+          "max_hours": 11.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "Alex000392",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Griffeyga",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Inlv1",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Itamar1130",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Megalocasiadon",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Millanoo",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Nakama Tskulaxo",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Omori UG)>",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Outerspace Chase",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Ringwraiths",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "RubiA",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": false
+        },
+        {
+          "name": "Tiane",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "Zettovic",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
+        {
+          "name": "ßKATERINA ß",
+          "count": 1,
+          "max_hours": 20.0,
+          "max_hours_lower_bound": true
+        },
         {
           "name": "Jiintan",
           "count": 1,
@@ -20885,25 +20956,7 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Inlv1",
-          "count": 1,
-          "max_hours": 12.0,
-          "max_hours_lower_bound": true
-        },
-        {
           "name": "Masterzin",
-          "count": 1,
-          "max_hours": 12.0,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "Omori UG)>",
-          "count": 1,
-          "max_hours": 12.0,
-          "max_hours_lower_bound": true
-        },
-        {
-          "name": "Ringwraiths",
           "count": 1,
           "max_hours": 12.0,
           "max_hours_lower_bound": true
@@ -20915,21 +20968,15 @@
           "max_hours_lower_bound": true
         },
         {
-          "name": "Xx RvE Xx",
-          "count": 1,
-          "max_hours": 11.0,
-          "max_hours_lower_bound": false
-        },
-        {
           "name": "AndreResende",
           "count": 1,
           "max_hours": 10.0,
           "max_hours_lower_bound": false
         },
         {
-          "name": "Alex000392",
+          "name": "Eisen024",
           "count": 1,
-          "max_hours": 8.0,
+          "max_hours": 9.0,
           "max_hours_lower_bound": false
         },
         {
@@ -20937,17 +20984,11 @@
           "count": 1,
           "max_hours": 8.0,
           "max_hours_lower_bound": false
-        },
-        {
-          "name": "ßKATERINA ß",
-          "count": 1,
-          "max_hours": 8.0,
-          "max_hours_lower_bound": false
         }
       ],
-      "week_total": 16,
-      "rejected_readings": 316,
-      "vs_cycle_total": 16,
+      "week_total": 27,
+      "rejected_readings": 317,
+      "vs_cycle_total": 27,
       "vs_cycle_note": "current_iso_week"
     }
   }
