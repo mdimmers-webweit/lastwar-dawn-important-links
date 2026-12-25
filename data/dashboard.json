@@ -19747,11 +19747,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-24T05:52:42Z",
-  "stand_berlin": "24.12.2026, 06:52",
+  "generated_at": "2026-12-25T00:11:18Z",
+  "stand_berlin": "25.12.2026, 01:11",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-24T05:52:42",
+  "snapshot": "2026-12-25T00:11:18",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20016,151 +20016,148 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-24T06:52:48+01:00",
+    "as_of": "2026-12-25T01:11:24+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-24",
       "sampled": 71,
       "offline": [
         {
-          "name": "AndreResende",
-          "hours_offline": 216.0,
+          "name": "Fred67290",
+          "hours_offline": 13.0
+        },
+        {
+          "name": "Alex000392",
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "Andressita MD",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "AnnoraX",
-          "hours_offline": 216.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Bruna Laïs",
-          "hours_offline": 216.0,
+          "name": "Bazïinga",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Cløwë",
-          "hours_offline": 216.0,
+          "name": "BlackHeiX",
+          "hours_offline": 12.0,
+          "inferred": true
+        },
+        {
+          "name": "chalako77",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
           "name": "Cmdr William T Riker",
-          "hours_offline": 216.0,
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Erdbeermarmelade",
-          "hours_offline": 216.0,
+          "name": "damboddambod",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Itamar1130",
-          "hours_offline": 216.0,
+          "name": "Griffeyga",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Jiintan",
-          "hours_offline": 216.0,
+          "name": "Hassleham",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "MAJØR",
-          "hours_offline": 216.0,
+          "name": "jhonkarther",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Matheus g",
-          "hours_offline": 216.0,
+          "name": "Juliani86",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Munsoned",
-          "hours_offline": 216.0,
+          "name": "MarchH",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "NocBerserk",
-          "hours_offline": 216.0,
+          "name": "Megalocasiadon",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Omori ⵙⴰ",
-          "hours_offline": 216.0,
+          "name": "Millanoo",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Optimus Bob",
-          "hours_offline": 216.0,
+          "name": "Omori UG)>",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "SEKRETIK",
-          "hours_offline": 216.0,
+          "name": "Omori ⵡⵓⵏ",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Sosiskaa",
-          "hours_offline": 216.0,
+          "name": "Ougat",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Tiane",
-          "hours_offline": 216.0,
+          "name": "Rodrigo",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Tomatofake",
-          "hours_offline": 216.0,
+          "name": "Soster",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "Valério",
-          "hours_offline": 216.0,
+          "name": "Yuna",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "WT1110",
-          "hours_offline": 216.0,
+          "name": "ӨKATERINA Ө",
+          "hours_offline": 12.0,
           "inferred": true
         },
         {
-          "name": "СТРАННИК",
-          "hours_offline": 216.0,
-          "inferred": true
+          "name": "Bazïinga",
+          "hours_offline": 11.0
         },
         {
-          "name": "Lover Of Manquaca",
-          "hours_offline": 24.0
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "hours_offline": 15.0
-        },
-        {
-          "name": "ImpAugustus",
-          "hours_offline": 13.0
-        },
-        {
-          "name": "SEKRETIK",
+          "name": "xJeeane",
           "hours_offline": 10.0
         },
         {
-          "name": "Fred67290",
+          "name": "AJ die Beste",
           "hours_offline": 9.0
         },
         {
-          "name": "PunisherR93",
+          "name": "Yuna",
           "hours_offline": 9.0
         },
         {
-          "name": "JazzHandsThomas",
-          "hours_offline": 8.0
-        },
-        {
-          "name": "TheStarks",
+          "name": "Noxnanni",
           "hours_offline": 8.0
         }
       ],
-      "offline_count": 29
+      "offline_count": 28
     },
     "gifts": {
       "date": "2026-12-24",
