@@ -37,8 +37,8 @@
       "thp": 130500000,
       "thp_display": "130.500.000",
       "donations": 3150,
-      "kills": "+366.568",
-      "kills_pct": 0.046950794576440864,
+      "kills": "+139.545",
+      "kills_pct": 0.01736818994448452,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -67,7 +67,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.823292842231413,
+      "activity": 0.8231792941869585,
       "activity_display": "82,3%",
       "vs_flag": "OK",
       "ds_master": {
@@ -104,7 +104,7 @@
         "damage": "1.87G"
       },
       "kills_abs": 8174061,
-      "kills_delta": 366568,
+      "kills_delta": 139545,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 13229192,
@@ -127,8 +127,8 @@
       "thp": 129200000,
       "thp_display": "129.200.000",
       "donations": 2450,
-      "kills": "+2.687.348",
-      "kills_pct": 0.23232788241841112,
+      "kills": "+1.049.962",
+      "kills_pct": 0.07951585963352464,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -157,8 +157,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8869683931032559,
-      "activity_display": "88,7%",
+      "activity": 0.8892305353962446,
+      "activity_display": "88,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "mandarin",
@@ -194,7 +194,7 @@
         "damage": "3.07G"
       },
       "kills_abs": 14254397,
-      "kills_delta": 2687348,
+      "kills_delta": 1049962,
       "kills_trend": "up",
       "kills_steep": "steep",
       "vs_latest": 60949444,
@@ -217,8 +217,8 @@
       "thp": 108800000,
       "thp_display": "108.800.000",
       "donations": 0,
-      "kills": "+326.578",
-      "kills_pct": 0.1129896707475085,
+      "kills": "+82.815",
+      "kills_pct": 0.026423870600089723,
       "events": "10/10",
       "ds": true,
       "cs": null,
@@ -247,8 +247,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6911666143211306,
-      "activity_display": "69,1%",
+      "activity": 0.6862981798357559,
+      "activity_display": "68,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "LaLaLanD",
@@ -284,7 +284,7 @@
         "damage": "—"
       },
       "kills_abs": 3216913,
-      "kills_delta": 326578,
+      "kills_delta": 82815,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7300638,
@@ -307,8 +307,8 @@
       "thp": 125400000,
       "thp_display": "125.400.000",
       "donations": 800,
-      "kills": "+2.075.317",
-      "kills_pct": 0.146049565099162,
+      "kills": "+752.844",
+      "kills_pct": 0.04847004751242085,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -337,8 +337,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6549279629351806,
-      "activity_display": "65,5%",
+      "activity": 0.6500139638355538,
+      "activity_display": "65,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sosiskaa",
@@ -374,7 +374,7 @@
         "damage": "1.80G"
       },
       "kills_abs": 16284993,
-      "kills_delta": 2075317,
+      "kills_delta": 752844,
       "kills_trend": "up",
       "kills_steep": "mild",
       "vs_latest": 38303372,
@@ -397,8 +397,8 @@
       "thp": 136700000,
       "thp_display": "136.700.000",
       "donations": 2700,
-      "kills": "+457.980",
-      "kills_pct": 0.05563214419898422,
+      "kills": "+192.706",
+      "kills_pct": 0.02267779063767091,
       "events": "",
       "ds": true,
       "cs": true,
@@ -427,8 +427,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7613955968687195,
-      "activity_display": "76,1%",
+      "activity": 0.7633627495021957,
+      "activity_display": "76,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gabi Vampira",
@@ -459,7 +459,7 @@
         "comment": ""
       },
       "kills_abs": 8690271,
-      "kills_delta": 457980,
+      "kills_delta": 192706,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 13391616,
@@ -482,8 +482,8 @@
       "thp": 141800000,
       "thp_display": "141.800.000",
       "donations": 1450,
-      "kills": "±0",
-      "kills_pct": 0.0,
+      "kills": "+812.938",
+      "kills_pct": 0.06997909075336127,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -512,8 +512,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5186445624313167,
-      "activity_display": "51,9%",
+      "activity": 0.6120151651789725,
+      "activity_display": "61,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Banu89",
@@ -548,10 +548,10 @@
         "level": "10/10",
         "damage": "4.05G"
       },
-      "kills_abs": 1242980,
-      "kills_delta": 0,
-      "kills_trend": "flat",
-      "kills_steep": "flat",
+      "kills_abs": 12429808,
+      "kills_delta": 812938,
+      "kills_trend": "up",
+      "kills_steep": "mild",
       "vs_latest": 36622264,
       "vs_week_sum": 36622264,
       "vs_days": {
@@ -572,8 +572,8 @@
       "thp": 143400000,
       "thp_display": "143.400.000",
       "donations": 1450,
-      "kills": "+69.932",
-      "kills_pct": 0.009514654911444674,
+      "kills": "+33.911",
+      "kills_pct": 0.004591287290754631,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -602,8 +602,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7091585264135696,
-      "activity_display": "70,9%",
+      "activity": 0.7099740830460158,
+      "activity_display": "71,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Königinnenreich",
@@ -639,7 +639,7 @@
         "damage": "3.51G"
       },
       "kills_abs": 7419857,
-      "kills_delta": 69932,
+      "kills_delta": 33911,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9986824,
@@ -662,8 +662,8 @@
       "thp": 131400000,
       "thp_display": "131.400.000",
       "donations": 0,
-      "kills": "+123.632",
-      "kills_pct": 0.02196866082539204,
+      "kills": "+57.844",
+      "kills_pct": 0.010159761030280282,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -692,8 +692,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32300920713757725,
-      "activity_display": "32,3%",
+      "activity": 0.3242090336078812,
+      "activity_display": "32,4%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "Juliani86",
@@ -729,7 +729,7 @@
         "damage": "—"
       },
       "kills_abs": 5751285,
-      "kills_delta": 123632,
+      "kills_delta": 57844,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7537890,
@@ -752,8 +752,8 @@
       "thp": 129600000,
       "thp_display": "129.600.000",
       "donations": 1750,
-      "kills": "+238.010",
-      "kills_pct": 0.040327110285776735,
+      "kills": "+69.519",
+      "kills_pct": 0.011451984984373548,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -782,8 +782,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.390590526836734,
-      "activity_display": "39,1%",
+      "activity": 0.38809488621177424,
+      "activity_display": "38,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Bazïinga",
@@ -819,7 +819,7 @@
         "damage": "851M"
       },
       "kills_abs": 6139995,
-      "kills_delta": 238010,
+      "kills_delta": 69519,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4272150,
@@ -842,8 +842,8 @@
       "thp": 131100000,
       "thp_display": "131.100.000",
       "donations": 0,
-      "kills": "+510.279",
-      "kills_pct": 0.10322193953975645,
+      "kills": "+123.718",
+      "kills_pct": 0.02321131001183098,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -872,8 +872,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5197508378857445,
-      "activity_display": "52,0%",
+      "activity": 0.5114914395706787,
+      "activity_display": "51,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DesertSniper",
@@ -909,7 +909,7 @@
         "damage": "—"
       },
       "kills_abs": 5453792,
-      "kills_delta": 510279,
+      "kills_delta": 123718,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9887532,
@@ -932,8 +932,8 @@
       "thp": 116100000,
       "thp_display": "116.100.000",
       "donations": 0,
-      "kills": "+99.596",
-      "kills_pct": 0.026349068274341855,
+      "kills": "+15.727",
+      "kills_pct": 0.004070411624807796,
       "events": "10/10",
       "ds": false,
       "cs": true,
@@ -962,8 +962,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2928301963295688,
-      "activity_display": "29,3%",
+      "activity": 0.2902510207270171,
+      "activity_display": "29,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Bruna Laïs",
@@ -999,7 +999,7 @@
         "damage": "1.63G"
       },
       "kills_abs": 3879464,
-      "kills_delta": 99596,
+      "kills_delta": 15727,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 0,
@@ -1022,8 +1022,8 @@
       "thp": 120400000,
       "thp_display": "120.400.000",
       "donations": 800,
-      "kills": "+97.471",
-      "kills_pct": 0.024668402320380214,
+      "kills": "+25.506",
+      "kills_pct": 0.006339707507480338,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1052,8 +1052,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.383290540662905,
-      "activity_display": "38,3%",
+      "activity": 0.3819281095808881,
+      "activity_display": "38,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Andressita MD",
@@ -1089,7 +1089,7 @@
         "damage": "2.00G"
       },
       "kills_abs": 4048720,
-      "kills_delta": 97471,
+      "kills_delta": 25506,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10062301,
@@ -1112,8 +1112,8 @@
       "thp": 126400000,
       "thp_display": "126.400.000",
       "donations": 0,
-      "kills": "+618.180",
-      "kills_pct": 0.07491593498463156,
+      "kills": "+196.303",
+      "kills_pct": 0.022632433453246118,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1142,8 +1142,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4963310654194337,
-      "activity_display": "49,6%",
+      "activity": 0.4916572654960511,
+      "activity_display": "49,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cmdr William T Riker",
@@ -1179,7 +1179,7 @@
         "damage": "429M"
       },
       "kills_abs": 8869829,
-      "kills_delta": 618180,
+      "kills_delta": 196303,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 11036627,
@@ -1202,8 +1202,8 @@
       "thp": 147100000,
       "thp_display": "147.100.000",
       "donations": 0,
-      "kills": "+762.838",
-      "kills_pct": 0.14854303444204112,
+      "kills": "+271.653",
+      "kills_pct": 0.04827967887836694,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1232,8 +1232,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.45979604699658566,
-      "activity_display": "46,0%",
+      "activity": 0.4574069001509304,
+      "activity_display": "45,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Eisen024",
@@ -1269,7 +1269,7 @@
         "damage": "—"
       },
       "kills_abs": 5898306,
-      "kills_delta": 762838,
+      "kills_delta": 271653,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 21708195,
@@ -1292,8 +1292,8 @@
       "thp": 122600000,
       "thp_display": "122.600.000",
       "donations": 2600,
-      "kills": "+468.816",
-      "kills_pct": 0.14189037042776306,
+      "kills": "+73.409",
+      "kills_pct": 0.01984306438825575,
       "events": "",
       "ds": true,
       "cs": true,
@@ -1322,8 +1322,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4666655675232939,
-      "activity_display": "46,7%",
+      "activity": 0.45445363215876183,
+      "activity_display": "45,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "0 AÇOUGUEIRO",
@@ -1354,7 +1354,7 @@
         "comment": ""
       },
       "kills_abs": 3772888,
-      "kills_delta": 468816,
+      "kills_delta": 73409,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9716208,
@@ -1377,8 +1377,8 @@
       "thp": 139000000,
       "thp_display": "139.000.000",
       "donations": 0,
-      "kills": "+597.867",
-      "kills_pct": 0.18399802789021183,
+      "kills": "+189.236",
+      "kills_pct": 0.051732900157274185,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1407,8 +1407,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38464919571011613,
-      "activity_display": "38,5%",
+      "activity": 0.38005815280313293,
+      "activity_display": "38,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rico 2026",
@@ -1444,7 +1444,7 @@
         "damage": "4.04G"
       },
       "kills_abs": 3847179,
-      "kills_delta": 597867,
+      "kills_delta": 189236,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 11138722,
@@ -1467,8 +1467,8 @@
       "thp": 122500000,
       "thp_display": "122.500.000",
       "donations": 1750,
-      "kills": "+901.458",
-      "kills_pct": 0.2130309657239302,
+      "kills": "+401.444",
+      "kills_pct": 0.08484325373510333,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1497,8 +1497,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.9227053874805022,
-      "activity_display": "92,3%",
+      "activity": 0.9291196268675832,
+      "activity_display": "92,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lana 67",
@@ -1534,7 +1534,7 @@
         "damage": "2.41G"
       },
       "kills_abs": 5133040,
-      "kills_delta": 901458,
+      "kills_delta": 401444,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 22810782,
@@ -1557,8 +1557,8 @@
       "thp": 125900000,
       "thp_display": "125.900.000",
       "donations": 0,
-      "kills": "+271.254",
-      "kills_pct": 0.08250447342543485,
+      "kills": "+123.489",
+      "kills_pct": 0.03594483969502089,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -1587,8 +1587,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3956891154871563,
-      "activity_display": "39,6%",
+      "activity": 0.39792840614214503,
+      "activity_display": "39,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Relapse94",
@@ -1624,7 +1624,7 @@
         "damage": "—"
       },
       "kills_abs": 3559003,
-      "kills_delta": 271254,
+      "kills_delta": 123489,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 11172169,
@@ -1647,8 +1647,8 @@
       "thp": 99500000,
       "thp_display": "99.500.000",
       "donations": 2900,
-      "kills": "+845.605",
-      "kills_pct": 0.24074636626313797,
+      "kills": "+399.768",
+      "kills_pct": 0.10099568801304004,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1677,8 +1677,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5460920537058858,
-      "activity_display": "54,6%",
+      "activity": 0.5547731707339902,
+      "activity_display": "55,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Everton 123456",
@@ -1714,7 +1714,7 @@
         "damage": "384M"
       },
       "kills_abs": 4358036,
-      "kills_delta": 845605,
+      "kills_delta": 399768,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 20739119,
@@ -1737,8 +1737,8 @@
       "thp": 120400000,
       "thp_display": "120.400.000",
       "donations": 0,
-      "kills": "+540.680",
-      "kills_pct": 0.16044483469891074,
+      "kills": "+212.609",
+      "kills_pct": 0.05749371544033022,
       "events": "10/10",
       "ds": true,
       "cs": null,
@@ -1767,8 +1767,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.43995066180099074,
-      "activity_display": "44,0%",
+      "activity": 0.4405622582270023,
+      "activity_display": "44,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "damboddambod",
@@ -1804,7 +1804,7 @@
         "damage": "1.84G"
       },
       "kills_abs": 3910561,
-      "kills_delta": 540680,
+      "kills_delta": 212609,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 14229596,
@@ -1827,8 +1827,8 @@
       "thp": 139500000,
       "thp_display": "139.500.000",
       "donations": 1250,
-      "kills": "+347.378",
-      "kills_pct": 0.14978942343805315,
+      "kills": "+147.693",
+      "kills_pct": 0.05863639503667231,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -1857,8 +1857,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.43822786210194165,
-      "activity_display": "43,8%",
+      "activity": 0.4398951522188155,
+      "activity_display": "44,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ougat",
@@ -1894,7 +1894,7 @@
         "damage": "1.85G"
       },
       "kills_abs": 2666487,
-      "kills_delta": 347378,
+      "kills_delta": 147693,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 15403797,
@@ -1917,8 +1917,8 @@
       "thp": 103900000,
       "thp_display": "103.900.000",
       "donations": 0,
-      "kills": "+40.717",
-      "kills_pct": 0.023184413368917273,
+      "kills": "+15.281",
+      "kills_pct": 0.008576837655241547,
       "events": "",
       "ds": null,
       "cs": null,
@@ -1947,7 +1947,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.37729992225444076,
+      "activity": 0.37726214076137277,
       "activity_display": "37,7%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -1979,7 +1979,7 @@
         "comment": ""
       },
       "kills_abs": 1796940,
-      "kills_delta": 40717,
+      "kills_delta": 15281,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5003943,
@@ -2002,8 +2002,8 @@
       "thp": 142000000,
       "thp_display": "142.000.000",
       "donations": 0,
-      "kills": "+28.190",
-      "kills_pct": 0.01580373100356775,
+      "kills": "+13.900",
+      "kills_pct": 0.007730614233451202,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -2032,7 +2032,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33754921467131016,
+      "activity": 0.3379044189431708,
       "activity_display": "33,8%",
       "vs_flag": "OK",
       "ds_master": {
@@ -2069,7 +2069,7 @@
         "damage": "—"
       },
       "kills_abs": 1811946,
-      "kills_delta": 28190,
+      "kills_delta": 13900,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7229896,
@@ -2092,8 +2092,8 @@
       "thp": 122400000,
       "thp_display": "122.400.000",
       "donations": 0,
-      "kills": "+681.500",
-      "kills_pct": 0.18169263418327627,
+      "kills": "+137.391",
+      "kills_pct": 0.03198897123109029,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -2122,8 +2122,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.469518224336511,
-      "activity_display": "47,0%",
+      "activity": 0.4552898721533958,
+      "activity_display": "45,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Filippos4Paok",
@@ -2159,7 +2159,7 @@
         "damage": "604M"
       },
       "kills_abs": 4432340,
-      "kills_delta": 681500,
+      "kills_delta": 137391,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 19789530,
@@ -2182,8 +2182,8 @@
       "thp": 109400000,
       "thp_display": "109.400.000",
       "donations": 0,
-      "kills": "+21.181",
-      "kills_pct": 0.011983545185393891,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -2212,8 +2212,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.23428871367083562,
-      "activity_display": "23,4%",
+      "activity": 0.23335605042210927,
+      "activity_display": "23,3%",
       "vs_flag": "4/6 below",
       "ds_master": {
         "name": "Dani Earth",
@@ -2249,8 +2249,8 @@
         "damage": "—"
       },
       "kills_abs": 1788688,
-      "kills_delta": 21181,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 2175000,
       "vs_week_sum": 2175000,
@@ -2302,8 +2302,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4004495112157903,
-      "activity_display": "40,0%",
+      "activity": 0.40066615796466026,
+      "activity_display": "40,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Itamar1130",
@@ -2362,8 +2362,8 @@
       "thp": 107900000,
       "thp_display": "107.900.000",
       "donations": 0,
-      "kills": "+491.164",
-      "kills_pct": 0.2628890368521226,
+      "kills": "+207.926",
+      "kills_pct": 0.09663919835283072,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -2392,8 +2392,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39964675526533266,
-      "activity_display": "40,0%",
+      "activity": 0.40190082089212364,
+      "activity_display": "40,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Squatislav",
@@ -2429,7 +2429,7 @@
         "damage": "—"
       },
       "kills_abs": 2359496,
-      "kills_delta": 491164,
+      "kills_delta": 207926,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 15192174,
@@ -2452,8 +2452,8 @@
       "thp": 124400000,
       "thp_display": "124.400.000",
       "donations": 0,
-      "kills": "+280.924",
-      "kills_pct": 0.13050523370008565,
+      "kills": "+76.330",
+      "kills_pct": 0.03238188650685437,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -2482,8 +2482,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36504619870782934,
-      "activity_display": "36,5%",
+      "activity": 0.36144320786755657,
+      "activity_display": "36,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Alex000392",
@@ -2519,7 +2519,7 @@
         "damage": "1.96G"
       },
       "kills_abs": 2433512,
-      "kills_delta": 280924,
+      "kills_delta": 76330,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 20230187,
@@ -2542,8 +2542,8 @@
       "thp": 135900000,
       "thp_display": "135.900.000",
       "donations": 0,
-      "kills": "+100.872",
-      "kills_pct": 0.05119156185723181,
+      "kills": "+42.508",
+      "kills_pct": 0.020951822342268632,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -2572,7 +2572,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36163232891166563,
+      "activity": 0.36207291899409405,
       "activity_display": "36,2%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -2609,7 +2609,7 @@
         "damage": "3.02G"
       },
       "kills_abs": 2071353,
-      "kills_delta": 100872,
+      "kills_delta": 42508,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 6364650,
@@ -2632,8 +2632,8 @@
       "thp": 98200000,
       "thp_display": "98.200.000",
       "donations": 0,
-      "kills": "+11.092",
-      "kills_pct": 0.008054888268562117,
+      "kills": "+1.395",
+      "kills_pct": 0.0010059498871100683,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -2662,8 +2662,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3447978552359649,
-      "activity_display": "34,5%",
+      "activity": 0.3444696648252003,
+      "activity_display": "34,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Optimus Bob",
@@ -2699,7 +2699,7 @@
         "damage": "34M"
       },
       "kills_abs": 1388144,
-      "kills_delta": 11092,
+      "kills_delta": 1395,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7766891,
@@ -2722,8 +2722,8 @@
       "thp": 111900000,
       "thp_display": "111.900.000",
       "donations": 0,
-      "kills": "+379.701",
-      "kills_pct": 0.22926284671612177,
+      "kills": "+144.483",
+      "kills_pct": 0.07638944697049804,
       "events": "10/10",
       "ds": true,
       "cs": null,
@@ -2752,7 +2752,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39124643404590764,
+      "activity": 0.39112175812924754,
       "activity_display": "39,1%",
       "vs_flag": "OK",
       "ds_master": {
@@ -2789,7 +2789,7 @@
         "damage": "1.28G"
       },
       "kills_abs": 2035883,
-      "kills_delta": 379701,
+      "kills_delta": 144483,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 8744557,
@@ -2812,8 +2812,8 @@
       "thp": 105100000,
       "thp_display": "105.100.000",
       "donations": 0,
-      "kills": "+169.120",
-      "kills_pct": 0.10285778232977257,
+      "kills": "+72.761",
+      "kills_pct": 0.04180294857262358,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -2842,8 +2842,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3338284188469697,
-      "activity_display": "33,4%",
+      "activity": 0.3347385748265221,
+      "activity_display": "33,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Hassleham",
@@ -2879,7 +2879,7 @@
         "damage": "—"
       },
       "kills_abs": 1813332,
-      "kills_delta": 169120,
+      "kills_delta": 72761,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 41817117,
@@ -2902,8 +2902,8 @@
       "thp": 146300000,
       "thp_display": "146.300.000",
       "donations": 0,
-      "kills": "+113.668",
-      "kills_pct": 0.0628798330698312,
+      "kills": "+50.477",
+      "kills_pct": 0.026980164017931543,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -2932,8 +2932,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38301566362190603,
-      "activity_display": "38,3%",
+      "activity": 0.38380809273223904,
+      "activity_display": "38,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "JazzHandsThomas",
@@ -2969,7 +2969,7 @@
         "damage": "948M"
       },
       "kills_abs": 1921370,
-      "kills_delta": 113668,
+      "kills_delta": 50477,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7496919,
@@ -2992,8 +2992,8 @@
       "thp": 119500000,
       "thp_display": "119.500.000",
       "donations": 3100,
-      "kills": "+142.485",
-      "kills_pct": 0.07602565402284744,
+      "kills": "+10.710",
+      "kills_pct": 0.005339129437746299,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -3022,8 +3022,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.43346056760856655,
-      "activity_display": "43,3%",
+      "activity": 0.42841662881878906,
+      "activity_display": "42,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Diniz Infaaaa",
@@ -3059,7 +3059,7 @@
         "damage": "1.56G"
       },
       "kills_abs": 2016655,
-      "kills_delta": 142485,
+      "kills_delta": 10710,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5667987,
@@ -3082,8 +3082,8 @@
       "thp": 109300000,
       "thp_display": "109.300.000",
       "donations": 0,
-      "kills": "+13.653",
-      "kills_pct": 0.009286706399141321,
+      "kills": "+114",
+      "kills_pct": 7.683468074853155e-05,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -3112,7 +3112,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3211965758466886,
+      "activity": 0.32060848667532627,
       "activity_display": "32,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -3149,7 +3149,7 @@
         "damage": "574M"
       },
       "kills_abs": 1483819,
-      "kills_delta": 13653,
+      "kills_delta": 114,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4200714,
@@ -3172,8 +3172,8 @@
       "thp": 106300000,
       "thp_display": "106.300.000",
       "donations": 850,
-      "kills": "+28.121",
-      "kills_pct": 0.021854063257958148,
+      "kills": "+20.421",
+      "kills_pct": 0.01577565368805443,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -3202,8 +3202,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.35549892172908515,
-      "activity_display": "35,5%",
+      "activity": 0.35660613861700685,
+      "activity_display": "35,7%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "AndreResende",
@@ -3239,7 +3239,7 @@
         "damage": "941M"
       },
       "kills_abs": 1314884,
-      "kills_delta": 28121,
+      "kills_delta": 20421,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 6285305,
@@ -3262,8 +3262,8 @@
       "thp": 121600000,
       "thp_display": "121.600.000",
       "donations": 0,
-      "kills": "+340.035",
-      "kills_pct": 0.21290057189225334,
+      "kills": "+114.655",
+      "kills_pct": 0.06290966313934335,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -3292,8 +3292,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38501062273415537,
-      "activity_display": "38,5%",
+      "activity": 0.38320664303555696,
+      "activity_display": "38,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "chalako77",
@@ -3329,7 +3329,7 @@
         "damage": "—"
       },
       "kills_abs": 1937189,
-      "kills_delta": 340035,
+      "kills_delta": 114655,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9952113,
@@ -3352,8 +3352,8 @@
       "thp": 108000000,
       "thp_display": "108.000.000",
       "donations": 0,
-      "kills": "+322.768",
-      "kills_pct": 0.2364869270869586,
+      "kills": "+114.736",
+      "kills_pct": 0.07294658132835562,
       "events": "10/10",
       "ds": false,
       "cs": true,
@@ -3382,8 +3382,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38093705893348956,
-      "activity_display": "38,1%",
+      "activity": 0.37990270058632225,
+      "activity_display": "38,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ringwraiths",
@@ -3419,7 +3419,7 @@
         "damage": "—"
       },
       "kills_abs": 1687613,
-      "kills_delta": 322768,
+      "kills_delta": 114736,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 15628473,
@@ -3442,8 +3442,8 @@
       "thp": 121100000,
       "thp_display": "121.100.000",
       "donations": 2850,
-      "kills": "+261.164",
-      "kills_pct": 0.12932406482148145,
+      "kills": "+55.315",
+      "kills_pct": 0.024857289097260014,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -3472,8 +3472,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4307043603980517,
-      "activity_display": "43,1%",
+      "activity": 0.4255577683332079,
+      "activity_display": "42,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Millanoo",
@@ -3509,7 +3509,7 @@
         "damage": "—"
       },
       "kills_abs": 2280618,
-      "kills_delta": 261164,
+      "kills_delta": 55315,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10002975,
@@ -3532,8 +3532,8 @@
       "thp": 100500000,
       "thp_display": "100.500.000",
       "donations": 0,
-      "kills": "+861",
-      "kills_pct": 0.0011538275985912851,
+      "kills": "+47",
+      "kills_pct": 6.291615017415725e-05,
       "events": "10/10",
       "ds": true,
       "cs": null,
@@ -3562,7 +3562,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.26848177342429336,
+      "activity": 0.2684492592202805,
       "activity_display": "26,8%",
       "vs_flag": "4/6 below",
       "ds_master": {
@@ -3599,7 +3599,7 @@
         "damage": "440M"
       },
       "kills_abs": 747073,
-      "kills_delta": 861,
+      "kills_delta": 47,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5948923,
@@ -3622,8 +3622,8 @@
       "thp": 120300000,
       "thp_display": "120.300.000",
       "donations": 0,
-      "kills": "+72.017",
-      "kills_pct": 0.07268746921604884,
+      "kills": "+24.565",
+      "kills_pct": 0.023660506170128333,
       "events": "10/10",
       "ds": true,
       "cs": true,
@@ -3652,7 +3652,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3464698651955553,
+      "activity": 0.34612017116723376,
       "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
@@ -3689,7 +3689,7 @@
         "damage": "437M"
       },
       "kills_abs": 1062793,
-      "kills_delta": 72017,
+      "kills_delta": 24565,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 8604056,
@@ -3712,8 +3712,8 @@
       "thp": 105400000,
       "thp_display": "105.400.000",
       "donations": 0,
-      "kills": "+1.422",
-      "kills_pct": 0.001387419945283748,
+      "kills": "+802",
+      "kills_pct": 0.0007820239794684577,
       "events": "—",
       "ds": null,
       "cs": true,
@@ -3742,7 +3742,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34927008737679255,
+      "activity": 0.34929958674284833,
       "activity_display": "34,9%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -3779,7 +3779,7 @@
         "damage": "205M"
       },
       "kills_abs": 1026346,
-      "kills_delta": 1422,
+      "kills_delta": 802,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4759050,
@@ -3802,8 +3802,8 @@
       "thp": 109400000,
       "thp_display": "109.400.000",
       "donations": 0,
-      "kills": "+84.751",
-      "kills_pct": 0.10764834020284646,
+      "kills": "+49.541",
+      "kills_pct": 0.060231852693904596,
       "events": "10/10",
       "ds": null,
       "cs": null,
@@ -3832,8 +3832,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3377015377063028,
-      "activity_display": "33,8%",
+      "activity": 0.3396597644731555,
+      "activity_display": "34,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sandboxman",
@@ -3869,7 +3869,7 @@
         "damage": "714M"
       },
       "kills_abs": 872046,
-      "kills_delta": 84751,
+      "kills_delta": 49541,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9782600,
@@ -3892,8 +3892,8 @@
       "thp": 122600000,
       "thp_display": "122.600.000",
       "donations": 0,
-      "kills": "+31.508",
-      "kills_pct": 0.013960012724754521,
+      "kills": "+7.233",
+      "kills_pct": 0.003170570373906377,
       "events": "",
       "ds": null,
       "cs": null,
@@ -3922,8 +3922,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31975035446775535,
-      "activity_display": "32,0%",
+      "activity": 0.31919371392493046,
+      "activity_display": "31,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "TheStarks",
@@ -3954,7 +3954,7 @@
         "comment": ""
       },
       "kills_abs": 2288526,
-      "kills_delta": 31508,
+      "kills_delta": 7233,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7770037,
@@ -3977,8 +3977,8 @@
       "thp": 103400000,
       "thp_display": "103.400.000",
       "donations": 0,
-      "kills": "+19.267",
-      "kills_pct": 0.01556440036222957,
+      "kills": "+15.285",
+      "kills_pct": 0.012308041656500554,
       "events": "10/10",
       "ds": null,
       "cs": true,
@@ -4007,8 +4007,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2613085438889404,
-      "activity_display": "26,1%",
+      "activity": 0.2622157299480959,
+      "activity_display": "26,2%",
       "vs_flag": "3/6 below",
       "ds_master": {
         "name": "Yuna",
@@ -4044,7 +4044,7 @@
         "damage": "449M"
       },
       "kills_abs": 1257156,
-      "kills_delta": 19267,
+      "kills_delta": 15285,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5061300,
@@ -4067,8 +4067,8 @@
       "thp": 103300000,
       "thp_display": "103.300.000",
       "donations": 0,
-      "kills": "+188.401",
-      "kills_pct": 0.07464517974574814,
+      "kills": "+72.141",
+      "kills_pct": 0.027323921470002052,
       "events": "",
       "ds": true,
       "cs": true,
@@ -4097,7 +4097,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2406195801440642,
+      "activity": 0.2406095250353451,
       "activity_display": "24,1%",
       "vs_flag": "2/5 below",
       "ds_master": {
@@ -4129,7 +4129,7 @@
         "comment": ""
       },
       "kills_abs": 2712355,
-      "kills_delta": 188401,
+      "kills_delta": 72141,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7620344,
@@ -4152,8 +4152,8 @@
       "thp": 113100000,
       "thp_display": "113.100.000",
       "donations": 0,
-      "kills": "+187.267",
-      "kills_pct": 0.098273688762289,
+      "kills": "+49.731",
+      "kills_pct": 0.02434092864673423,
       "events": "",
       "ds": false,
       "cs": null,
@@ -4182,8 +4182,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36373624224278456,
-      "activity_display": "36,4%",
+      "activity": 0.3612022032394013,
+      "activity_display": "36,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ImpAugustus",
@@ -4214,7 +4214,7 @@
         "comment": ""
       },
       "kills_abs": 2092833,
-      "kills_delta": 187267,
+      "kills_delta": 49731,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 14708463,
@@ -4237,8 +4237,8 @@
       "thp": 128800000,
       "thp_display": "128.800.000",
       "donations": 0,
-      "kills": "+129.450",
-      "kills_pct": 0.04669867934186788,
+      "kills": "+3.473",
+      "kills_pct": 0.0011984110442911742,
       "events": "",
       "ds": null,
       "cs": null,
@@ -4267,8 +4267,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3363263849193221,
-      "activity_display": "33,6%",
+      "activity": 0.33102520539989955,
+      "activity_display": "33,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Gubalibre",
@@ -4299,7 +4299,7 @@
         "comment": ""
       },
       "kills_abs": 2901477,
-      "kills_delta": 129450,
+      "kills_delta": 3473,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4100576,
@@ -4322,8 +4322,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+7.149",
-      "kills_pct": 0.012440919120973974,
+      "kills": "+196",
+      "kills_pct": 0.0003370077494588103,
       "events": "",
       "ds": null,
       "cs": true,
@@ -4352,7 +4352,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2982463251432465,
+      "activity": 0.29795404485995547,
       "activity_display": "29,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -4384,7 +4384,7 @@
         "comment": "S"
       },
       "kills_abs": 581785,
-      "kills_delta": 7149,
+      "kills_delta": 196,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5862682,
@@ -4407,8 +4407,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+244.421",
-      "kills_pct": 0.15256193394960396,
+      "kills": "+50.462",
+      "kills_pct": 0.02809580255546975,
       "events": "",
       "ds": true,
       "cs": true,
@@ -4437,8 +4437,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32962913285446127,
-      "activity_display": "33,0%",
+      "activity": 0.32466239057746804,
+      "activity_display": "32,5%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "xXxJoKeRxXx",
@@ -4469,7 +4469,7 @@
         "comment": ""
       },
       "kills_abs": 1846531,
-      "kills_delta": 244421,
+      "kills_delta": 50462,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 3525000,
@@ -4492,8 +4492,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+337.734",
-      "kills_pct": 0.16892308246337784,
+      "kills": "+234.197",
+      "kills_pct": 0.11137001616360094,
       "events": "",
       "ds": true,
       "cs": true,
@@ -4522,8 +4522,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.675261168101562,
-      "activity_display": "67,5%",
+      "activity": 0.6872885942933313,
+      "activity_display": "68,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DUNGEON KEEPER",
@@ -4554,7 +4554,7 @@
         "comment": ""
       },
       "kills_abs": 2337070,
-      "kills_delta": 337734,
+      "kills_delta": 234197,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 14368052,
@@ -4577,8 +4577,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+11.884",
-      "kills_pct": 0.03123078297706834,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "",
       "ds": null,
       "cs": null,
@@ -4607,8 +4607,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32560715851623623,
-      "activity_display": "32,6%",
+      "activity": 0.3250838701895348,
+      "activity_display": "32,5%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Tomatofake",
@@ -4639,8 +4639,8 @@
         "comment": ""
       },
       "kills_abs": 392406,
-      "kills_delta": 11884,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 3600750,
       "vs_week_sum": 3600750,
@@ -4662,8 +4662,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+23.789",
-      "kills_pct": 0.048008153051340006,
+      "kills": "+18.468",
+      "kills_pct": 0.036873977969056046,
       "events": "",
       "ds": true,
       "cs": true,
@@ -4692,8 +4692,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30430261083506643,
-      "activity_display": "30,4%",
+      "activity": 0.3053762654579028,
+      "activity_display": "30,5%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Nakama Tskulaxo",
@@ -4724,7 +4724,7 @@
         "comment": "S"
       },
       "kills_abs": 519309,
-      "kills_delta": 23789,
+      "kills_delta": 18468,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4894860,
@@ -4747,8 +4747,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+80.731",
-      "kills_pct": 0.29523562238979545,
+      "kills": "+58.805",
+      "kills_pct": 0.19908792979700174,
       "events": "",
       "ds": null,
       "cs": true,
@@ -4777,8 +4777,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33992252183682603,
-      "activity_display": "34,0%",
+      "activity": 0.34312178497323104,
+      "activity_display": "34,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "RubiA",
@@ -4809,7 +4809,7 @@
         "comment": "S"
       },
       "kills_abs": 354177,
-      "kills_delta": 80731,
+      "kills_delta": 58805,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10765998,
@@ -4832,8 +4832,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 2050,
-      "kills": "+179.058",
-      "kills_pct": 0.10416301874850568,
+      "kills": "+60.537",
+      "kills_pct": 0.03294462481864321,
       "events": "",
       "ds": true,
       "cs": true,
@@ -4862,8 +4862,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4176171548031925,
-      "activity_display": "41,8%",
+      "activity": 0.4166857140255983,
+      "activity_display": "41,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Draurg v2",
@@ -4894,7 +4894,7 @@
         "comment": "S"
       },
       "kills_abs": 1898075,
-      "kills_delta": 179058,
+      "kills_delta": 60537,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7976801,
@@ -4917,8 +4917,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+228.715",
-      "kills_pct": 0.35333693805036304,
+      "kills": "+62.714",
+      "kills_pct": 0.07711044250529632,
       "events": "",
       "ds": null,
       "cs": false,
@@ -4947,8 +4947,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3881657940834801,
-      "activity_display": "38,8%",
+      "activity": 0.38529784694368663,
+      "activity_display": "38,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Southwest01",
@@ -4979,7 +4979,7 @@
         "comment": "N"
       },
       "kills_abs": 876015,
-      "kills_delta": 228715,
+      "kills_delta": 62714,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10226117,
@@ -5002,8 +5002,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+22.008",
-      "kills_pct": 0.0038673299186679855,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "",
       "ds": null,
       "cs": null,
@@ -5032,8 +5032,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.27474827546256875,
-      "activity_display": "27,5%",
+      "activity": 0.2737791969120768,
+      "activity_display": "27,4%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Xx RvE Xx",
@@ -5064,8 +5064,8 @@
         "comment": ""
       },
       "kills_abs": 5712756,
-      "kills_delta": 22008,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 2925000,
       "vs_week_sum": 2925000,
@@ -5087,8 +5087,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+938.059",
-      "kills_pct": 0.15570795605992022,
+      "kills": "+263.959",
+      "kills_pct": 0.03940523487301855,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5117,8 +5117,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7847758074974394,
-      "activity_display": "78,5%",
+      "activity": 0.7737874519462744,
+      "activity_display": "77,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "User1904",
@@ -5149,7 +5149,7 @@
         "comment": ""
       },
       "kills_abs": 6962536,
-      "kills_delta": 938059,
+      "kills_delta": 263959,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10960552,
@@ -5172,8 +5172,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+586.750",
-      "kills_pct": 0.12847599551653263,
+      "kills": "+221.715",
+      "kills_pct": 0.04495405143028153,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5202,7 +5202,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4051972342280141,
+      "activity": 0.4048261061932089,
       "activity_display": "40,5%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -5234,7 +5234,7 @@
         "comment": ""
       },
       "kills_abs": 5153751,
-      "kills_delta": 586750,
+      "kills_delta": 221715,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9177973,
@@ -5257,8 +5257,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 1300,
-      "kills": "+185.639",
-      "kills_pct": 0.051532205859002415,
+      "kills": "+64.987",
+      "kills_pct": 0.017455359061412178,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5287,8 +5287,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4606025881011413,
-      "activity_display": "46,1%",
+      "activity": 0.4598924741472005,
+      "activity_display": "46,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "WT1110",
@@ -5319,7 +5319,7 @@
         "comment": ""
       },
       "kills_abs": 3788027,
-      "kills_delta": 185639,
+      "kills_delta": 64987,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 14012673,
@@ -5342,8 +5342,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+237.501",
-      "kills_pct": 0.16009116057850972,
+      "kills": "+99.546",
+      "kills_pct": 0.061391645097012566,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5372,8 +5372,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3737493023889784,
-      "activity_display": "37,4%",
+      "activity": 0.3747248481379584,
+      "activity_display": "37,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Valério",
@@ -5404,7 +5404,7 @@
         "comment": "S"
       },
       "kills_abs": 1721037,
-      "kills_delta": 237501,
+      "kills_delta": 99546,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 12994243,
@@ -5427,8 +5427,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+2.742",
-      "kills_pct": 0.002125037781032759,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "",
       "ds": null,
       "cs": null,
@@ -5457,7 +5457,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.25388860955600273,
+      "activity": 0.2537678710343084,
       "activity_display": "25,4%",
       "vs_flag": "2/6 below",
       "ds_master": {
@@ -5489,8 +5489,8 @@
         "comment": ""
       },
       "kills_abs": 1293072,
-      "kills_delta": 2742,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 3000000,
       "vs_week_sum": 3000000,
@@ -5512,8 +5512,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+14.186",
-      "kills_pct": 0.011434909442062508,
+      "kills": "+2.714",
+      "kills_pct": 0.002167629480719359,
       "events": "",
       "ds": true,
       "cs": null,
@@ -5542,8 +5542,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2807227301022734,
-      "activity_display": "28,1%",
+      "activity": 0.2804097962819476,
+      "activity_display": "28,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Mr Xanor",
@@ -5574,7 +5574,7 @@
         "comment": ""
       },
       "kills_abs": 1254773,
-      "kills_delta": 14186,
+      "kills_delta": 2714,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 2475000,
@@ -5597,8 +5597,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+104.809",
-      "kills_pct": 0.08865492089834912,
+      "kills": "+7.677",
+      "kills_pct": 0.0060007269344860064,
       "events": "",
       "ds": false,
       "cs": true,
@@ -5627,8 +5627,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3455431361657783,
-      "activity_display": "34,6%",
+      "activity": 0.3418098276882318,
+      "activity_display": "34,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Noxnanni",
@@ -5659,7 +5659,7 @@
         "comment": "S"
       },
       "kills_abs": 1287022,
-      "kills_delta": 104809,
+      "kills_delta": 7677,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 16292038,
@@ -5682,8 +5682,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 3300,
-      "kills": "+62.015",
-      "kills_pct": 0.06817457263782774,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5712,8 +5712,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4103117258457841,
-      "activity_display": "41,0%",
+      "activity": 0.407581018543496,
+      "activity_display": "40,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Jiintan",
@@ -5744,8 +5744,8 @@
         "comment": "S"
       },
       "kills_abs": 971665,
-      "kills_delta": 62015,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 4394700,
       "vs_week_sum": 4394700,
@@ -5767,8 +5767,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+33.385",
-      "kills_pct": 0.03667983998646411,
+      "kills": "+7.628",
+      "kills_pct": 0.008150182171743613,
       "events": "",
       "ds": true,
       "cs": null,
@@ -5797,7 +5797,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33720830413028674,
+      "activity": 0.3366143816428182,
       "activity_display": "33,7%",
       "vs_flag": "OK",
       "ds_master": {
@@ -5829,7 +5829,7 @@
         "comment": ""
       },
       "kills_abs": 943558,
-      "kills_delta": 33385,
+      "kills_delta": 7628,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7213439,
@@ -5852,8 +5852,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+1.293.792",
-      "kills_pct": 0.10171946105491705,
+      "kills": "+371.142",
+      "kills_pct": 0.027206098167787577,
       "events": "",
       "ds": true,
       "cs": true,
@@ -5882,8 +5882,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8570598371244074,
-      "activity_display": "85,7%",
+      "activity": 0.8427180694809868,
+      "activity_display": "84,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "blubbb123",
@@ -5914,9 +5914,9 @@
         "comment": ""
       },
       "kills_abs": 14013010,
-      "kills_delta": 1293792,
+      "kills_delta": 371142,
       "kills_trend": "up",
-      "kills_steep": "mild",
+      "kills_steep": "flat",
       "vs_latest": 20458237,
       "vs_week_sum": 20458237,
       "vs_days": {
@@ -5937,8 +5937,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+49.752",
-      "kills_pct": 0.01957426985990501,
+      "kills": "+24.457",
+      "kills_pct": 0.009527467677237117,
       "events": "",
       "ds": true,
       "cs": null,
@@ -5967,7 +5967,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33982057263246096,
+      "activity": 0.34043886921810257,
       "activity_display": "34,0%",
       "vs_flag": "OK",
       "ds_master": {
@@ -5999,7 +5999,7 @@
         "comment": ""
       },
       "kills_abs": 2591456,
-      "kills_delta": 49752,
+      "kills_delta": 24457,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10482652,
@@ -6022,8 +6022,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 1450,
-      "kills": "+143.737",
-      "kills_pct": 0.08715770452836595,
+      "kills": "+64.017",
+      "kills_pct": 0.03702801813891074,
       "events": "",
       "ds": true,
       "cs": true,
@@ -6052,8 +6052,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.45152497044360534,
-      "activity_display": "45,2%",
+      "activity": 0.4525485177247577,
+      "activity_display": "45,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Munsoned",
@@ -6084,7 +6084,7 @@
         "comment": ""
       },
       "kills_abs": 1792897,
-      "kills_delta": 143737,
+      "kills_delta": 64017,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9693054,
@@ -6107,8 +6107,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+309.774",
-      "kills_pct": 0.12322383471504383,
+      "kills": "+92.016",
+      "kills_pct": 0.03368487639982999,
       "events": "",
       "ds": null,
       "cs": null,
@@ -6137,8 +6137,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4025464456024223,
-      "activity_display": "40,3%",
+      "activity": 0.39947472961284053,
+      "activity_display": "39,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Masterzin",
@@ -6169,7 +6169,7 @@
         "comment": ""
       },
       "kills_abs": 2823687,
-      "kills_delta": 309774,
+      "kills_delta": 92016,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9869946,
@@ -6192,8 +6192,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+123.855",
-      "kills_pct": 0.07034605910420735,
+      "kills": "+9.871",
+      "kills_pct": 0.005265552744344639,
       "events": "",
       "ds": true,
       "cs": true,
@@ -6222,8 +6222,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3638844158848224,
-      "activity_display": "36,4%",
+      "activity": 0.35956444815428945,
+      "activity_display": "36,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rodrigo",
@@ -6254,7 +6254,7 @@
         "comment": ""
       },
       "kills_abs": 1884508,
-      "kills_delta": 123855,
+      "kills_delta": 9871,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 8335513,
@@ -6362,8 +6362,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+1.658.760",
-      "kills_pct": 0.3511922468228805,
+      "kills": "+803.627",
+      "kills_pct": 0.1440615679380922,
       "events": "",
       "ds": true,
       "cs": true,
@@ -6392,8 +6392,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5254678626608613,
-      "activity_display": "52,5%",
+      "activity": 0.5447288428579824,
+      "activity_display": "54,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AnnoraX",
@@ -6424,7 +6424,7 @@
         "comment": ""
       },
       "kills_abs": 6381985,
-      "kills_delta": 1658760,
+      "kills_delta": 803627,
       "kills_trend": "up",
       "kills_steep": "mild",
       "vs_latest": 47117226,
@@ -6447,8 +6447,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 7700,
-      "kills": "+1.019.755",
-      "kills_pct": 0.056310021163297766,
+      "kills": "+482.410",
+      "kills_pct": 0.02587065082161478,
       "events": "",
       "ds": true,
       "cs": true,
@@ -6477,8 +6477,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6925683234458904,
-      "activity_display": "69,3%",
+      "activity": 0.7030730000523222,
+      "activity_display": "70,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "rePlay",
@@ -6509,9 +6509,9 @@
         "comment": ""
       },
       "kills_abs": 19129409,
-      "kills_delta": 1019755,
+      "kills_delta": 482410,
       "kills_trend": "up",
-      "kills_steep": "flat",
+      "kills_steep": "mild",
       "vs_latest": 22706427,
       "vs_week_sum": 22706427,
       "vs_days": {
@@ -6532,8 +6532,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+17.009",
-      "kills_pct": 0.012612946642096794,
+      "kills": "+16.769",
+      "kills_pct": 0.01243276306277919,
       "events": "",
       "ds": true,
       "cs": true,
@@ -6562,8 +6562,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.302324504257186,
-      "activity_display": "30,2%",
+      "activity": 0.30350156279100865,
+      "activity_display": "30,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lover Of Manquaca",
@@ -6594,7 +6594,7 @@
         "comment": "S"
       },
       "kills_abs": 1365544,
-      "kills_delta": 17009,
+      "kills_delta": 16769,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7867402,
@@ -6617,8 +6617,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+16.334",
-      "kills_pct": 0.000656050173097798,
+      "kills": "+13.824",
+      "kills_pct": 0.0005551808120772388,
       "events": "",
       "ds": true,
       "cs": null,
@@ -6647,8 +6647,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3290657256566749,
-      "activity_display": "32,9%",
+      "activity": 0.3299342562939609,
+      "activity_display": "33,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "SEKRETIK",
@@ -6679,7 +6679,7 @@
         "comment": ""
       },
       "kills_abs": 24913820,
-      "kills_delta": 16334,
+      "kills_delta": 13824,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7572318,
@@ -6702,8 +6702,8 @@
       "thp": 136800000,
       "thp_display": "136.800.000",
       "donations": 0,
-      "kills": "+29.648",
-      "kills_pct": 0.008514394892971287,
+      "kills": "±0",
+      "kills_pct": 0.0,
       "events": "",
       "ds": null,
       "cs": null,
@@ -6732,8 +6732,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33649806994589626,
-      "activity_display": "33,6%",
+      "activity": 0.3351925791759497,
+      "activity_display": "33,5%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Baby Bax Baba Bax",
@@ -6764,8 +6764,8 @@
         "comment": ""
       },
       "kills_abs": 3511751,
-      "kills_delta": 29648,
-      "kills_trend": "up",
+      "kills_delta": 0,
+      "kills_trend": "flat",
       "kills_steep": "flat",
       "vs_latest": 3303450,
       "vs_week_sum": 3303450,
@@ -6787,8 +6787,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+10.170",
-      "kills_pct": 0.02410146789077793,
+      "kills": "+10.093",
+      "kills_pct": 0.02391462481311146,
       "events": "",
       "ds": null,
       "cs": null,
@@ -6817,8 +6817,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30532257182248496,
-      "activity_display": "30,5%",
+      "activity": 0.3060339951531026,
+      "activity_display": "30,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Omori UG)>",
@@ -6849,7 +6849,7 @@
         "comment": ""
       },
       "kills_abs": 432136,
-      "kills_delta": 10170,
+      "kills_delta": 10093,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 20974306,
@@ -6902,7 +6902,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3052183066439942,
+      "activity": 0.30522184778078515,
       "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6957,8 +6957,8 @@
       "thp": 103800000,
       "thp_display": "103.800.000",
       "donations": 0,
-      "kills": "+24.513",
-      "kills_pct": 0.030472319081094185,
+      "kills": "+107",
+      "kills_pct": 0.0001290959303412838,
       "events": "",
       "ds": null,
       "cs": null,
@@ -6987,8 +6987,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.26567155322224406,
-      "activity_display": "26,6%",
+      "activity": 0.2646044615392685,
+      "activity_display": "26,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Kaizennnnnnnnnnnn",
@@ -7019,7 +7019,7 @@
         "comment": ""
       },
       "kills_abs": 828948,
-      "kills_delta": 24513,
+      "kills_delta": 107,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7576333,
@@ -7127,8 +7127,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 3100,
-      "kills": "+436.895",
-      "kills_pct": 0.06637506274482637,
+      "kills": "+93.144",
+      "kills_pct": 0.013448519174290031,
       "events": "",
       "ds": true,
       "cs": null,
@@ -7157,8 +7157,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7857867047052782,
-      "activity_display": "78,6%",
+      "activity": 0.7772470253525703,
+      "activity_display": "77,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jacknnn2",
@@ -7189,7 +7189,7 @@
         "comment": ""
       },
       "kills_abs": 7019111,
-      "kills_delta": 436895,
+      "kills_delta": 93144,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 11112465,
@@ -7212,8 +7212,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 1950,
-      "kills": "+148.061",
-      "kills_pct": 0.03594304209696594,
+      "kills": "+26.551",
+      "kills_pct": 0.006260798291279095,
       "events": "",
       "ds": true,
       "cs": null,
@@ -7242,8 +7242,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.41156717382758007,
-      "activity_display": "41,2%",
+      "activity": 0.40809713687453547,
+      "activity_display": "40,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Griffeyga",
@@ -7274,7 +7274,7 @@
         "comment": ""
       },
       "kills_abs": 4267384,
-      "kills_delta": 148061,
+      "kills_delta": 26551,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 4688656,
@@ -7297,8 +7297,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+180.489",
-      "kills_pct": 0.13401013193192018,
+      "kills": "+27.246",
+      "kills_pct": 0.018163103953538293,
       "events": "",
       "ds": false,
       "cs": null,
@@ -7327,8 +7327,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3355693601498483,
-      "activity_display": "33,6%",
+      "activity": 0.33075124539610945,
+      "activity_display": "33,1%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "jhonkarther",
@@ -7359,7 +7359,7 @@
         "comment": ""
       },
       "kills_abs": 1527320,
-      "kills_delta": 180489,
+      "kills_delta": 27246,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 7714981,
@@ -7382,8 +7382,8 @@
       "thp": 108900000,
       "thp_display": "108.900.000",
       "donations": 0,
-      "kills": "+27.841",
-      "kills_pct": 0.022144503603920326,
+      "kills": "+6.136",
+      "kills_pct": 0.004797696855303621,
       "events": "10/10",
       "ds": false,
       "cs": null,
@@ -7412,8 +7412,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3009458757822308,
-      "activity_display": "30,1%",
+      "activity": 0.3004247075416679,
+      "activity_display": "30,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "MarchH",
@@ -7449,7 +7449,7 @@
         "damage": "950M"
       },
       "kills_abs": 1285083,
-      "kills_delta": 27841,
+      "kills_delta": 6136,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 5340565,
@@ -7472,8 +7472,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+3.406.535",
-      "kills_pct": 0.18666421838497355,
+      "kills": "+1.305.986",
+      "kills_pct": 0.06417595446662305,
       "events": "",
       "ds": true,
       "cs": true,
@@ -7534,7 +7534,7 @@
         "comment": "S"
       },
       "kills_abs": 21656069,
-      "kills_delta": 3406535,
+      "kills_delta": 1305986,
       "kills_trend": "up",
       "kills_steep": "steep",
       "vs_latest": 96302784,
@@ -7557,8 +7557,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+866.776",
-      "kills_pct": 0.09838719087711635,
+      "kills": "+350.738",
+      "kills_pct": 0.03760908885420406,
       "events": "",
       "ds": true,
       "cs": null,
@@ -7587,8 +7587,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.44632328265379595,
-      "activity_display": "44,6%",
+      "activity": 0.4484407993978501,
+      "activity_display": "44,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "СТРАННИК",
@@ -7619,7 +7619,7 @@
         "comment": ""
       },
       "kills_abs": 9676622,
-      "kills_delta": 866776,
+      "kills_delta": 350738,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 18956220,
@@ -7642,8 +7642,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 2500,
-      "kills": "+65.008",
-      "kills_pct": 0.014685670447121376,
+      "kills": "+23.629",
+      "kills_pct": 0.005288487685896642,
       "events": "",
       "ds": null,
       "cs": null,
@@ -7672,7 +7672,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.41426537573770567,
+      "activity": 0.41411680411671375,
       "activity_display": "41,4%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -7704,7 +7704,7 @@
         "comment": ""
       },
       "kills_abs": 4491636,
-      "kills_delta": 65008,
+      "kills_delta": 23629,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 6451800,
@@ -7727,8 +7727,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+123.981",
-      "kills_pct": 0.028327261078913108,
+      "kills": "+54.927",
+      "kills_pct": 0.012354829015842396,
       "events": "",
       "ds": null,
       "cs": null,
@@ -7757,8 +7757,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34138760216265973,
-      "activity_display": "34,1%",
+      "activity": 0.3422370268920645,
+      "activity_display": "34,2%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Soster",
@@ -7789,7 +7789,7 @@
         "comment": ""
       },
       "kills_abs": 4500719,
-      "kills_delta": 123981,
+      "kills_delta": 54927,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9650671,
@@ -7812,8 +7812,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+711.567",
-      "kills_pct": 0.09840146895480513,
+      "kills": "+165.085",
+      "kills_pct": 0.021225301006229824,
       "events": "",
       "ds": null,
       "cs": null,
@@ -7842,8 +7842,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.42894058223080017,
-      "activity_display": "42,9%",
+      "activity": 0.4165691045535622,
+      "activity_display": "41,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tiane",
@@ -7874,7 +7874,7 @@
         "comment": ""
       },
       "kills_abs": 7942831,
-      "kills_delta": 711567,
+      "kills_delta": 165085,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 20716563,
@@ -7897,8 +7897,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+450.266",
-      "kills_pct": 0.22537888836720862,
+      "kills": "+128.673",
+      "kills_pct": 0.05547658435697684,
       "events": "",
       "ds": null,
       "cs": null,
@@ -7927,8 +7927,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.37004887717765245,
-      "activity_display": "37,0%",
+      "activity": 0.3650011423082983,
+      "activity_display": "36,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Matheus g",
@@ -7959,7 +7959,7 @@
         "comment": ""
       },
       "kills_abs": 2448084,
-      "kills_delta": 450266,
+      "kills_delta": 128673,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 13116800,
@@ -7982,8 +7982,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+38.326",
-      "kills_pct": 0.025175898245385853,
+      "kills": "+10.974",
+      "kills_pct": 0.007081457409621722,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8012,7 +8012,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.20303765637483218,
+      "activity": 0.20261047410565047,
       "activity_display": "20,3%",
       "vs_flag": "4/6 below",
       "ds_master": {
@@ -8044,7 +8044,7 @@
         "comment": ""
       },
       "kills_abs": 1560655,
-      "kills_delta": 38326,
+      "kills_delta": 10974,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 1922075,
@@ -8067,8 +8067,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+282.586",
-      "kills_pct": 0.23907141618338176,
+      "kills": "+60.331",
+      "kills_pct": 0.04296253569470258,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8097,8 +8097,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39602905760445717,
-      "activity_display": "39,6%",
+      "activity": 0.3905153067709138,
+      "activity_display": "39,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "NocBerserk",
@@ -8129,7 +8129,7 @@
         "comment": ""
       },
       "kills_abs": 1464601,
-      "kills_delta": 282586,
+      "kills_delta": 60331,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 9292053,
@@ -8152,8 +8152,8 @@
       "thp": 103400000,
       "thp_display": "103.400.000",
       "donations": 0,
-      "kills": "+229.959",
-      "kills_pct": 0.06776918298230497,
+      "kills": "+77.459",
+      "kills_pct": 0.021845478892020008,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8182,8 +8182,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3426740914213748,
-      "activity_display": "34,3%",
+      "activity": 0.34144491522998177,
+      "activity_display": "34,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "pikã",
@@ -8214,7 +8214,7 @@
         "comment": ""
       },
       "kills_abs": 3623227,
-      "kills_delta": 229959,
+      "kills_delta": 77459,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 12690363,
@@ -8237,8 +8237,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+786.120",
-      "kills_pct": 0.13294326810242646,
+      "kills": "+91.931",
+      "kills_pct": 0.013913364857641174,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8267,8 +8267,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3913522520039819,
-      "activity_display": "39,1%",
+      "activity": 0.3672958236568547,
+      "activity_display": "36,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "EXPERT1",
@@ -8299,7 +8299,7 @@
         "comment": ""
       },
       "kills_abs": 6699319,
-      "kills_delta": 786120,
+      "kills_delta": 91931,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 12629694,
@@ -8322,8 +8322,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "+338.524",
-      "kills_pct": 0.10537620216851028,
+      "kills": "+150.041",
+      "kills_pct": 0.044116587685250064,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8352,8 +8352,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3749667712077623,
-      "activity_display": "37,5%",
+      "activity": 0.3772936109201623,
+      "activity_display": "37,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "L A O K O",
@@ -8384,7 +8384,7 @@
         "comment": ""
       },
       "kills_abs": 3551052,
-      "kills_delta": 338524,
+      "kills_delta": 150041,
       "kills_trend": "up",
       "kills_steep": "flat",
       "vs_latest": 10938679,
@@ -8407,8 +8407,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "9.925.898",
-      "kills_pct": null,
+      "kills": "+568.729",
+      "kills_pct": 0.06078002866037794,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8437,8 +8437,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8020005097211573,
-      "activity_display": "80,2%",
+      "activity": 0.8673223049011975,
+      "activity_display": "86,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Heelraiser",
@@ -8469,9 +8469,9 @@
         "comment": ""
       },
       "kills_abs": 9925898,
-      "kills_delta": null,
-      "kills_trend": "unknown",
-      "kills_steep": null,
+      "kills_delta": 568729,
+      "kills_trend": "up",
+      "kills_steep": "mild",
       "vs_latest": 18861638,
       "vs_week_sum": 18861638,
       "vs_days": {
@@ -8492,8 +8492,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 0,
-      "kills": "14.763.098",
-      "kills_pct": null,
+      "kills": "+184.673",
+      "kills_pct": 0.012667554965642721,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8522,8 +8522,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34684972687869264,
-      "activity_display": "34,7%",
+      "activity": 0.36806048258357765,
+      "activity_display": "36,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ӨKATERINA Ө",
@@ -8554,9 +8554,9 @@
         "comment": ""
       },
       "kills_abs": 14763098,
-      "kills_delta": null,
-      "kills_trend": "unknown",
-      "kills_steep": null,
+      "kills_delta": 184673,
+      "kills_trend": "up",
+      "kills_steep": "flat",
       "vs_latest": 11659386,
       "vs_week_sum": 11659386,
       "vs_days": {
@@ -8577,8 +8577,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 3800,
-      "kills": "+2.141.888",
-      "kills_pct": 0.13665208117583588,
+      "kills": "17.815.912",
+      "kills_pct": null,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8607,8 +8607,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.606868010132266,
-      "activity_display": "60,7%",
+      "activity": 0.5125542279459683,
+      "activity_display": "51,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "CløиË",
@@ -8639,9 +8639,9 @@
         "comment": ""
       },
       "kills_abs": 17815912,
-      "kills_delta": 2141888,
-      "kills_trend": "up",
-      "kills_steep": "mild",
+      "kills_delta": null,
+      "kills_trend": "unknown",
+      "kills_steep": null,
       "vs_latest": 47264821,
       "vs_week_sum": 47264821,
       "vs_days": {
@@ -8820,7 +8820,7 @@
   "summary": {
     "members_total": 101,
     "members_active": 100,
-    "activity_avg": 0.4201,
+    "activity_avg": 0.4198,
     "vs_ok": 68,
     "vs_other": 0,
     "vs_below_quota": 32,
@@ -13234,1326 +13234,1326 @@
     },
     "kills": {
       "columns": [
-        "2026-KW44",
         "2026-KW45",
         "2026-KW46",
         "2026-KW47",
         "2026-KW48",
         "2026-KW49",
         "2026-KW50",
+        "2026-KW51",
         "2026-KW52"
       ],
       "rows": [
         {
           "name": "SEKRETIK",
           "values": {
-            "2026-KW44": 24856219,
             "2026-KW45": 24863758,
             "2026-KW46": 24863758,
             "2026-KW47": 24870330,
             "2026-KW48": 24880903,
             "2026-KW49": 24897486,
             "2026-KW50": 24897486,
+            "2026-KW51": 24899996,
             "2026-KW52": 24913820
           }
         },
         {
           "name": "Deaths Brother",
           "values": {
-            "2026-KW44": 16041902,
             "2026-KW45": 16451211,
             "2026-KW46": 16594242,
             "2026-KW47": 16963453,
             "2026-KW48": 17373386,
             "2026-KW49": 18014649,
             "2026-KW50": 18249534,
+            "2026-KW51": 20350083,
             "2026-KW52": 21656069
           }
         },
         {
           "name": "rePlay",
           "values": {
-            "2026-KW44": 17810455,
             "2026-KW45": 17846430,
             "2026-KW46": 17913423,
             "2026-KW47": 18028567,
             "2026-KW48": 18044306,
             "2026-KW49": 18070897,
             "2026-KW50": 18109654,
+            "2026-KW51": 18646999,
             "2026-KW52": 19129409
           }
         },
         {
           "name": "CløиË",
           "values": {
-            "2026-KW44": 14677430,
             "2026-KW45": 15019338,
             "2026-KW46": 15135929,
             "2026-KW47": 15136749,
             "2026-KW48": null,
             "2026-KW49": 15590599,
             "2026-KW50": 15674024,
+            "2026-KW51": null,
             "2026-KW52": 17815912
           }
         },
         {
           "name": "Marc vinny25",
           "values": {
-            "2026-KW44": null,
             "2026-KW45": null,
             "2026-KW46": null,
             "2026-KW47": null,
             "2026-KW48": null,
             "2026-KW49": null,
             "2026-KW50": null,
+            "2026-KW51": null,
             "2026-KW52": 16947151
           }
         },
         {
           "name": "Sosiskaa",
           "values": {
-            "2026-KW44": 13273828,
             "2026-KW45": 13352793,
             "2026-KW46": 13568390,
             "2026-KW47": 13938955,
             "2026-KW48": 14007910,
             "2026-KW49": 14172216,
             "2026-KW50": 14209676,
+            "2026-KW51": 15532149,
             "2026-KW52": 16284993
           }
         },
         {
           "name": "ӨKATERINA Ө",
           "values": {
-            "2026-KW44": null,
             "2026-KW45": 14314820,
             "2026-KW46": 14318885,
             "2026-KW47": 14318885,
             "2026-KW48": null,
             "2026-KW49": null,
             "2026-KW50": null,
+            "2026-KW51": 14578425,
             "2026-KW52": 14763098
           }
         },
         {
           "name": "mandarin",
           "values": {
-            "2026-KW44": 10628319,
             "2026-KW45": 10821795,
             "2026-KW46": 10979138,
             "2026-KW47": 11134288,
             "2026-KW48": 11321475,
             "2026-KW49": 11534847,
             "2026-KW50": 11567049,
+            "2026-KW51": 13204435,
             "2026-KW52": 14254397
           }
         },
         {
           "name": "blubbb123",
           "values": {
-            "2026-KW44": 12485306,
             "2026-KW45": 12507181,
             "2026-KW46": 12577285,
             "2026-KW47": 12615459,
             "2026-KW48": 12615459,
             "2026-KW49": 12719218,
             "2026-KW50": 12719218,
+            "2026-KW51": 13641868,
             "2026-KW52": 14013010
-          }
-        },
-        {
-          "name": "Heelraiser",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
-            "2026-KW48": null,
-            "2026-KW49": null,
-            "2026-KW50": null,
-            "2026-KW52": 9925898
-          }
-        },
-        {
-          "name": "СТРАННИК",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": 8617500,
-            "2026-KW46": 8669662,
-            "2026-KW47": 8757474,
-            "2026-KW48": 8757474,
-            "2026-KW49": 8809846,
-            "2026-KW50": 8809846,
-            "2026-KW52": 9676622
-          }
-        },
-        {
-          "name": "Cmdr William T Riker",
-          "values": {
-            "2026-KW44": 6840905,
-            "2026-KW45": 7109739,
-            "2026-KW46": 7553444,
-            "2026-KW47": 7625037,
-            "2026-KW48": 7809071,
-            "2026-KW49": 7982269,
-            "2026-KW50": 8251649,
-            "2026-KW52": 8869829
-          }
-        },
-        {
-          "name": "Gabi Vampira",
-          "values": {
-            "2026-KW44": 7938723,
-            "2026-KW45": 8032756,
-            "2026-KW46": 8064189,
-            "2026-KW47": 8126511,
-            "2026-KW48": 8167231,
-            "2026-KW49": 8225413,
-            "2026-KW50": 8232291,
-            "2026-KW52": 8690271
-          }
-        },
-        {
-          "name": "DiViNE10",
-          "values": {
-            "2026-KW44": 7542454,
-            "2026-KW45": 7579352,
-            "2026-KW46": 7653156,
-            "2026-KW47": 7731584,
-            "2026-KW48": 7731584,
-            "2026-KW49": 7797782,
-            "2026-KW50": 7807493,
-            "2026-KW52": 8174061
-          }
-        },
-        {
-          "name": "Tiane",
-          "values": {
-            "2026-KW44": 6941971,
-            "2026-KW45": 6958642,
-            "2026-KW46": 7166122,
-            "2026-KW47": 7205369,
-            "2026-KW48": 7212106,
-            "2026-KW49": 7217398,
-            "2026-KW50": 7231264,
-            "2026-KW52": 7942831
-          }
-        },
-        {
-          "name": "Königinnenreich",
-          "values": {
-            "2026-KW44": 6950943,
-            "2026-KW45": 7025916,
-            "2026-KW46": 7182999,
-            "2026-KW47": 7228528,
-            "2026-KW48": 7311525,
-            "2026-KW49": 7327067,
-            "2026-KW50": 7349925,
-            "2026-KW52": 7419857
-          }
-        },
-        {
-          "name": "jacknnn2",
-          "values": {
-            "2026-KW44": 6266290,
-            "2026-KW45": 6332381,
-            "2026-KW46": 6338465,
-            "2026-KW47": 6468561,
-            "2026-KW48": 6578949,
-            "2026-KW49": 6582216,
-            "2026-KW50": 6582216,
-            "2026-KW52": 7019111
-          }
-        },
-        {
-          "name": "User1904",
-          "values": {
-            "2026-KW44": 5733069,
-            "2026-KW45": 5860089,
-            "2026-KW46": 5873246,
-            "2026-KW47": 5954834,
-            "2026-KW48": 5955015,
-            "2026-KW49": 5971014,
-            "2026-KW50": 6024477,
-            "2026-KW52": 6962536
-          }
-        },
-        {
-          "name": "EXPERT1",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
-            "2026-KW48": null,
-            "2026-KW49": 5897820,
-            "2026-KW50": 5913199,
-            "2026-KW52": 6699319
-          }
-        },
-        {
-          "name": "AnnoraX",
-          "values": {
-            "2026-KW44": 4502216,
-            "2026-KW45": 4596165,
-            "2026-KW46": 4596165,
-            "2026-KW47": 4612008,
-            "2026-KW48": 4624397,
-            "2026-KW49": 4712232,
-            "2026-KW50": 4723225,
-            "2026-KW52": 6381985
-          }
-        },
-        {
-          "name": "Bazïinga",
-          "values": {
-            "2026-KW44": 5869641,
-            "2026-KW45": 5869641,
-            "2026-KW46": 5869641,
-            "2026-KW47": 5883867,
-            "2026-KW48": 5883867,
-            "2026-KW49": 5901985,
-            "2026-KW50": 5901985,
-            "2026-KW52": 6139995
-          }
-        },
-        {
-          "name": "Eisen024",
-          "values": {
-            "2026-KW44": 4946723,
-            "2026-KW45": 4985039,
-            "2026-KW46": 5006793,
-            "2026-KW47": 5011487,
-            "2026-KW48": 5104619,
-            "2026-KW49": 5128334,
-            "2026-KW50": 5135468,
-            "2026-KW52": 5898306
-          }
-        },
-        {
-          "name": "Juliani86",
-          "values": {
-            "2026-KW44": 5499414,
-            "2026-KW45": 5563966,
-            "2026-KW46": 5563966,
-            "2026-KW47": 5567152,
-            "2026-KW48": 5567152,
-            "2026-KW49": 5625856,
-            "2026-KW50": 5627653,
-            "2026-KW52": 5751285
-          }
-        },
-        {
-          "name": "Xx RvE Xx",
-          "values": {
-            "2026-KW44": 5684079,
-            "2026-KW45": 5684079,
-            "2026-KW46": 5686767,
-            "2026-KW47": 5688398,
-            "2026-KW48": 5688398,
-            "2026-KW49": 5689592,
-            "2026-KW50": 5690748,
-            "2026-KW52": 5712756
-          }
-        },
-        {
-          "name": "DesertSniper",
-          "values": {
-            "2026-KW44": 4780015,
-            "2026-KW45": 4838906,
-            "2026-KW46": 4855304,
-            "2026-KW47": 4878552,
-            "2026-KW48": 4878552,
-            "2026-KW49": 4938277,
-            "2026-KW50": 4943513,
-            "2026-KW52": 5453792
-          }
-        },
-        {
-          "name": "Outerspace Chase",
-          "values": {
-            "2026-KW44": 4298678,
-            "2026-KW45": 4317617,
-            "2026-KW46": 4329939,
-            "2026-KW47": 4329939,
-            "2026-KW48": 4417769,
-            "2026-KW49": 4521973,
-            "2026-KW50": 4567001,
-            "2026-KW52": 5153751
-          }
-        },
-        {
-          "name": "Lana 67",
-          "values": {
-            "2026-KW44": 3936451,
-            "2026-KW45": 4061583,
-            "2026-KW46": 4085630,
-            "2026-KW47": 4114124,
-            "2026-KW48": 4148811,
-            "2026-KW49": 4212540,
-            "2026-KW50": 4231582,
-            "2026-KW52": 5133040
-          }
-        },
-        {
-          "name": "Soster",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": 4356472,
-            "2026-KW47": 4356472,
-            "2026-KW48": 4356472,
-            "2026-KW49": 4376042,
-            "2026-KW50": 4376738,
-            "2026-KW52": 4500719
-          }
-        },
-        {
-          "name": "Inlv1",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": 4422609,
-            "2026-KW46": 4422609,
-            "2026-KW47": 4426555,
-            "2026-KW48": 4426555,
-            "2026-KW49": 4426628,
-            "2026-KW50": 4426628,
-            "2026-KW52": 4491636
-          }
-        },
-        {
-          "name": "Filippos4Paok",
-          "values": {
-            "2026-KW44": 3407657,
-            "2026-KW45": 3486129,
-            "2026-KW46": 3487952,
-            "2026-KW47": 3563973,
-            "2026-KW48": 3567172,
-            "2026-KW49": 3737579,
-            "2026-KW50": 3750840,
-            "2026-KW52": 4432340
-          }
-        },
-        {
-          "name": "Everton 123456",
-          "values": {
-            "2026-KW44": 3398293,
-            "2026-KW45": 3398442,
-            "2026-KW46": 3444910,
-            "2026-KW47": 3445099,
-            "2026-KW48": 3487325,
-            "2026-KW49": 3510847,
-            "2026-KW50": 3512431,
-            "2026-KW52": 4358036
-          }
-        },
-        {
-          "name": "Griffeyga",
-          "values": {
-            "2026-KW44": 4046485,
-            "2026-KW45": 4051721,
-            "2026-KW46": 4051727,
-            "2026-KW47": 4070207,
-            "2026-KW48": 4070207,
-            "2026-KW49": 4102705,
-            "2026-KW50": 4119323,
-            "2026-KW52": 4267384
-          }
-        },
-        {
-          "name": "Andressita MD",
-          "values": {
-            "2026-KW44": 3934045,
-            "2026-KW45": 3939148,
-            "2026-KW46": 3939148,
-            "2026-KW47": 3939148,
-            "2026-KW48": 3947467,
-            "2026-KW49": 3951042,
-            "2026-KW50": 3951249,
-            "2026-KW52": 4048720
-          }
-        },
-        {
-          "name": "damboddambod",
-          "values": {
-            "2026-KW44": 3165958,
-            "2026-KW45": 3214882,
-            "2026-KW46": 3240497,
-            "2026-KW47": 3253713,
-            "2026-KW48": 3257087,
-            "2026-KW49": 3357512,
-            "2026-KW50": 3369881,
-            "2026-KW52": 3910561
-          }
-        },
-        {
-          "name": "Bruna Laïs",
-          "values": {
-            "2026-KW44": 3758856,
-            "2026-KW45": 3758856,
-            "2026-KW46": 3758856,
-            "2026-KW47": 3760285,
-            "2026-KW48": 3761542,
-            "2026-KW49": 3768768,
-            "2026-KW50": 3779868,
-            "2026-KW52": 3879464
-          }
-        },
-        {
-          "name": "Rico 2026",
-          "values": {
-            "2026-KW44": 3175086,
-            "2026-KW45": 3213401,
-            "2026-KW46": 3214019,
-            "2026-KW47": 3229807,
-            "2026-KW48": 3230330,
-            "2026-KW49": 3248234,
-            "2026-KW50": 3249312,
-            "2026-KW52": 3847179
-          }
-        },
-        {
-          "name": "WT1110",
-          "values": {
-            "2026-KW44": 3432192,
-            "2026-KW45": 3458180,
-            "2026-KW46": 3471079,
-            "2026-KW47": 3489318,
-            "2026-KW48": 3502773,
-            "2026-KW49": 3548124,
-            "2026-KW50": 3602388,
-            "2026-KW52": 3788027
-          }
-        },
-        {
-          "name": "0 AÇOUGUEIRO",
-          "values": {
-            "2026-KW44": 3186818,
-            "2026-KW45": 3186818,
-            "2026-KW46": 3223508,
-            "2026-KW47": 3275868,
-            "2026-KW48": 3294166,
-            "2026-KW49": 3301453,
-            "2026-KW50": 3304072,
-            "2026-KW52": 3772888
-          }
-        },
-        {
-          "name": "pikã",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
-            "2026-KW48": null,
-            "2026-KW49": 3387303,
-            "2026-KW50": 3393268,
-            "2026-KW52": 3623227
-          }
-        },
-        {
-          "name": "Relapse94",
-          "values": {
-            "2026-KW44": 3218773,
-            "2026-KW45": 3225598,
-            "2026-KW46": 3231756,
-            "2026-KW47": 3233899,
-            "2026-KW48": 3264247,
-            "2026-KW49": 3284557,
-            "2026-KW50": 3287749,
-            "2026-KW52": 3559003
-          }
-        },
-        {
-          "name": "L A O K O",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
-            "2026-KW48": null,
-            "2026-KW49": 3211206,
-            "2026-KW50": 3212528,
-            "2026-KW52": 3551052
-          }
-        },
-        {
-          "name": "Baby Bax Baba Bax",
-          "values": {
-            "2026-KW44": 3360603,
-            "2026-KW45": 3457123,
-            "2026-KW46": 3461992,
-            "2026-KW47": 3470533,
-            "2026-KW48": 3480760,
-            "2026-KW49": 3480760,
-            "2026-KW50": 3482103,
-            "2026-KW52": 3511751
-          }
-        },
-        {
-          "name": "LaLaLanD",
-          "values": {
-            "2026-KW44": 2817183,
-            "2026-KW45": 2846288,
-            "2026-KW46": 2853410,
-            "2026-KW47": 2867650,
-            "2026-KW48": 2867650,
-            "2026-KW49": 2890335,
-            "2026-KW50": 2890335,
-            "2026-KW52": 3216913
-          }
-        },
-        {
-          "name": "Gubalibre",
-          "values": {
-            "2026-KW44": 2714535,
-            "2026-KW45": 2736621,
-            "2026-KW46": 2755710,
-            "2026-KW47": 2756500,
-            "2026-KW48": 2762208,
-            "2026-KW49": 2762220,
-            "2026-KW50": 2772027,
-            "2026-KW52": 2901477
-          }
-        },
-        {
-          "name": "Masterzin",
-          "values": {
-            "2026-KW44": 2307839,
-            "2026-KW45": 2380370,
-            "2026-KW46": 2381190,
-            "2026-KW47": 2382355,
-            "2026-KW48": 2392922,
-            "2026-KW49": 2446405,
-            "2026-KW50": 2513913,
-            "2026-KW52": 2823687
-          }
-        },
-        {
-          "name": "ReflexX",
-          "values": {
-            "2026-KW44": 2506691,
-            "2026-KW45": 2511687,
-            "2026-KW46": 2518595,
-            "2026-KW47": 2522513,
-            "2026-KW48": 2523644,
-            "2026-KW49": 2523954,
-            "2026-KW50": 2523954,
-            "2026-KW52": 2712355
-          }
-        },
-        {
-          "name": "Ougat",
-          "values": {
-            "2026-KW44": 2271806,
-            "2026-KW45": 2291989,
-            "2026-KW46": 2292390,
-            "2026-KW47": 2293159,
-            "2026-KW48": 2295787,
-            "2026-KW49": 2310853,
-            "2026-KW50": 2319109,
-            "2026-KW52": 2666487
-          }
-        },
-        {
-          "name": "BlackHeiX",
-          "values": {
-            "2026-KW44": 2539627,
-            "2026-KW45": 2539651,
-            "2026-KW46": 2539811,
-            "2026-KW47": 2539811,
-            "2026-KW48": 2539835,
-            "2026-KW49": 2539861,
-            "2026-KW50": 2541704,
-            "2026-KW52": 2591456
-          }
-        },
-        {
-          "name": "Itamar1130",
-          "values": {
-            "2026-KW44": 2411099,
-            "2026-KW45": 2435283,
-            "2026-KW46": 2435283,
-            "2026-KW47": 2437327,
-            "2026-KW48": 2437327,
-            "2026-KW49": 2438312,
-            "2026-KW50": 2447444,
-            "2026-KW52": 2450503
-          }
-        },
-        {
-          "name": "Matheus g",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": 1900795,
-            "2026-KW47": 1910802,
-            "2026-KW48": 1943440,
-            "2026-KW49": 1974085,
-            "2026-KW50": 1997818,
-            "2026-KW52": 2448084
-          }
-        },
-        {
-          "name": "Alex000392",
-          "values": {
-            "2026-KW44": 2122592,
-            "2026-KW45": 2129600,
-            "2026-KW46": 2131778,
-            "2026-KW47": 2133441,
-            "2026-KW48": 2133441,
-            "2026-KW49": 2141182,
-            "2026-KW50": 2152588,
-            "2026-KW52": 2433512
-          }
-        },
-        {
-          "name": "Squatislav",
-          "values": {
-            "2026-KW44": 1828493,
-            "2026-KW45": 1848520,
-            "2026-KW46": 1848520,
-            "2026-KW47": 1867200,
-            "2026-KW48": 1867200,
-            "2026-KW49": 1868332,
-            "2026-KW50": 1868332,
-            "2026-KW52": 2359496
-          }
-        },
-        {
-          "name": "DUNGEON KEEPER",
-          "values": {
-            "2026-KW44": 1862142,
-            "2026-KW45": 1877869,
-            "2026-KW46": 1887721,
-            "2026-KW47": 1951876,
-            "2026-KW48": 1965502,
-            "2026-KW49": 1978356,
-            "2026-KW50": 1999336,
-            "2026-KW52": 2337070
-          }
-        },
-        {
-          "name": "TheStarks",
-          "values": {
-            "2026-KW44": 2244656,
-            "2026-KW45": 2244748,
-            "2026-KW46": 2257018,
-            "2026-KW47": 2257018,
-            "2026-KW48": 2257018,
-            "2026-KW49": 2257018,
-            "2026-KW50": 2257018,
-            "2026-KW52": 2288526
-          }
-        },
-        {
-          "name": "Millanoo",
-          "values": {
-            "2026-KW44": 1924076,
-            "2026-KW45": 1955203,
-            "2026-KW46": 1958462,
-            "2026-KW47": 1961985,
-            "2026-KW48": 1971616,
-            "2026-KW49": 2019454,
-            "2026-KW50": 2019454,
-            "2026-KW52": 2280618
-          }
-        },
-        {
-          "name": "ImpAugustus",
-          "values": {
-            "2026-KW44": 1900245,
-            "2026-KW45": 1903692,
-            "2026-KW46": 1903692,
-            "2026-KW47": 1903692,
-            "2026-KW48": 1903692,
-            "2026-KW49": 1905438,
-            "2026-KW50": 1905566,
-            "2026-KW52": 2092833
-          }
-        },
-        {
-          "name": "Erdbeermarmelade",
-          "values": {
-            "2026-KW44": 1839708,
-            "2026-KW45": 1948500,
-            "2026-KW46": 1948888,
-            "2026-KW47": 1951885,
-            "2026-KW48": 1951885,
-            "2026-KW49": 1958906,
-            "2026-KW50": 1970481,
-            "2026-KW52": 2071353
-          }
-        },
-        {
-          "name": "Lord Rembe",
-          "values": {
-            "2026-KW44": 1603837,
-            "2026-KW45": 1614774,
-            "2026-KW46": 1620417,
-            "2026-KW47": 1625411,
-            "2026-KW48": 1654039,
-            "2026-KW49": 1656182,
-            "2026-KW50": 1656182,
-            "2026-KW52": 2035883
-          }
-        },
-        {
-          "name": "Diniz Infaaaa",
-          "values": {
-            "2026-KW44": 1814249,
-            "2026-KW45": 1840890,
-            "2026-KW46": 1841756,
-            "2026-KW47": 1841792,
-            "2026-KW48": 1850982,
-            "2026-KW49": 1873222,
-            "2026-KW50": 1874170,
-            "2026-KW52": 2016655
-          }
-        },
-        {
-          "name": "chalako77",
-          "values": {
-            "2026-KW44": 1521846,
-            "2026-KW45": 1521846,
-            "2026-KW46": 1523013,
-            "2026-KW47": 1526580,
-            "2026-KW48": 1540750,
-            "2026-KW49": 1587882,
-            "2026-KW50": 1597154,
-            "2026-KW52": 1937189
-          }
-        },
-        {
-          "name": "JazzHandsThomas",
-          "values": {
-            "2026-KW44": 1736876,
-            "2026-KW45": 1754942,
-            "2026-KW46": 1765699,
-            "2026-KW47": 1773833,
-            "2026-KW48": 1795546,
-            "2026-KW49": 1801492,
-            "2026-KW50": 1807702,
-            "2026-KW52": 1921370
-          }
-        },
-        {
-          "name": "Draurg v2",
-          "values": {
-            "2026-KW44": 1668468,
-            "2026-KW45": 1694938,
-            "2026-KW46": 1694938,
-            "2026-KW47": 1697105,
-            "2026-KW48": 1699926,
-            "2026-KW49": 1716435,
-            "2026-KW50": 1719017,
-            "2026-KW52": 1898075
-          }
-        },
-        {
-          "name": "Rodrigo",
-          "values": {
-            "2026-KW44": 1684711,
-            "2026-KW45": 1727945,
-            "2026-KW46": 1730987,
-            "2026-KW47": 1730987,
-            "2026-KW48": 1743798,
-            "2026-KW49": 1749868,
-            "2026-KW50": 1760653,
-            "2026-KW52": 1884508
-          }
-        },
-        {
-          "name": "xXxJoKeRxXx",
-          "values": {
-            "2026-KW44": 1559120,
-            "2026-KW45": 1583262,
-            "2026-KW46": 1583764,
-            "2026-KW47": 1583764,
-            "2026-KW48": 1589115,
-            "2026-KW49": 1598925,
-            "2026-KW50": 1602110,
-            "2026-KW52": 1846531
-          }
-        },
-        {
-          "name": "Hassleham",
-          "values": {
-            "2026-KW44": 1601186,
-            "2026-KW45": 1628489,
-            "2026-KW46": 1628489,
-            "2026-KW47": 1633303,
-            "2026-KW48": 1640524,
-            "2026-KW49": 1644212,
-            "2026-KW50": 1644212,
-            "2026-KW52": 1813332
-          }
-        },
-        {
-          "name": "Jazzcat78",
-          "values": {
-            "2026-KW44": 1769832,
-            "2026-KW45": 1769832,
-            "2026-KW46": 1769832,
-            "2026-KW47": 1769832,
-            "2026-KW48": 1795081,
-            "2026-KW49": 1776703,
-            "2026-KW50": 1783756,
-            "2026-KW52": 1811946
-          }
-        },
-        {
-          "name": "Megalocasiadon",
-          "values": {
-            "2026-KW44": 1709736,
-            "2026-KW45": 1750109,
-            "2026-KW46": 1750109,
-            "2026-KW47": 1751711,
-            "2026-KW48": 1751711,
-            "2026-KW49": 1756223,
-            "2026-KW50": 1756223,
-            "2026-KW52": 1796940
-          }
-        },
-        {
-          "name": "Munsoned",
-          "values": {
-            "2026-KW44": 1588128,
-            "2026-KW45": 1619391,
-            "2026-KW46": 1638135,
-            "2026-KW47": 1639612,
-            "2026-KW48": 1639612,
-            "2026-KW49": 1647636,
-            "2026-KW50": 1649160,
-            "2026-KW52": 1792897
-          }
-        },
-        {
-          "name": "Dani Earth",
-          "values": {
-            "2026-KW44": 1755499,
-            "2026-KW45": 1758508,
-            "2026-KW46": 1758508,
-            "2026-KW47": 1758508,
-            "2026-KW48": 1759478,
-            "2026-KW49": 1765507,
-            "2026-KW50": 1767507,
-            "2026-KW52": 1788688
-          }
-        },
-        {
-          "name": "Valério",
-          "values": {
-            "2026-KW44": 1413687,
-            "2026-KW45": 1434389,
-            "2026-KW46": 1435738,
-            "2026-KW47": 1443390,
-            "2026-KW48": 1482474,
-            "2026-KW49": 1482973,
-            "2026-KW50": 1483536,
-            "2026-KW52": 1721037
-          }
-        },
-        {
-          "name": "Ringwraiths",
-          "values": {
-            "2026-KW44": 1344131,
-            "2026-KW45": 1352087,
-            "2026-KW46": 1353116,
-            "2026-KW47": 1358057,
-            "2026-KW48": 1358057,
-            "2026-KW49": 1364845,
-            "2026-KW50": 1364845,
-            "2026-KW52": 1687613
-          }
-        },
-        {
-          "name": "xxxJOCHARUIxxx",
-          "values": {
-            "2026-KW44": null,
-            "2026-KW45": null,
-            "2026-KW46": null,
-            "2026-KW47": null,
-            "2026-KW48": 1521908,
-            "2026-KW49": 1522323,
-            "2026-KW50": 1522329,
-            "2026-KW52": 1560655
-          }
-        },
-        {
-          "name": "jhonkarther",
-          "values": {
-            "2026-KW44": 1297674,
-            "2026-KW45": 1319399,
-            "2026-KW46": 1319399,
-            "2026-KW47": 1335262,
-            "2026-KW48": 1335262,
-            "2026-KW49": 1345090,
-            "2026-KW50": 1346831,
-            "2026-KW52": 1527320
-          }
-        },
-        {
-          "name": "Fred67290",
-          "values": {
-            "2026-KW44": 1435026,
-            "2026-KW45": 1435353,
-            "2026-KW46": 1435353,
-            "2026-KW47": 1435353,
-            "2026-KW48": 1435353,
-            "2026-KW49": 1470166,
-            "2026-KW50": 1470166,
-            "2026-KW52": 1483819
-          }
-        },
-        {
-          "name": "NocBerserk",
-          "values": {
-            "2026-KW44": 1092309,
-            "2026-KW45": 1094969,
-            "2026-KW46": 1094969,
-            "2026-KW47": 1148472,
-            "2026-KW48": 1150883,
-            "2026-KW49": 1165854,
-            "2026-KW50": 1182015,
-            "2026-KW52": 1464601
-          }
-        },
-        {
-          "name": "Optimus Bob",
-          "values": {
-            "2026-KW44": 1361074,
-            "2026-KW45": 1371932,
-            "2026-KW46": 1372002,
-            "2026-KW47": 1372180,
-            "2026-KW48": 1372180,
-            "2026-KW49": 1377052,
-            "2026-KW50": 1377052,
-            "2026-KW52": 1388144
-          }
-        },
-        {
-          "name": "Lover Of Manquaca",
-          "values": {
-            "2026-KW44": 1287321,
-            "2026-KW45": 1308175,
-            "2026-KW46": 1315124,
-            "2026-KW47": 1315124,
-            "2026-KW48": 1322321,
-            "2026-KW49": 1346967,
-            "2026-KW50": 1348535,
-            "2026-KW52": 1365544
-          }
-        },
-        {
-          "name": "AndreResende",
-          "values": {
-            "2026-KW44": 1277940,
-            "2026-KW45": 1285058,
-            "2026-KW46": 1285058,
-            "2026-KW47": 1285058,
-            "2026-KW48": 1285058,
-            "2026-KW49": 1286763,
-            "2026-KW50": 1286763,
-            "2026-KW52": 1314884
-          }
-        },
-        {
-          "name": "xJeeane",
-          "values": {
-            "2026-KW44": 1312653,
-            "2026-KW45": 1312653,
-            "2026-KW46": 1312653,
-            "2026-KW47": 1312653,
-            "2026-KW48": 1312653,
-            "2026-KW49": 1312653,
-            "2026-KW50": 1312653,
-            "2026-KW52": 1312653
-          }
-        },
-        {
-          "name": "iamJazzyy",
-          "values": {
-            "2026-KW44": 1289481,
-            "2026-KW45": 1290028,
-            "2026-KW46": 1290028,
-            "2026-KW47": 1290028,
-            "2026-KW48": 1290028,
-            "2026-KW49": 1290028,
-            "2026-KW50": 1290330,
-            "2026-KW52": 1293072
-          }
-        },
-        {
-          "name": "Noxnanni",
-          "values": {
-            "2026-KW44": 1135105,
-            "2026-KW45": 1137756,
-            "2026-KW46": 1139533,
-            "2026-KW47": 1158790,
-            "2026-KW48": 1158790,
-            "2026-KW49": 1182213,
-            "2026-KW50": 1182213,
-            "2026-KW52": 1287022
-          }
-        },
-        {
-          "name": "MarchH",
-          "values": {
-            "2026-KW44": 1231861,
-            "2026-KW45": 1231861,
-            "2026-KW46": 1231879,
-            "2026-KW47": 1256103,
-            "2026-KW48": 1256103,
-            "2026-KW49": 1257242,
-            "2026-KW50": 1257242,
-            "2026-KW52": 1285083
-          }
-        },
-        {
-          "name": "Yuna",
-          "values": {
-            "2026-KW44": 1235512,
-            "2026-KW45": 1237535,
-            "2026-KW46": 1237713,
-            "2026-KW47": 1237713,
-            "2026-KW48": 1237713,
-            "2026-KW49": 1237889,
-            "2026-KW50": 1237889,
-            "2026-KW52": 1257156
-          }
-        },
-        {
-          "name": "Mr Xanor",
-          "values": {
-            "2026-KW44": 1234843,
-            "2026-KW45": 1234843,
-            "2026-KW46": 1234843,
-            "2026-KW47": 1234843,
-            "2026-KW48": 1234843,
-            "2026-KW49": 1240565,
-            "2026-KW50": 1240587,
-            "2026-KW52": 1254773
           }
         },
         {
           "name": "Banu89",
           "values": {
-            "2026-KW44": 9283695,
             "2026-KW45": 9493516,
             "2026-KW46": 9668486,
             "2026-KW47": 9949698,
             "2026-KW48": 10027834,
             "2026-KW49": 10368016,
             "2026-KW50": 10508447,
-            "2026-KW52": 1242980
+            "2026-KW51": 11616870,
+            "2026-KW52": 12429808
+          }
+        },
+        {
+          "name": "Heelraiser",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": null,
+            "2026-KW47": null,
+            "2026-KW48": null,
+            "2026-KW49": null,
+            "2026-KW50": null,
+            "2026-KW51": 9357169,
+            "2026-KW52": 9925898
+          }
+        },
+        {
+          "name": "СТРАННИК",
+          "values": {
+            "2026-KW45": 8617500,
+            "2026-KW46": 8669662,
+            "2026-KW47": 8757474,
+            "2026-KW48": 8757474,
+            "2026-KW49": 8809846,
+            "2026-KW50": 8809846,
+            "2026-KW51": 9325884,
+            "2026-KW52": 9676622
+          }
+        },
+        {
+          "name": "Cmdr William T Riker",
+          "values": {
+            "2026-KW45": 7109739,
+            "2026-KW46": 7553444,
+            "2026-KW47": 7625037,
+            "2026-KW48": 7809071,
+            "2026-KW49": 7982269,
+            "2026-KW50": 8251649,
+            "2026-KW51": 8673526,
+            "2026-KW52": 8869829
+          }
+        },
+        {
+          "name": "Gabi Vampira",
+          "values": {
+            "2026-KW45": 8032756,
+            "2026-KW46": 8064189,
+            "2026-KW47": 8126511,
+            "2026-KW48": 8167231,
+            "2026-KW49": 8225413,
+            "2026-KW50": 8232291,
+            "2026-KW51": 8497565,
+            "2026-KW52": 8690271
+          }
+        },
+        {
+          "name": "DiViNE10",
+          "values": {
+            "2026-KW45": 7579352,
+            "2026-KW46": 7653156,
+            "2026-KW47": 7731584,
+            "2026-KW48": 7731584,
+            "2026-KW49": 7797782,
+            "2026-KW50": 7807493,
+            "2026-KW51": 8034516,
+            "2026-KW52": 8174061
+          }
+        },
+        {
+          "name": "Tiane",
+          "values": {
+            "2026-KW45": 6958642,
+            "2026-KW46": 7166122,
+            "2026-KW47": 7205369,
+            "2026-KW48": 7212106,
+            "2026-KW49": 7217398,
+            "2026-KW50": 7231264,
+            "2026-KW51": 7777746,
+            "2026-KW52": 7942831
+          }
+        },
+        {
+          "name": "Königinnenreich",
+          "values": {
+            "2026-KW45": 7025916,
+            "2026-KW46": 7182999,
+            "2026-KW47": 7228528,
+            "2026-KW48": 7311525,
+            "2026-KW49": 7327067,
+            "2026-KW50": 7349925,
+            "2026-KW51": 7385946,
+            "2026-KW52": 7419857
+          }
+        },
+        {
+          "name": "jacknnn2",
+          "values": {
+            "2026-KW45": 6332381,
+            "2026-KW46": 6338465,
+            "2026-KW47": 6468561,
+            "2026-KW48": 6578949,
+            "2026-KW49": 6582216,
+            "2026-KW50": 6582216,
+            "2026-KW51": 6925967,
+            "2026-KW52": 7019111
+          }
+        },
+        {
+          "name": "User1904",
+          "values": {
+            "2026-KW45": 5860089,
+            "2026-KW46": 5873246,
+            "2026-KW47": 5954834,
+            "2026-KW48": 5955015,
+            "2026-KW49": 5971014,
+            "2026-KW50": 6024477,
+            "2026-KW51": 6698577,
+            "2026-KW52": 6962536
+          }
+        },
+        {
+          "name": "EXPERT1",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": null,
+            "2026-KW47": null,
+            "2026-KW48": null,
+            "2026-KW49": 5897820,
+            "2026-KW50": 5913199,
+            "2026-KW51": 6607388,
+            "2026-KW52": 6699319
+          }
+        },
+        {
+          "name": "AnnoraX",
+          "values": {
+            "2026-KW45": 4596165,
+            "2026-KW46": 4596165,
+            "2026-KW47": 4612008,
+            "2026-KW48": 4624397,
+            "2026-KW49": 4712232,
+            "2026-KW50": 4723225,
+            "2026-KW51": 5578358,
+            "2026-KW52": 6381985
+          }
+        },
+        {
+          "name": "Bazïinga",
+          "values": {
+            "2026-KW45": 5869641,
+            "2026-KW46": 5869641,
+            "2026-KW47": 5883867,
+            "2026-KW48": 5883867,
+            "2026-KW49": 5901985,
+            "2026-KW50": 5901985,
+            "2026-KW51": 6070476,
+            "2026-KW52": 6139995
+          }
+        },
+        {
+          "name": "Eisen024",
+          "values": {
+            "2026-KW45": 4985039,
+            "2026-KW46": 5006793,
+            "2026-KW47": 5011487,
+            "2026-KW48": 5104619,
+            "2026-KW49": 5128334,
+            "2026-KW50": 5135468,
+            "2026-KW51": 5626653,
+            "2026-KW52": 5898306
+          }
+        },
+        {
+          "name": "Juliani86",
+          "values": {
+            "2026-KW45": 5563966,
+            "2026-KW46": 5563966,
+            "2026-KW47": 5567152,
+            "2026-KW48": 5567152,
+            "2026-KW49": 5625856,
+            "2026-KW50": 5627653,
+            "2026-KW51": 5693441,
+            "2026-KW52": 5751285
+          }
+        },
+        {
+          "name": "Xx RvE Xx",
+          "values": {
+            "2026-KW45": 5684079,
+            "2026-KW46": 5686767,
+            "2026-KW47": 5688398,
+            "2026-KW48": 5688398,
+            "2026-KW49": 5689592,
+            "2026-KW50": 5690748,
+            "2026-KW51": 5712756,
+            "2026-KW52": 5712756
+          }
+        },
+        {
+          "name": "DesertSniper",
+          "values": {
+            "2026-KW45": 4838906,
+            "2026-KW46": 4855304,
+            "2026-KW47": 4878552,
+            "2026-KW48": 4878552,
+            "2026-KW49": 4938277,
+            "2026-KW50": 4943513,
+            "2026-KW51": 5330074,
+            "2026-KW52": 5453792
+          }
+        },
+        {
+          "name": "Outerspace Chase",
+          "values": {
+            "2026-KW45": 4317617,
+            "2026-KW46": 4329939,
+            "2026-KW47": 4329939,
+            "2026-KW48": 4417769,
+            "2026-KW49": 4521973,
+            "2026-KW50": 4567001,
+            "2026-KW51": 4932036,
+            "2026-KW52": 5153751
+          }
+        },
+        {
+          "name": "Lana 67",
+          "values": {
+            "2026-KW45": 4061583,
+            "2026-KW46": 4085630,
+            "2026-KW47": 4114124,
+            "2026-KW48": 4148811,
+            "2026-KW49": 4212540,
+            "2026-KW50": 4231582,
+            "2026-KW51": 4731596,
+            "2026-KW52": 5133040
+          }
+        },
+        {
+          "name": "Soster",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": 4356472,
+            "2026-KW47": 4356472,
+            "2026-KW48": 4356472,
+            "2026-KW49": 4376042,
+            "2026-KW50": 4376738,
+            "2026-KW51": 4445792,
+            "2026-KW52": 4500719
+          }
+        },
+        {
+          "name": "Inlv1",
+          "values": {
+            "2026-KW45": 4422609,
+            "2026-KW46": 4422609,
+            "2026-KW47": 4426555,
+            "2026-KW48": 4426555,
+            "2026-KW49": 4426628,
+            "2026-KW50": 4426628,
+            "2026-KW51": 4468007,
+            "2026-KW52": 4491636
+          }
+        },
+        {
+          "name": "Filippos4Paok",
+          "values": {
+            "2026-KW45": 3486129,
+            "2026-KW46": 3487952,
+            "2026-KW47": 3563973,
+            "2026-KW48": 3567172,
+            "2026-KW49": 3737579,
+            "2026-KW50": 3750840,
+            "2026-KW51": 4294949,
+            "2026-KW52": 4432340
+          }
+        },
+        {
+          "name": "Everton 123456",
+          "values": {
+            "2026-KW45": 3398442,
+            "2026-KW46": 3444910,
+            "2026-KW47": 3445099,
+            "2026-KW48": 3487325,
+            "2026-KW49": 3510847,
+            "2026-KW50": 3512431,
+            "2026-KW51": 3958268,
+            "2026-KW52": 4358036
+          }
+        },
+        {
+          "name": "Griffeyga",
+          "values": {
+            "2026-KW45": 4051721,
+            "2026-KW46": 4051727,
+            "2026-KW47": 4070207,
+            "2026-KW48": 4070207,
+            "2026-KW49": 4102705,
+            "2026-KW50": 4119323,
+            "2026-KW51": 4240833,
+            "2026-KW52": 4267384
+          }
+        },
+        {
+          "name": "Andressita MD",
+          "values": {
+            "2026-KW45": 3939148,
+            "2026-KW46": 3939148,
+            "2026-KW47": 3939148,
+            "2026-KW48": 3947467,
+            "2026-KW49": 3951042,
+            "2026-KW50": 3951249,
+            "2026-KW51": 4023214,
+            "2026-KW52": 4048720
+          }
+        },
+        {
+          "name": "damboddambod",
+          "values": {
+            "2026-KW45": 3214882,
+            "2026-KW46": 3240497,
+            "2026-KW47": 3253713,
+            "2026-KW48": 3257087,
+            "2026-KW49": 3357512,
+            "2026-KW50": 3369881,
+            "2026-KW51": 3697952,
+            "2026-KW52": 3910561
+          }
+        },
+        {
+          "name": "Bruna Laïs",
+          "values": {
+            "2026-KW45": 3758856,
+            "2026-KW46": 3758856,
+            "2026-KW47": 3760285,
+            "2026-KW48": 3761542,
+            "2026-KW49": 3768768,
+            "2026-KW50": 3779868,
+            "2026-KW51": 3863737,
+            "2026-KW52": 3879464
+          }
+        },
+        {
+          "name": "Rico 2026",
+          "values": {
+            "2026-KW45": 3213401,
+            "2026-KW46": 3214019,
+            "2026-KW47": 3229807,
+            "2026-KW48": 3230330,
+            "2026-KW49": 3248234,
+            "2026-KW50": 3249312,
+            "2026-KW51": 3657943,
+            "2026-KW52": 3847179
+          }
+        },
+        {
+          "name": "WT1110",
+          "values": {
+            "2026-KW45": 3458180,
+            "2026-KW46": 3471079,
+            "2026-KW47": 3489318,
+            "2026-KW48": 3502773,
+            "2026-KW49": 3548124,
+            "2026-KW50": 3602388,
+            "2026-KW51": 3723040,
+            "2026-KW52": 3788027
+          }
+        },
+        {
+          "name": "0 AÇOUGUEIRO",
+          "values": {
+            "2026-KW45": 3186818,
+            "2026-KW46": 3223508,
+            "2026-KW47": 3275868,
+            "2026-KW48": 3294166,
+            "2026-KW49": 3301453,
+            "2026-KW50": 3304072,
+            "2026-KW51": 3699479,
+            "2026-KW52": 3772888
+          }
+        },
+        {
+          "name": "pikã",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": null,
+            "2026-KW47": null,
+            "2026-KW48": null,
+            "2026-KW49": 3387303,
+            "2026-KW50": 3393268,
+            "2026-KW51": 3545768,
+            "2026-KW52": 3623227
+          }
+        },
+        {
+          "name": "Relapse94",
+          "values": {
+            "2026-KW45": 3225598,
+            "2026-KW46": 3231756,
+            "2026-KW47": 3233899,
+            "2026-KW48": 3264247,
+            "2026-KW49": 3284557,
+            "2026-KW50": 3287749,
+            "2026-KW51": 3435514,
+            "2026-KW52": 3559003
+          }
+        },
+        {
+          "name": "L A O K O",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": null,
+            "2026-KW47": null,
+            "2026-KW48": null,
+            "2026-KW49": 3211206,
+            "2026-KW50": 3212528,
+            "2026-KW51": 3401011,
+            "2026-KW52": 3551052
+          }
+        },
+        {
+          "name": "Baby Bax Baba Bax",
+          "values": {
+            "2026-KW45": 3457123,
+            "2026-KW46": 3461992,
+            "2026-KW47": 3470533,
+            "2026-KW48": 3480760,
+            "2026-KW49": 3480760,
+            "2026-KW50": 3482103,
+            "2026-KW51": 3511751,
+            "2026-KW52": 3511751
+          }
+        },
+        {
+          "name": "LaLaLanD",
+          "values": {
+            "2026-KW45": 2846288,
+            "2026-KW46": 2853410,
+            "2026-KW47": 2867650,
+            "2026-KW48": 2867650,
+            "2026-KW49": 2890335,
+            "2026-KW50": 2890335,
+            "2026-KW51": 3134098,
+            "2026-KW52": 3216913
+          }
+        },
+        {
+          "name": "Gubalibre",
+          "values": {
+            "2026-KW45": 2736621,
+            "2026-KW46": 2755710,
+            "2026-KW47": 2756500,
+            "2026-KW48": 2762208,
+            "2026-KW49": 2762220,
+            "2026-KW50": 2772027,
+            "2026-KW51": 2898004,
+            "2026-KW52": 2901477
+          }
+        },
+        {
+          "name": "Masterzin",
+          "values": {
+            "2026-KW45": 2380370,
+            "2026-KW46": 2381190,
+            "2026-KW47": 2382355,
+            "2026-KW48": 2392922,
+            "2026-KW49": 2446405,
+            "2026-KW50": 2513913,
+            "2026-KW51": 2731671,
+            "2026-KW52": 2823687
+          }
+        },
+        {
+          "name": "ReflexX",
+          "values": {
+            "2026-KW45": 2511687,
+            "2026-KW46": 2518595,
+            "2026-KW47": 2522513,
+            "2026-KW48": 2523644,
+            "2026-KW49": 2523954,
+            "2026-KW50": 2523954,
+            "2026-KW51": 2640214,
+            "2026-KW52": 2712355
+          }
+        },
+        {
+          "name": "Ougat",
+          "values": {
+            "2026-KW45": 2291989,
+            "2026-KW46": 2292390,
+            "2026-KW47": 2293159,
+            "2026-KW48": 2295787,
+            "2026-KW49": 2310853,
+            "2026-KW50": 2319109,
+            "2026-KW51": 2518794,
+            "2026-KW52": 2666487
+          }
+        },
+        {
+          "name": "BlackHeiX",
+          "values": {
+            "2026-KW45": 2539651,
+            "2026-KW46": 2539811,
+            "2026-KW47": 2539811,
+            "2026-KW48": 2539835,
+            "2026-KW49": 2539861,
+            "2026-KW50": 2541704,
+            "2026-KW51": 2566999,
+            "2026-KW52": 2591456
+          }
+        },
+        {
+          "name": "Itamar1130",
+          "values": {
+            "2026-KW45": 2435283,
+            "2026-KW46": 2435283,
+            "2026-KW47": 2437327,
+            "2026-KW48": 2437327,
+            "2026-KW49": 2438312,
+            "2026-KW50": 2447444,
+            "2026-KW51": 2447444,
+            "2026-KW52": 2450503
+          }
+        },
+        {
+          "name": "Matheus g",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": 1900795,
+            "2026-KW47": 1910802,
+            "2026-KW48": 1943440,
+            "2026-KW49": 1974085,
+            "2026-KW50": 1997818,
+            "2026-KW51": 2319411,
+            "2026-KW52": 2448084
+          }
+        },
+        {
+          "name": "Alex000392",
+          "values": {
+            "2026-KW45": 2129600,
+            "2026-KW46": 2131778,
+            "2026-KW47": 2133441,
+            "2026-KW48": 2133441,
+            "2026-KW49": 2141182,
+            "2026-KW50": 2152588,
+            "2026-KW51": 2357182,
+            "2026-KW52": 2433512
+          }
+        },
+        {
+          "name": "Squatislav",
+          "values": {
+            "2026-KW45": 1848520,
+            "2026-KW46": 1848520,
+            "2026-KW47": 1867200,
+            "2026-KW48": 1867200,
+            "2026-KW49": 1868332,
+            "2026-KW50": 1868332,
+            "2026-KW51": 2151570,
+            "2026-KW52": 2359496
+          }
+        },
+        {
+          "name": "DUNGEON KEEPER",
+          "values": {
+            "2026-KW45": 1877869,
+            "2026-KW46": 1887721,
+            "2026-KW47": 1951876,
+            "2026-KW48": 1965502,
+            "2026-KW49": 1978356,
+            "2026-KW50": 1999336,
+            "2026-KW51": 2102873,
+            "2026-KW52": 2337070
+          }
+        },
+        {
+          "name": "TheStarks",
+          "values": {
+            "2026-KW45": 2244748,
+            "2026-KW46": 2257018,
+            "2026-KW47": 2257018,
+            "2026-KW48": 2257018,
+            "2026-KW49": 2257018,
+            "2026-KW50": 2257018,
+            "2026-KW51": 2281293,
+            "2026-KW52": 2288526
+          }
+        },
+        {
+          "name": "Millanoo",
+          "values": {
+            "2026-KW45": 1955203,
+            "2026-KW46": 1958462,
+            "2026-KW47": 1961985,
+            "2026-KW48": 1971616,
+            "2026-KW49": 2019454,
+            "2026-KW50": 2019454,
+            "2026-KW51": 2225303,
+            "2026-KW52": 2280618
+          }
+        },
+        {
+          "name": "ImpAugustus",
+          "values": {
+            "2026-KW45": 1903692,
+            "2026-KW46": 1903692,
+            "2026-KW47": 1903692,
+            "2026-KW48": 1903692,
+            "2026-KW49": 1905438,
+            "2026-KW50": 1905566,
+            "2026-KW51": 2043102,
+            "2026-KW52": 2092833
+          }
+        },
+        {
+          "name": "Erdbeermarmelade",
+          "values": {
+            "2026-KW45": 1948500,
+            "2026-KW46": 1948888,
+            "2026-KW47": 1951885,
+            "2026-KW48": 1951885,
+            "2026-KW49": 1958906,
+            "2026-KW50": 1970481,
+            "2026-KW51": 2028845,
+            "2026-KW52": 2071353
+          }
+        },
+        {
+          "name": "Lord Rembe",
+          "values": {
+            "2026-KW45": 1614774,
+            "2026-KW46": 1620417,
+            "2026-KW47": 1625411,
+            "2026-KW48": 1654039,
+            "2026-KW49": 1656182,
+            "2026-KW50": 1656182,
+            "2026-KW51": 1891400,
+            "2026-KW52": 2035883
+          }
+        },
+        {
+          "name": "Diniz Infaaaa",
+          "values": {
+            "2026-KW45": 1840890,
+            "2026-KW46": 1841756,
+            "2026-KW47": 1841792,
+            "2026-KW48": 1850982,
+            "2026-KW49": 1873222,
+            "2026-KW50": 1874170,
+            "2026-KW51": 2005945,
+            "2026-KW52": 2016655
+          }
+        },
+        {
+          "name": "chalako77",
+          "values": {
+            "2026-KW45": 1521846,
+            "2026-KW46": 1523013,
+            "2026-KW47": 1526580,
+            "2026-KW48": 1540750,
+            "2026-KW49": 1587882,
+            "2026-KW50": 1597154,
+            "2026-KW51": 1822534,
+            "2026-KW52": 1937189
+          }
+        },
+        {
+          "name": "JazzHandsThomas",
+          "values": {
+            "2026-KW45": 1754942,
+            "2026-KW46": 1765699,
+            "2026-KW47": 1773833,
+            "2026-KW48": 1795546,
+            "2026-KW49": 1801492,
+            "2026-KW50": 1807702,
+            "2026-KW51": 1870893,
+            "2026-KW52": 1921370
+          }
+        },
+        {
+          "name": "Draurg v2",
+          "values": {
+            "2026-KW45": 1694938,
+            "2026-KW46": 1694938,
+            "2026-KW47": 1697105,
+            "2026-KW48": 1699926,
+            "2026-KW49": 1716435,
+            "2026-KW50": 1719017,
+            "2026-KW51": 1837538,
+            "2026-KW52": 1898075
+          }
+        },
+        {
+          "name": "Rodrigo",
+          "values": {
+            "2026-KW45": 1727945,
+            "2026-KW46": 1730987,
+            "2026-KW47": 1730987,
+            "2026-KW48": 1743798,
+            "2026-KW49": 1749868,
+            "2026-KW50": 1760653,
+            "2026-KW51": 1874637,
+            "2026-KW52": 1884508
+          }
+        },
+        {
+          "name": "xXxJoKeRxXx",
+          "values": {
+            "2026-KW45": 1583262,
+            "2026-KW46": 1583764,
+            "2026-KW47": 1583764,
+            "2026-KW48": 1589115,
+            "2026-KW49": 1598925,
+            "2026-KW50": 1602110,
+            "2026-KW51": 1796069,
+            "2026-KW52": 1846531
+          }
+        },
+        {
+          "name": "Hassleham",
+          "values": {
+            "2026-KW45": 1628489,
+            "2026-KW46": 1628489,
+            "2026-KW47": 1633303,
+            "2026-KW48": 1640524,
+            "2026-KW49": 1644212,
+            "2026-KW50": 1644212,
+            "2026-KW51": 1740571,
+            "2026-KW52": 1813332
+          }
+        },
+        {
+          "name": "Jazzcat78",
+          "values": {
+            "2026-KW45": 1769832,
+            "2026-KW46": 1769832,
+            "2026-KW47": 1769832,
+            "2026-KW48": 1795081,
+            "2026-KW49": 1776703,
+            "2026-KW50": 1783756,
+            "2026-KW51": 1798046,
+            "2026-KW52": 1811946
+          }
+        },
+        {
+          "name": "Megalocasiadon",
+          "values": {
+            "2026-KW45": 1750109,
+            "2026-KW46": 1750109,
+            "2026-KW47": 1751711,
+            "2026-KW48": 1751711,
+            "2026-KW49": 1756223,
+            "2026-KW50": 1756223,
+            "2026-KW51": 1781659,
+            "2026-KW52": 1796940
+          }
+        },
+        {
+          "name": "Munsoned",
+          "values": {
+            "2026-KW45": 1619391,
+            "2026-KW46": 1638135,
+            "2026-KW47": 1639612,
+            "2026-KW48": 1639612,
+            "2026-KW49": 1647636,
+            "2026-KW50": 1649160,
+            "2026-KW51": 1728880,
+            "2026-KW52": 1792897
+          }
+        },
+        {
+          "name": "Dani Earth",
+          "values": {
+            "2026-KW45": 1758508,
+            "2026-KW46": 1758508,
+            "2026-KW47": 1758508,
+            "2026-KW48": 1759478,
+            "2026-KW49": 1765507,
+            "2026-KW50": 1767507,
+            "2026-KW51": 1788688,
+            "2026-KW52": 1788688
+          }
+        },
+        {
+          "name": "Valério",
+          "values": {
+            "2026-KW45": 1434389,
+            "2026-KW46": 1435738,
+            "2026-KW47": 1443390,
+            "2026-KW48": 1482474,
+            "2026-KW49": 1482973,
+            "2026-KW50": 1483536,
+            "2026-KW51": 1621491,
+            "2026-KW52": 1721037
+          }
+        },
+        {
+          "name": "Ringwraiths",
+          "values": {
+            "2026-KW45": 1352087,
+            "2026-KW46": 1353116,
+            "2026-KW47": 1358057,
+            "2026-KW48": 1358057,
+            "2026-KW49": 1364845,
+            "2026-KW50": 1364845,
+            "2026-KW51": 1572877,
+            "2026-KW52": 1687613
+          }
+        },
+        {
+          "name": "xxxJOCHARUIxxx",
+          "values": {
+            "2026-KW45": null,
+            "2026-KW46": null,
+            "2026-KW47": null,
+            "2026-KW48": 1521908,
+            "2026-KW49": 1522323,
+            "2026-KW50": 1522329,
+            "2026-KW51": 1549681,
+            "2026-KW52": 1560655
+          }
+        },
+        {
+          "name": "jhonkarther",
+          "values": {
+            "2026-KW45": 1319399,
+            "2026-KW46": 1319399,
+            "2026-KW47": 1335262,
+            "2026-KW48": 1335262,
+            "2026-KW49": 1345090,
+            "2026-KW50": 1346831,
+            "2026-KW51": 1500074,
+            "2026-KW52": 1527320
+          }
+        },
+        {
+          "name": "Fred67290",
+          "values": {
+            "2026-KW45": 1435353,
+            "2026-KW46": 1435353,
+            "2026-KW47": 1435353,
+            "2026-KW48": 1435353,
+            "2026-KW49": 1470166,
+            "2026-KW50": 1470166,
+            "2026-KW51": 1483705,
+            "2026-KW52": 1483819
+          }
+        },
+        {
+          "name": "NocBerserk",
+          "values": {
+            "2026-KW45": 1094969,
+            "2026-KW46": 1094969,
+            "2026-KW47": 1148472,
+            "2026-KW48": 1150883,
+            "2026-KW49": 1165854,
+            "2026-KW50": 1182015,
+            "2026-KW51": 1404270,
+            "2026-KW52": 1464601
+          }
+        },
+        {
+          "name": "Optimus Bob",
+          "values": {
+            "2026-KW45": 1371932,
+            "2026-KW46": 1372002,
+            "2026-KW47": 1372180,
+            "2026-KW48": 1372180,
+            "2026-KW49": 1377052,
+            "2026-KW50": 1377052,
+            "2026-KW51": 1386749,
+            "2026-KW52": 1388144
+          }
+        },
+        {
+          "name": "Lover Of Manquaca",
+          "values": {
+            "2026-KW45": 1308175,
+            "2026-KW46": 1315124,
+            "2026-KW47": 1315124,
+            "2026-KW48": 1322321,
+            "2026-KW49": 1346967,
+            "2026-KW50": 1348535,
+            "2026-KW51": 1348775,
+            "2026-KW52": 1365544
+          }
+        },
+        {
+          "name": "AndreResende",
+          "values": {
+            "2026-KW45": 1285058,
+            "2026-KW46": 1285058,
+            "2026-KW47": 1285058,
+            "2026-KW48": 1285058,
+            "2026-KW49": 1286763,
+            "2026-KW50": 1286763,
+            "2026-KW51": 1294463,
+            "2026-KW52": 1314884
+          }
+        },
+        {
+          "name": "xJeeane",
+          "values": {
+            "2026-KW45": 1312653,
+            "2026-KW46": 1312653,
+            "2026-KW47": 1312653,
+            "2026-KW48": 1312653,
+            "2026-KW49": 1312653,
+            "2026-KW50": 1312653,
+            "2026-KW51": 1312653,
+            "2026-KW52": 1312653
+          }
+        },
+        {
+          "name": "iamJazzyy",
+          "values": {
+            "2026-KW45": 1290028,
+            "2026-KW46": 1290028,
+            "2026-KW47": 1290028,
+            "2026-KW48": 1290028,
+            "2026-KW49": 1290028,
+            "2026-KW50": 1290330,
+            "2026-KW51": 1293072,
+            "2026-KW52": 1293072
+          }
+        },
+        {
+          "name": "Noxnanni",
+          "values": {
+            "2026-KW45": 1137756,
+            "2026-KW46": 1139533,
+            "2026-KW47": 1158790,
+            "2026-KW48": 1158790,
+            "2026-KW49": 1182213,
+            "2026-KW50": 1182213,
+            "2026-KW51": 1279345,
+            "2026-KW52": 1287022
+          }
+        },
+        {
+          "name": "MarchH",
+          "values": {
+            "2026-KW45": 1231861,
+            "2026-KW46": 1231879,
+            "2026-KW47": 1256103,
+            "2026-KW48": 1256103,
+            "2026-KW49": 1257242,
+            "2026-KW50": 1257242,
+            "2026-KW51": 1278947,
+            "2026-KW52": 1285083
+          }
+        },
+        {
+          "name": "Yuna",
+          "values": {
+            "2026-KW45": 1237535,
+            "2026-KW46": 1237713,
+            "2026-KW47": 1237713,
+            "2026-KW48": 1237713,
+            "2026-KW49": 1237889,
+            "2026-KW50": 1237889,
+            "2026-KW51": 1241871,
+            "2026-KW52": 1257156
+          }
+        },
+        {
+          "name": "Mr Xanor",
+          "values": {
+            "2026-KW45": 1234843,
+            "2026-KW46": 1234843,
+            "2026-KW47": 1234843,
+            "2026-KW48": 1234843,
+            "2026-KW49": 1240565,
+            "2026-KW50": 1240587,
+            "2026-KW51": 1252059,
+            "2026-KW52": 1254773
           }
         },
         {
           "name": "73Katy",
           "values": {
-            "2026-KW44": 951469,
             "2026-KW45": 976296,
             "2026-KW46": 977881,
             "2026-KW47": 985763,
             "2026-KW48": 985763,
             "2026-KW49": 990150,
             "2026-KW50": 990776,
+            "2026-KW51": 1038228,
             "2026-KW52": 1062793
           }
         },
         {
           "name": "Random Attacks",
           "values": {
-            "2026-KW44": 980882,
             "2026-KW45": 1014943,
             "2026-KW46": 1015449,
             "2026-KW47": 1015449,
             "2026-KW48": 1015449,
             "2026-KW49": 1024734,
             "2026-KW50": 1024924,
+            "2026-KW51": 1025544,
             "2026-KW52": 1026346
           }
         },
         {
           "name": "Jiintan",
           "values": {
-            "2026-KW44": 904792,
             "2026-KW45": 909169,
             "2026-KW46": 909650,
             "2026-KW47": 909650,
             "2026-KW48": 909650,
             "2026-KW49": 909650,
             "2026-KW50": 909650,
+            "2026-KW51": 971665,
             "2026-KW52": 971665
           }
         },
         {
           "name": "Lawima",
           "values": {
-            "2026-KW44": 901144,
             "2026-KW45": 901567,
             "2026-KW46": 902950,
             "2026-KW47": 903079,
             "2026-KW48": 910167,
             "2026-KW49": 910173,
             "2026-KW50": 910173,
+            "2026-KW51": 935930,
             "2026-KW52": 943558
           }
         },
         {
           "name": "Southwest01",
           "values": {
-            "2026-KW44": 623920,
             "2026-KW45": 631046,
             "2026-KW46": 634621,
             "2026-KW47": 635651,
             "2026-KW48": 635651,
             "2026-KW49": 642315,
             "2026-KW50": 647300,
+            "2026-KW51": 813301,
             "2026-KW52": 876015
           }
         },
         {
           "name": "Sandboxman",
           "values": {
-            "2026-KW44": 737011,
             "2026-KW45": 760695,
             "2026-KW46": 762012,
             "2026-KW47": 762012,
             "2026-KW48": 762012,
             "2026-KW49": 784230,
             "2026-KW50": 787295,
+            "2026-KW51": 822505,
             "2026-KW52": 872046
           }
         },
         {
           "name": "Kaizennnnnnnnnnnn",
           "values": {
-            "2026-KW44": 800300,
             "2026-KW45": 800964,
             "2026-KW46": 800970,
             "2026-KW47": 803948,
             "2026-KW48": 803948,
             "2026-KW49": 804435,
             "2026-KW50": 804435,
+            "2026-KW51": 828841,
             "2026-KW52": 828948
           }
         },
         {
           "name": "AJ die Beste",
           "values": {
-            "2026-KW44": 717622,
             "2026-KW45": 730303,
             "2026-KW46": 730303,
             "2026-KW47": 740859,
             "2026-KW48": 746206,
             "2026-KW49": 746206,
             "2026-KW50": 746212,
+            "2026-KW51": 747026,
             "2026-KW52": 747073
           }
         },
         {
           "name": "Zettovic",
           "values": {
-            "2026-KW44": 566175,
             "2026-KW45": 568942,
             "2026-KW46": 568942,
             "2026-KW47": 571766,
             "2026-KW48": 573487,
             "2026-KW49": 574636,
             "2026-KW50": 574636,
+            "2026-KW51": 581589,
             "2026-KW52": 581785
           }
         },
         {
           "name": "Nakama Tskulaxo",
           "values": {
-            "2026-KW44": 495095,
             "2026-KW45": 495485,
             "2026-KW46": 495485,
             "2026-KW47": 495520,
             "2026-KW48": 495520,
             "2026-KW49": 495520,
             "2026-KW50": 495520,
+            "2026-KW51": 500841,
             "2026-KW52": 519309
           }
         },
         {
           "name": "Omori UG)>",
           "values": {
-            "2026-KW44": 421954,
             "2026-KW45": 421954,
             "2026-KW46": 421954,
             "2026-KW47": 421954,
             "2026-KW48": 421954,
             "2026-KW49": 421966,
             "2026-KW50": 421966,
+            "2026-KW51": 422043,
             "2026-KW52": 432136
           }
         },
         {
           "name": "Omori ⵙⵍⵎ",
           "values": {
-            "2026-KW44": null,
             "2026-KW45": 421954,
             "2026-KW46": 421954,
             "2026-KW47": null,
             "2026-KW48": null,
             "2026-KW49": 421966,
             "2026-KW50": null,
+            "2026-KW51": null,
             "2026-KW52": 432136
           }
         },
         {
           "name": "MAJØR",
           "values": {
-            "2026-KW44": 414572,
             "2026-KW45": 414572,
             "2026-KW46": 414572,
             "2026-KW47": 414572,
             "2026-KW48": 414572,
             "2026-KW49": 414572,
             "2026-KW50": 414572,
+            "2026-KW51": 414572,
             "2026-KW52": 414622
           }
         },
         {
           "name": "Tomatofake",
           "values": {
-            "2026-KW44": 375762,
             "2026-KW45": 375762,
             "2026-KW46": 375762,
             "2026-KW47": 375762,
             "2026-KW48": 375762,
             "2026-KW49": 380522,
             "2026-KW50": 380522,
+            "2026-KW51": 392406,
             "2026-KW52": 392406
           }
         },
         {
           "name": "RubiA",
           "values": {
-            "2026-KW44": 233373,
             "2026-KW45": 268089,
             "2026-KW46": 268089,
             "2026-KW47": 268089,
             "2026-KW48": 268089,
             "2026-KW49": 268089,
             "2026-KW50": 273446,
+            "2026-KW51": 295372,
             "2026-KW52": 354177
           }
         },
         {
           "name": "PunisherR93",
           "values": {
-            "2026-KW44": 231037,
             "2026-KW45": 231037,
             "2026-KW46": 231037,
             "2026-KW47": 231037,
             "2026-KW48": 234608,
             "2026-KW49": 234608,
             "2026-KW50": 234608,
+            "2026-KW51": 234608,
             "2026-KW52": 234608
           }
         }
@@ -20412,11 +20412,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-28T12:15:26Z",
-  "stand_berlin": "28.12.2026, 13:15",
+  "generated_at": "2026-12-28T12:35:31Z",
+  "stand_berlin": "28.12.2026, 13:35",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-28T12:15:26",
+  "snapshot": "2026-12-28T12:35:31",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20675,13 +20675,13 @@
     },
     {
       "date": "2026-12-28",
-      "avg": 0.4243,
+      "avg": 0.424,
       "n": 100,
       "source": "live"
     }
   ],
   "presence": {
-    "as_of": "2026-12-28T13:15:32+01:00",
+    "as_of": "2026-12-28T13:35:37+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-27",
