@@ -67,8 +67,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8231792941869585,
-      "activity_display": "82,3%",
+      "activity": 0.820145918899513,
+      "activity_display": "82,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DiViNE10",
@@ -157,8 +157,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8892305353962446,
-      "activity_display": "88,9%",
+      "activity": 0.8664068671633682,
+      "activity_display": "86,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "mandarin",
@@ -196,7 +196,7 @@
       "kills_abs": 14254397,
       "kills_delta": 1049962,
       "kills_trend": "up",
-      "kills_steep": "steep",
+      "kills_steep": "mild",
       "vs_latest": 60949444,
       "vs_week_sum": 60949444,
       "vs_days": {
@@ -247,8 +247,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6862981798357559,
-      "activity_display": "68,6%",
+      "activity": 0.6844979793668764,
+      "activity_display": "68,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "LaLaLanD",
@@ -337,8 +337,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6500139638355538,
-      "activity_display": "65,0%",
+      "activity": 0.6336489318752432,
+      "activity_display": "63,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sosiskaa",
@@ -427,8 +427,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7633627495021957,
-      "activity_display": "76,3%",
+      "activity": 0.7591737809390622,
+      "activity_display": "75,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Gabi Vampira",
@@ -512,8 +512,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6120151651789725,
-      "activity_display": "61,2%",
+      "activity": 0.5943438330680026,
+      "activity_display": "59,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Banu89",
@@ -602,8 +602,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7099740830460158,
-      "activity_display": "71,0%",
+      "activity": 0.7092369388318014,
+      "activity_display": "70,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Königinnenreich",
@@ -692,8 +692,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3242090336078812,
-      "activity_display": "32,4%",
+      "activity": 0.3229516430877838,
+      "activity_display": "32,3%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "Juliani86",
@@ -782,8 +782,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38809488621177424,
-      "activity_display": "38,8%",
+      "activity": 0.3865837090530948,
+      "activity_display": "38,7%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Bazïinga",
@@ -872,8 +872,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5114914395706787,
-      "activity_display": "51,1%",
+      "activity": 0.508802105493412,
+      "activity_display": "50,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DesertSniper",
@@ -962,7 +962,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2902510207270171,
+      "activity": 0.2899091532781966,
       "activity_display": "29,0%",
       "vs_flag": "OK",
       "ds_master": {
@@ -1052,8 +1052,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3819281095808881,
-      "activity_display": "38,2%",
+      "activity": 0.38137367000883904,
+      "activity_display": "38,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Andressita MD",
@@ -1142,8 +1142,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4916572654960511,
-      "activity_display": "49,2%",
+      "activity": 0.4873901067368595,
+      "activity_display": "48,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Cmdr William T Riker",
@@ -1232,8 +1232,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4574069001509304,
-      "activity_display": "45,7%",
+      "activity": 0.45150181220825664,
+      "activity_display": "45,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Eisen024",
@@ -1322,8 +1322,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.45445363215876183,
-      "activity_display": "45,4%",
+      "activity": 0.4528578956832444,
+      "activity_display": "45,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "0 AÇOUGUEIRO",
@@ -1407,8 +1407,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38005815280313293,
-      "activity_display": "38,0%",
+      "activity": 0.3759446137591327,
+      "activity_display": "37,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rico 2026",
@@ -1497,8 +1497,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.9291196268675832,
-      "activity_display": "92,9%",
+      "activity": 0.920393192320353,
+      "activity_display": "92,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lana 67",
@@ -1587,8 +1587,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39792840614214503,
-      "activity_display": "39,8%",
+      "activity": 0.3952440499783889,
+      "activity_display": "39,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Relapse94",
@@ -1677,8 +1677,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5547731707339902,
-      "activity_display": "55,5%",
+      "activity": 0.5460831684271252,
+      "activity_display": "54,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Everton 123456",
@@ -1767,8 +1767,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4405622582270023,
-      "activity_display": "44,1%",
+      "activity": 0.4359406459407256,
+      "activity_display": "43,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "damboddambod",
@@ -1857,8 +1857,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4398951522188155,
-      "activity_display": "44,0%",
+      "activity": 0.43668465885589547,
+      "activity_display": "43,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ougat",
@@ -1947,7 +1947,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.37726214076137277,
+      "activity": 0.37692996828821035,
       "activity_display": "37,7%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -2032,7 +2032,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3379044189431708,
+      "activity": 0.33760226611436656,
       "activity_display": "33,8%",
       "vs_flag": "OK",
       "ds_master": {
@@ -2122,8 +2122,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4552898721533958,
-      "activity_display": "45,5%",
+      "activity": 0.4523033196856082,
+      "activity_display": "45,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Filippos4Paok",
@@ -2302,7 +2302,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.40066615796466026,
+      "activity": 0.40059966260470975,
       "activity_display": "40,1%",
       "vs_flag": "OK",
       "ds_master": {
@@ -2392,8 +2392,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.40190082089212364,
-      "activity_display": "40,2%",
+      "activity": 0.3973810058502564,
+      "activity_display": "39,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Squatislav",
@@ -2482,8 +2482,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36144320786755657,
-      "activity_display": "36,1%",
+      "activity": 0.35978397582276306,
+      "activity_display": "36,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Alex000392",
@@ -2572,8 +2572,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36207291899409405,
-      "activity_display": "36,2%",
+      "activity": 0.36114889651590615,
+      "activity_display": "36,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Erdbeermarmelade",
@@ -2662,7 +2662,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3444696648252003,
+      "activity": 0.344439340854252,
       "activity_display": "34,4%",
       "vs_flag": "OK",
       "ds_master": {
@@ -2752,8 +2752,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39112175812924754,
-      "activity_display": "39,1%",
+      "activity": 0.3879810425059291,
+      "activity_display": "38,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lord Rembe",
@@ -2842,8 +2842,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3347385748265221,
-      "activity_display": "33,5%",
+      "activity": 0.3331569243246065,
+      "activity_display": "33,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Hassleham",
@@ -2932,8 +2932,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38380809273223904,
-      "activity_display": "38,4%",
+      "activity": 0.3827108432114079,
+      "activity_display": "38,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "JazzHandsThomas",
@@ -3022,7 +3022,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.42841662881878906,
+      "activity": 0.4281838189773147,
       "activity_display": "42,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -3112,7 +3112,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32060848667532627,
+      "activity": 0.3206060085873778,
       "activity_display": "32,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -3202,8 +3202,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.35660613861700685,
-      "activity_display": "35,7%",
+      "activity": 0.3561622348100276,
+      "activity_display": "35,6%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "AndreResende",
@@ -3292,8 +3292,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38320664303555696,
-      "activity_display": "38,3%",
+      "activity": 0.3807143169501934,
+      "activity_display": "38,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "chalako77",
@@ -3382,8 +3382,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.37990270058632225,
-      "activity_display": "38,0%",
+      "activity": 0.3774086137542585,
+      "activity_display": "37,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Ringwraiths",
@@ -3472,8 +3472,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4255577683332079,
-      "activity_display": "42,6%",
+      "activity": 0.424355352237862,
+      "activity_display": "42,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Millanoo",
@@ -3562,7 +3562,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2684492592202805,
+      "activity": 0.26844823755244207,
       "activity_display": "26,8%",
       "vs_flag": "4/6 below",
       "ds_master": {
@@ -3652,7 +3652,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34612017116723376,
+      "activity": 0.3455861866895664,
       "activity_display": "34,6%",
       "vs_flag": "OK",
       "ds_master": {
@@ -3742,7 +3742,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34929958674284833,
+      "activity": 0.34928215317675476,
       "activity_display": "34,9%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -3832,8 +3832,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3396597644731555,
-      "activity_display": "34,0%",
+      "activity": 0.3385828613586381,
+      "activity_display": "33,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Sandboxman",
@@ -3922,7 +3922,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.31919371392493046,
+      "activity": 0.31903648576588434,
       "activity_display": "31,9%",
       "vs_flag": "OK",
       "ds_master": {
@@ -4007,7 +4007,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2622157299480959,
+      "activity": 0.26188347052447913,
       "activity_display": "26,2%",
       "vs_flag": "3/6 below",
       "ds_master": {
@@ -4097,8 +4097,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2406095250353451,
-      "activity_display": "24,1%",
+      "activity": 0.239041351853851,
+      "activity_display": "23,9%",
       "vs_flag": "2/5 below",
       "ds_master": {
         "name": "ReflexX",
@@ -4182,8 +4182,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3612022032394013,
-      "activity_display": "36,1%",
+      "activity": 0.36012116997830307,
+      "activity_display": "36,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ImpAugustus",
@@ -4267,7 +4267,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33102520539989955,
+      "activity": 0.33094971066792567,
       "activity_display": "33,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -4352,7 +4352,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.29795404485995547,
+      "activity": 0.2979497842876932,
       "activity_display": "29,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -4437,8 +4437,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.32466239057746804,
-      "activity_display": "32,5%",
+      "activity": 0.3235654671208406,
+      "activity_display": "32,4%",
       "vs_flag": "1/5 below",
       "ds_master": {
         "name": "xXxJoKeRxXx",
@@ -4522,8 +4522,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6872885942933313,
-      "activity_display": "68,7%",
+      "activity": 0.6821977104050241,
+      "activity_display": "68,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "DUNGEON KEEPER",
@@ -4692,7 +4692,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3053762654579028,
+      "activity": 0.3049748152102512,
       "activity_display": "30,5%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -4777,8 +4777,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34312178497323104,
-      "activity_display": "34,3%",
+      "activity": 0.3418435046064804,
+      "activity_display": "34,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "RubiA",
@@ -4862,8 +4862,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4166857140255983,
-      "activity_display": "41,7%",
+      "activity": 0.4153697841121217,
+      "activity_display": "41,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Draurg v2",
@@ -4947,8 +4947,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.38529784694368663,
-      "activity_display": "38,5%",
+      "activity": 0.38393459424543985,
+      "activity_display": "38,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Southwest01",
@@ -5117,8 +5117,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7737874519462744,
-      "activity_display": "77,4%",
+      "activity": 0.7680496132025085,
+      "activity_display": "76,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "User1904",
@@ -5202,8 +5202,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4048261061932089,
-      "activity_display": "40,5%",
+      "activity": 0.4000065511976451,
+      "activity_display": "40,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Outerspace Chase",
@@ -5287,8 +5287,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4598924741472005,
-      "activity_display": "46,0%",
+      "activity": 0.45847981185327946,
+      "activity_display": "45,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "WT1110",
@@ -5372,8 +5372,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3747248481379584,
-      "activity_display": "37,5%",
+      "activity": 0.37256095565622105,
+      "activity_display": "37,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Valério",
@@ -5542,7 +5542,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2804097962819476,
+      "activity": 0.28035080039868326,
       "activity_display": "28,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -5627,7 +5627,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3418098276882318,
+      "activity": 0.34164294802875483,
       "activity_display": "34,2%",
       "vs_flag": "OK",
       "ds_master": {
@@ -5797,8 +5797,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3366143816428182,
-      "activity_display": "33,7%",
+      "activity": 0.33644856712640675,
+      "activity_display": "33,6%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lawima",
@@ -5882,8 +5882,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8427180694809868,
-      "activity_display": "84,3%",
+      "activity": 0.83465032810055,
+      "activity_display": "83,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "blubbb123",
@@ -5967,7 +5967,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34043886921810257,
+      "activity": 0.33990723240270215,
       "activity_display": "34,0%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6052,8 +6052,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4525485177247577,
-      "activity_display": "45,3%",
+      "activity": 0.4511569409160122,
+      "activity_display": "45,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Munsoned",
@@ -6137,8 +6137,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.39947472961284053,
-      "activity_display": "39,9%",
+      "activity": 0.39747452136138345,
+      "activity_display": "39,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Masterzin",
@@ -6222,8 +6222,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.35956444815428945,
-      "activity_display": "36,0%",
+      "activity": 0.3593498761706113,
+      "activity_display": "35,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Rodrigo",
@@ -6392,8 +6392,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5447288428579824,
-      "activity_display": "54,5%",
+      "activity": 0.5272599096670842,
+      "activity_display": "52,7%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "AnnoraX",
@@ -6477,8 +6477,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7030730000523222,
-      "activity_display": "70,3%",
+      "activity": 0.6925865578837276,
+      "activity_display": "69,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "rePlay",
@@ -6511,7 +6511,7 @@
       "kills_abs": 19129409,
       "kills_delta": 482410,
       "kills_trend": "up",
-      "kills_steep": "mild",
+      "kills_steep": "flat",
       "vs_latest": 22706427,
       "vs_week_sum": 22706427,
       "vs_days": {
@@ -6562,8 +6562,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30350156279100865,
-      "activity_display": "30,4%",
+      "activity": 0.3031370447488346,
+      "activity_display": "30,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Lover Of Manquaca",
@@ -6647,7 +6647,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3299342562939609,
+      "activity": 0.32963375552378893,
       "activity_display": "33,0%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6817,7 +6817,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3060339951531026,
+      "activity": 0.30581459741920897,
       "activity_display": "30,6%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6902,7 +6902,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.30522184778078515,
+      "activity": 0.305220760900106,
       "activity_display": "30,5%",
       "vs_flag": "OK",
       "ds_master": {
@@ -6987,7 +6987,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.2646044615392685,
+      "activity": 0.2646021356146151,
       "activity_display": "26,5%",
       "vs_flag": "OK",
       "ds_master": {
@@ -7157,8 +7157,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.7772470253525703,
-      "activity_display": "77,7%",
+      "activity": 0.7752222970729916,
+      "activity_display": "77,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "jacknnn2",
@@ -7242,7 +7242,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.40809713687453547,
+      "activity": 0.4075199814962922,
       "activity_display": "40,8%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -7327,8 +7327,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.33075124539610945,
-      "activity_display": "33,1%",
+      "activity": 0.33015898237642594,
+      "activity_display": "33,0%",
       "vs_flag": "2/6 below",
       "ds_master": {
         "name": "jhonkarther",
@@ -7412,7 +7412,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3004247075416679,
+      "activity": 0.3002913255447224,
       "activity_display": "30,0%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -7502,8 +7502,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.6161440769424318,
-      "activity_display": "61,6%",
+      "activity": 0.587755057929571,
+      "activity_display": "58,8%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Deaths Brother",
@@ -7587,8 +7587,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4484407993978501,
-      "activity_display": "44,8%",
+      "activity": 0.4408165922849616,
+      "activity_display": "44,1%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "СТРАННИК",
@@ -7672,7 +7672,7 @@
           "weight": 0.3
         }
       },
-      "activity": 0.41411680411671375,
+      "activity": 0.41360316604536007,
       "activity_display": "41,4%",
       "vs_flag": "1/6 below",
       "ds_master": {
@@ -7757,8 +7757,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3422370268920645,
-      "activity_display": "34,2%",
+      "activity": 0.34104304499078875,
+      "activity_display": "34,1%",
       "vs_flag": "1/6 below",
       "ds_master": {
         "name": "Soster",
@@ -7842,8 +7842,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.4165691045535622,
-      "activity_display": "41,7%",
+      "activity": 0.412980550615206,
+      "activity_display": "41,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Tiane",
@@ -7927,8 +7927,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3650011423082983,
-      "activity_display": "36,5%",
+      "activity": 0.3622040983557277,
+      "activity_display": "36,2%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Matheus g",
@@ -8012,8 +8012,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.20261047410565047,
-      "activity_display": "20,3%",
+      "activity": 0.2023719255341902,
+      "activity_display": "20,2%",
       "vs_flag": "4/6 below",
       "ds_master": {
         "name": "xxxJOCHARUIxxx",
@@ -8097,8 +8097,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3905153067709138,
-      "activity_display": "39,1%",
+      "activity": 0.38920385480583536,
+      "activity_display": "38,9%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "NocBerserk",
@@ -8182,8 +8182,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.34144491522998177,
-      "activity_display": "34,1%",
+      "activity": 0.339761141419453,
+      "activity_display": "34,0%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "pikã",
@@ -8267,8 +8267,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3672958236568547,
-      "activity_display": "36,7%",
+      "activity": 0.3652974631025522,
+      "activity_display": "36,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "EXPERT1",
@@ -8352,8 +8352,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.3772936109201623,
-      "activity_display": "37,7%",
+      "activity": 0.3740320776405493,
+      "activity_display": "37,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "L A O K O",
@@ -8437,8 +8437,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.8673223049011975,
-      "activity_display": "86,7%",
+      "activity": 0.8549594936657285,
+      "activity_display": "85,5%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "Heelraiser",
@@ -8522,8 +8522,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.36806048258357765,
-      "activity_display": "36,8%",
+      "activity": 0.3640461322703568,
+      "activity_display": "36,4%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "ӨKATERINA Ө",
@@ -8577,8 +8577,8 @@
       "thp": null,
       "thp_display": "",
       "donations": 3800,
-      "kills": "17.815.912",
-      "kills_pct": null,
+      "kills": "+1.610.857",
+      "kills_pct": 0.09940459936729619,
       "events": "",
       "ds": null,
       "cs": null,
@@ -8607,8 +8607,8 @@
           "weight": 0.3
         }
       },
-      "activity": 0.5125542279459683,
-      "activity_display": "51,3%",
+      "activity": 0.6625542279459682,
+      "activity_display": "66,3%",
       "vs_flag": "OK",
       "ds_master": {
         "name": "CløиË",
@@ -8639,9 +8639,9 @@
         "comment": ""
       },
       "kills_abs": 17815912,
-      "kills_delta": null,
-      "kills_trend": "unknown",
-      "kills_steep": null,
+      "kills_delta": 1610857,
+      "kills_trend": "up",
+      "kills_steep": "steep",
       "vs_latest": 47264821,
       "vs_week_sum": 47264821,
       "vs_days": {
@@ -8820,7 +8820,7 @@
   "summary": {
     "members_total": 101,
     "members_active": 100,
-    "activity_avg": 0.4198,
+    "activity_avg": 0.4185,
     "vs_ok": 68,
     "vs_other": 0,
     "vs_below_quota": 32,
@@ -11201,62 +11201,6 @@
           }
         },
         {
-          "name": "jhonkarther",
-          "necessary": 59905615,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 19892049,
-            "46.378": 13068300,
-            "46.379": 10046050,
-            "46.380": 2324105,
-            "46.381": 6860130,
-            "46.382": 7714981
-          }
-        },
-        {
-          "name": "iamJazzyy",
-          "necessary": 58903066,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 11295000,
-            "46.378": 17932850,
-            "46.379": 4344000,
-            "46.380": 11652026,
-            "46.381": 10679190,
-            "46.382": 3000000
-          }
-        },
-        {
-          "name": "Southwest01",
-          "necessary": 84450937,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 26073917,
-            "46.378": 9351550,
-            "46.379": 20290600,
-            "46.380": 9007483,
-            "46.381": 9501270,
-            "46.382": 10226117
-          }
-        },
-        {
-          "name": "Soster",
-          "necessary": 56863996,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 14931875,
-            "46.378": 9063050,
-            "46.379": 3990750,
-            "46.380": 8613500,
-            "46.381": 10614150,
-            "46.382": 9650671
-          }
-        },
-        {
           "name": "Jazzcat78",
           "necessary": 78370050,
           "unnecessary": null,
@@ -11271,255 +11215,17 @@
           }
         },
         {
-          "name": "Jiintan",
-          "necessary": 48866906,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 8391756,
-            "46.378": 8718000,
-            "46.379": 7374600,
-            "46.380": 9185500,
-            "46.381": 10802350,
-            "46.382": 4394700
-          }
-        },
-        {
-          "name": "Lover Of Manquaca",
-          "necessary": 69356013,
+          "name": "BlackHeiX",
+          "necessary": 93564619,
           "unnecessary": null,
           "verdict": "Necessary",
           "daily_scores": {
-            "46.377": 35431691,
-            "46.378": 9340000,
-            "46.379": null,
-            "46.380": 8648920,
-            "46.381": 8068000,
-            "46.382": 7867402
-          }
-        },
-        {
-          "name": "Sandboxman",
-          "necessary": 84031845,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 19739375,
-            "46.378": 8713750,
-            "46.379": 10411350,
-            "46.380": 24981000,
-            "46.381": 10403770,
-            "46.382": 9782600
-          }
-        },
-        {
-          "name": "MAJØR",
-          "necessary": 111872727,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 33861699,
-            "46.378": 16990300,
-            "46.379": 9615000,
-            "46.380": 31048815,
-            "46.381": 10240440,
-            "46.382": 10116473
-          }
-        },
-        {
-          "name": "Fred67290",
-          "necessary": 85545231,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 28323563,
-            "46.378": 19029100,
-            "46.379": 10407900,
-            "46.380": 14495904,
-            "46.381": 9088050,
-            "46.382": 4200714
-          }
-        },
-        {
-          "name": "Lord Rembe",
-          "necessary": 73624430,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 8187548,
-            "46.378": 7714950,
-            "46.379": 15986700,
-            "46.380": 21212575,
-            "46.381": 11778100,
-            "46.382": 8744557
-          }
-        },
-        {
-          "name": "Mr Xanor",
-          "necessary": 88477641,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 34677715,
-            "46.378": 7227100,
-            "46.379": 11520150,
-            "46.380": 24412816,
-            "46.381": 8164860,
-            "46.382": 2475000
-          }
-        },
-        {
-          "name": "AJ die Beste",
-          "necessary": 47626269,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 5226163,
-            "46.378": 19287350,
-            "46.379": 5432400,
-            "46.380": 2405303,
-            "46.381": 9326130,
-            "46.382": 5948923
-          }
-        },
-        {
-          "name": "Draurg v2",
-          "necessary": 104757951,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 26471563,
-            "46.378": 7476000,
-            "46.379": 12442300,
-            "46.380": 41229787,
-            "46.381": 9161500,
-            "46.382": 7976801
-          }
-        },
-        {
-          "name": "Juliani86",
-          "necessary": 52551885,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 7755501,
-            "46.378": 18287550,
-            "46.379": 5603250,
-            "46.380": 4139754,
-            "46.381": 9227940,
-            "46.382": 7537890
-          }
-        },
-        {
-          "name": "SEKRETIK",
-          "necessary": 105104293,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 18323125,
-            "46.378": 16513100,
-            "46.379": 15698750,
-            "46.380": 38607500,
-            "46.381": 8389500,
-            "46.382": 7572318
-          }
-        },
-        {
-          "name": "Lawima",
-          "necessary": 55500919,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 10244675,
-            "46.378": 11566900,
-            "46.379": 10096650,
-            "46.380": 9049105,
-            "46.381": 7330150,
-            "46.382": 7213439
-          }
-        },
-        {
-          "name": "Outerspace Chase",
-          "necessary": 56398223,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 13087500,
-            "46.378": 8274900,
-            "46.379": 10378600,
-            "46.380": 9898500,
-            "46.381": 5580750,
-            "46.382": 9177973
-          }
-        },
-        {
-          "name": "xJeeane",
-          "necessary": 87128295,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 17354375,
-            "46.378": 12564150,
-            "46.379": 13489000,
-            "46.380": 31451520,
-            "46.381": 8295450,
-            "46.382": 3973800
-          }
-        },
-        {
-          "name": "Dani Earth",
-          "necessary": 53635193,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 20177143,
-            "46.378": 5350000,
-            "46.379": 6644550,
-            "46.380": 17758500,
-            "46.381": 1530000,
-            "46.382": 2175000
-          }
-        },
-        {
-          "name": "Bruna Laïs",
-          "necessary": 58014379,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 10235625,
-            "46.378": 10494550,
-            "46.379": 17136700,
-            "46.380": 12667234,
-            "46.381": 7480270,
-            "46.382": null
-          }
-        },
-        {
-          "name": "Andressita MD",
-          "necessary": 74608247,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 10788826,
-            "46.378": 8591550,
-            "46.379": 11575500,
-            "46.380": 22250000,
-            "46.381": 11340070,
-            "46.382": 10062301
-          }
-        },
-        {
-          "name": "JazzHandsThomas",
-          "necessary": 61205198,
-          "unnecessary": null,
-          "verdict": "Necessary",
-          "daily_scores": {
-            "46.377": 12673179,
-            "46.378": 9662800,
-            "46.379": 10269000,
-            "46.380": 10450000,
-            "46.381": 10653300,
-            "46.382": 7496919
+            "46.377": 19014459,
+            "46.378": 7345750,
+            "46.379": 19144350,
+            "46.380": 29561888,
+            "46.381": 8015520,
+            "46.382": 10482652
           }
         },
         {
@@ -11537,6 +11243,174 @@
           }
         },
         {
+          "name": "ReflexX",
+          "necessary": 37515939,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 1569375,
+            "46.378": null,
+            "46.379": 1995000,
+            "46.380": 11259000,
+            "46.381": 15072220,
+            "46.382": 7620344
+          }
+        },
+        {
+          "name": "Juliani86",
+          "necessary": 52551885,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 7755501,
+            "46.378": 18287550,
+            "46.379": 5603250,
+            "46.380": 4139754,
+            "46.381": 9227940,
+            "46.382": 7537890
+          }
+        },
+        {
+          "name": "Draurg v2",
+          "necessary": 104757951,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 26471563,
+            "46.378": 7476000,
+            "46.379": 12442300,
+            "46.380": 41229787,
+            "46.381": 9161500,
+            "46.382": 7976801
+          }
+        },
+        {
+          "name": "Soster",
+          "necessary": 56863996,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 14931875,
+            "46.378": 9063050,
+            "46.379": 3990750,
+            "46.380": 8613500,
+            "46.381": 10614150,
+            "46.382": 9650671
+          }
+        },
+        {
+          "name": "Munsoned",
+          "necessary": 56536767,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 11476483,
+            "46.378": 7499550,
+            "46.379": 7535550,
+            "46.380": 12966500,
+            "46.381": 7365630,
+            "46.382": 9693054
+          }
+        },
+        {
+          "name": "AJ die Beste",
+          "necessary": 47626269,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 5226163,
+            "46.378": 19287350,
+            "46.379": 5432400,
+            "46.380": 2405303,
+            "46.381": 9326130,
+            "46.382": 5948923
+          }
+        },
+        {
+          "name": "Bruna Laïs",
+          "necessary": 58014379,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 10235625,
+            "46.378": 10494550,
+            "46.379": 17136700,
+            "46.380": 12667234,
+            "46.381": 7480270,
+            "46.382": null
+          }
+        },
+        {
+          "name": "Königinnenreich",
+          "necessary": 63898751,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 8971639,
+            "46.378": 13957650,
+            "46.379": 14350350,
+            "46.380": 7230318,
+            "46.381": 9401970,
+            "46.382": 9986824
+          }
+        },
+        {
+          "name": "Dani Earth",
+          "necessary": 53635193,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 20177143,
+            "46.378": 5350000,
+            "46.379": 6644550,
+            "46.380": 17758500,
+            "46.381": 1530000,
+            "46.382": 2175000
+          }
+        },
+        {
+          "name": "Tomatofake",
+          "necessary": 77769613,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 11100303,
+            "46.378": 9764750,
+            "46.379": 15703900,
+            "46.380": 22949500,
+            "46.381": 14650410,
+            "46.382": 3600750
+          }
+        },
+        {
+          "name": "Lawima",
+          "necessary": 55500919,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 10244675,
+            "46.378": 11566900,
+            "46.379": 10096650,
+            "46.380": 9049105,
+            "46.381": 7330150,
+            "46.382": 7213439
+          }
+        },
+        {
+          "name": "0 AÇOUGUEIRO",
+          "necessary": 105729914,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 14795864,
+            "46.378": 13677500,
+            "46.379": 21089000,
+            "46.380": 36619472,
+            "46.381": 9831870,
+            "46.382": 9716208
+          }
+        },
+        {
           "name": "PunisherR93",
           "necessary": 37031603,
           "unnecessary": null,
@@ -11551,6 +11425,20 @@
           }
         },
         {
+          "name": "xJeeane",
+          "necessary": 87128295,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 17354375,
+            "46.378": 12564150,
+            "46.379": 13489000,
+            "46.380": 31451520,
+            "46.381": 8295450,
+            "46.382": 3973800
+          }
+        },
+        {
           "name": "Megalocasiadon",
           "necessary": 68015827,
           "unnecessary": null,
@@ -11562,6 +11450,104 @@
             "46.380": 9301210,
             "46.381": 11339220,
             "46.382": 5003943
+          }
+        },
+        {
+          "name": "Andressita MD",
+          "necessary": 74608247,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 10788826,
+            "46.378": 8591550,
+            "46.379": 11575500,
+            "46.380": 22250000,
+            "46.381": 11340070,
+            "46.382": 10062301
+          }
+        },
+        {
+          "name": "Jiintan",
+          "necessary": 48866906,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 8391756,
+            "46.378": 8718000,
+            "46.379": 7374600,
+            "46.380": 9185500,
+            "46.381": 10802350,
+            "46.382": 4394700
+          }
+        },
+        {
+          "name": "Yuna",
+          "necessary": 40544876,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 7555168,
+            "46.378": 5891250,
+            "46.379": 11338900,
+            "46.380": 9468258,
+            "46.381": 1230000,
+            "46.382": 5061300
+          }
+        },
+        {
+          "name": "Outerspace Chase",
+          "necessary": 56398223,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 13087500,
+            "46.378": 8274900,
+            "46.379": 10378600,
+            "46.380": 9898500,
+            "46.381": 5580750,
+            "46.382": 9177973
+          }
+        },
+        {
+          "name": "Lord Rembe",
+          "necessary": 73624430,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 8187548,
+            "46.378": 7714950,
+            "46.379": 15986700,
+            "46.380": 21212575,
+            "46.381": 11778100,
+            "46.382": 8744557
+          }
+        },
+        {
+          "name": "Sandboxman",
+          "necessary": 84031845,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 19739375,
+            "46.378": 8713750,
+            "46.379": 10411350,
+            "46.380": 24981000,
+            "46.381": 10403770,
+            "46.382": 9782600
+          }
+        },
+        {
+          "name": "Optimus Bob",
+          "necessary": 98993917,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 15197173,
+            "46.378": 11239800,
+            "46.379": 17902750,
+            "46.380": 39175563,
+            "46.381": 7711740,
+            "46.382": 7766891
           }
         },
         {
@@ -11607,31 +11593,45 @@
           }
         },
         {
-          "name": "Optimus Bob",
-          "necessary": 98993917,
+          "name": "Fred67290",
+          "necessary": 85545231,
           "unnecessary": null,
-          "verdict": "Necessary",
+          "verdict": "Needed more",
           "daily_scores": {
-            "46.377": 15197173,
-            "46.378": 11239800,
-            "46.379": 17902750,
-            "46.380": 39175563,
-            "46.381": 7711740,
-            "46.382": 7766891
+            "46.377": 28323563,
+            "46.378": 19029100,
+            "46.379": 10407900,
+            "46.380": 14495904,
+            "46.381": 9088050,
+            "46.382": 4200714
           }
         },
         {
-          "name": "0 AÇOUGUEIRO",
-          "necessary": 105729914,
+          "name": "SEKRETIK",
+          "necessary": 105104293,
           "unnecessary": null,
           "verdict": "Necessary",
           "daily_scores": {
-            "46.377": 14795864,
-            "46.378": 13677500,
-            "46.379": 21089000,
-            "46.380": 36619472,
-            "46.381": 9831870,
-            "46.382": 9716208
+            "46.377": 18323125,
+            "46.378": 16513100,
+            "46.379": 15698750,
+            "46.380": 38607500,
+            "46.381": 8389500,
+            "46.382": 7572318
+          }
+        },
+        {
+          "name": "JazzHandsThomas",
+          "necessary": 61205198,
+          "unnecessary": null,
+          "verdict": "Necessary",
+          "daily_scores": {
+            "46.377": 12673179,
+            "46.378": 9662800,
+            "46.379": 10269000,
+            "46.380": 10450000,
+            "46.381": 10653300,
+            "46.382": 7496919
           }
         },
         {
@@ -11649,87 +11649,87 @@
           }
         },
         {
-          "name": "BlackHeiX",
-          "necessary": 93564619,
+          "name": "MAJØR",
+          "necessary": 111872727,
           "unnecessary": null,
           "verdict": "Necessary",
           "daily_scores": {
-            "46.377": 19014459,
-            "46.378": 7345750,
-            "46.379": 19144350,
-            "46.380": 29561888,
-            "46.381": 8015520,
-            "46.382": 10482652
+            "46.377": 33861699,
+            "46.378": 16990300,
+            "46.379": 9615000,
+            "46.380": 31048815,
+            "46.381": 10240440,
+            "46.382": 10116473
           }
         },
         {
-          "name": "ReflexX",
-          "necessary": 37515939,
-          "unnecessary": null,
-          "verdict": "Needed more",
-          "daily_scores": {
-            "46.377": 1569375,
-            "46.378": null,
-            "46.379": 1995000,
-            "46.380": 11259000,
-            "46.381": 15072220,
-            "46.382": 7620344
-          }
-        },
-        {
-          "name": "Munsoned",
-          "necessary": 56536767,
+          "name": "Lover Of Manquaca",
+          "necessary": 69356013,
           "unnecessary": null,
           "verdict": "Necessary",
           "daily_scores": {
-            "46.377": 11476483,
-            "46.378": 7499550,
-            "46.379": 7535550,
-            "46.380": 12966500,
-            "46.381": 7365630,
-            "46.382": 9693054
+            "46.377": 35431691,
+            "46.378": 9340000,
+            "46.379": null,
+            "46.380": 8648920,
+            "46.381": 8068000,
+            "46.382": 7867402
           }
         },
         {
-          "name": "Königinnenreich",
-          "necessary": 63898751,
+          "name": "Southwest01",
+          "necessary": 84450937,
           "unnecessary": null,
           "verdict": "Necessary",
           "daily_scores": {
-            "46.377": 8971639,
-            "46.378": 13957650,
-            "46.379": 14350350,
-            "46.380": 7230318,
-            "46.381": 9401970,
-            "46.382": 9986824
+            "46.377": 26073917,
+            "46.378": 9351550,
+            "46.379": 20290600,
+            "46.380": 9007483,
+            "46.381": 9501270,
+            "46.382": 10226117
           }
         },
         {
-          "name": "Tomatofake",
-          "necessary": 77769613,
+          "name": "Mr Xanor",
+          "necessary": 88477641,
           "unnecessary": null,
           "verdict": "Needed more",
           "daily_scores": {
-            "46.377": 11100303,
-            "46.378": 9764750,
-            "46.379": 15703900,
-            "46.380": 22949500,
-            "46.381": 14650410,
-            "46.382": 3600750
+            "46.377": 34677715,
+            "46.378": 7227100,
+            "46.379": 11520150,
+            "46.380": 24412816,
+            "46.381": 8164860,
+            "46.382": 2475000
           }
         },
         {
-          "name": "Yuna",
-          "necessary": 40544876,
+          "name": "iamJazzyy",
+          "necessary": 58903066,
           "unnecessary": null,
           "verdict": "Needed more",
           "daily_scores": {
-            "46.377": 7555168,
-            "46.378": 5891250,
-            "46.379": 11338900,
-            "46.380": 9468258,
-            "46.381": 1230000,
-            "46.382": 5061300
+            "46.377": 11295000,
+            "46.378": 17932850,
+            "46.379": 4344000,
+            "46.380": 11652026,
+            "46.381": 10679190,
+            "46.382": 3000000
+          }
+        },
+        {
+          "name": "jhonkarther",
+          "necessary": 59905615,
+          "unnecessary": null,
+          "verdict": "Needed more",
+          "daily_scores": {
+            "46.377": 19892049,
+            "46.378": 13068300,
+            "46.379": 10046050,
+            "46.380": 2324105,
+            "46.381": 6860130,
+            "46.382": 7714981
           }
         }
       ]
@@ -13292,7 +13292,7 @@
             "2026-KW48": null,
             "2026-KW49": 15590599,
             "2026-KW50": 15674024,
-            "2026-KW51": null,
+            "2026-KW51": 16205055,
             "2026-KW52": 17815912
           }
         },
@@ -14636,6 +14636,21 @@
           }
         },
         {
+          "name": "EXPERT1",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 0
+          }
+        },
+        {
           "name": "LaLaLanD",
           "latest": 0,
           "weekly_avg": 0,
@@ -14652,21 +14667,6 @@
         },
         {
           "name": "Jazzcat78",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
-          "name": "EXPERT1",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -14831,6 +14831,21 @@
           }
         },
         {
+          "name": "Diniz Infaaaa",
+          "latest": 3100,
+          "weekly_avg": 1488,
+          "values": {
+            "2026-12-26": 3100,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 2850,
+            "2026-12-20": 2800,
+            "2026-12-19": 3650,
+            "2026-12-18": 0,
+            "2026-12-17": 1750
+          }
+        },
+        {
           "name": "jacknnn2",
           "latest": 3100,
           "weekly_avg": 775,
@@ -14861,18 +14876,18 @@
           }
         },
         {
-          "name": "Diniz Infaaaa",
-          "latest": 3100,
-          "weekly_avg": 1488,
+          "name": "Random Attacks",
+          "latest": 0,
+          "weekly_avg": 0,
           "values": {
-            "2026-12-26": 3100,
+            "2026-12-26": 0,
             "2026-12-25": 0,
             "2026-12-24": 0,
-            "2026-12-22": 2850,
-            "2026-12-20": 2800,
-            "2026-12-19": 3650,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
             "2026-12-18": 0,
-            "2026-12-17": 1750
+            "2026-12-17": 0
           }
         },
         {
@@ -14888,21 +14903,6 @@
             "2026-12-19": 4150,
             "2026-12-18": 5150,
             "2026-12-17": 4450
-          }
-        },
-        {
-          "name": "Random Attacks",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
           }
         },
         {
@@ -14951,18 +14951,18 @@
           }
         },
         {
-          "name": "Xx RvE Xx",
-          "latest": 0,
-          "weekly_avg": 0,
+          "name": "Everton 123456",
+          "latest": 2900,
+          "weekly_avg": 1550,
           "values": {
-            "2026-12-26": 0,
+            "2026-12-26": 2900,
             "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
+            "2026-12-24": 1950,
+            "2026-12-22": 1350,
             "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 2900
+            "2026-12-19": 1400,
+            "2026-12-18": 3050,
+            "2026-12-17": 700
           }
         },
         {
@@ -14981,6 +14981,21 @@
           }
         },
         {
+          "name": "Xx RvE Xx",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 2900
+          }
+        },
+        {
           "name": "Dani Earth",
           "latest": 0,
           "weekly_avg": 725,
@@ -14996,18 +15011,18 @@
           }
         },
         {
-          "name": "Everton 123456",
-          "latest": 2900,
-          "weekly_avg": 1550,
+          "name": "Rico 2026",
+          "latest": 0,
+          "weekly_avg": 0,
           "values": {
-            "2026-12-26": 2900,
+            "2026-12-26": 0,
             "2026-12-25": 0,
-            "2026-12-24": 1950,
-            "2026-12-22": 1350,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
             "2026-12-20": 0,
-            "2026-12-19": 1400,
-            "2026-12-18": 3050,
-            "2026-12-17": 700
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 0
           }
         },
         {
@@ -15041,18 +15056,18 @@
           }
         },
         {
-          "name": "Rico 2026",
-          "latest": 0,
-          "weekly_avg": 0,
+          "name": "Itamar1130",
+          "latest": 2800,
+          "weekly_avg": 1775,
           "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
+            "2026-12-26": 2800,
+            "2026-12-25": 2900,
+            "2026-12-24": 1400,
             "2026-12-22": 0,
             "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
+            "2026-12-19": 3350,
+            "2026-12-18": 2800,
+            "2026-12-17": 1750
           }
         },
         {
@@ -15086,21 +15101,6 @@
           }
         },
         {
-          "name": "Itamar1130",
-          "latest": 2800,
-          "weekly_avg": 1775,
-          "values": {
-            "2026-12-26": 2800,
-            "2026-12-25": 2900,
-            "2026-12-24": 1400,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 3350,
-            "2026-12-18": 2800,
-            "2026-12-17": 1750
-          }
-        },
-        {
           "name": "Yuna",
           "latest": 0,
           "weekly_avg": 0,
@@ -15131,21 +15131,6 @@
           }
         },
         {
-          "name": "Outerspace Chase",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 2700
-          }
-        },
-        {
           "name": "Gabi Vampira",
           "latest": 2700,
           "weekly_avg": 1088,
@@ -15158,6 +15143,21 @@
             "2026-12-19": 0,
             "2026-12-18": 0,
             "2026-12-17": 0
+          }
+        },
+        {
+          "name": "Outerspace Chase",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 2700
           }
         },
         {
@@ -15191,21 +15191,6 @@
           }
         },
         {
-          "name": "Southwest01",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
           "name": "0 AÇOUGUEIRO",
           "latest": 2600,
           "weekly_avg": 2000,
@@ -15218,6 +15203,21 @@
             "2026-12-19": 3400,
             "2026-12-18": 2950,
             "2026-12-17": 3150
+          }
+        },
+        {
+          "name": "Southwest01",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 0
           }
         },
         {
@@ -15237,21 +15237,6 @@
         },
         {
           "name": "Relapse94",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
-          "name": "Heelraiser",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15296,12 +15281,27 @@
           }
         },
         {
-          "name": "JazzHandsThomas",
+          "name": "Heelraiser",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
             "2026-12-26": 0,
             "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 0
+          }
+        },
+        {
+          "name": "Juliani86",
+          "latest": 0,
+          "weekly_avg": 612,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 2450,
             "2026-12-24": 0,
             "2026-12-22": 0,
             "2026-12-20": 0,
@@ -15341,22 +15341,7 @@
           }
         },
         {
-          "name": "Juliani86",
-          "latest": 0,
-          "weekly_avg": 612,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 2450,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
-          "name": "СТРАННИК",
+          "name": "JazzHandsThomas",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15382,6 +15367,21 @@
             "2026-12-20": 0,
             "2026-12-19": 0,
             "2026-12-18": 2050,
+            "2026-12-17": 0
+          }
+        },
+        {
+          "name": "СТРАННИК",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
             "2026-12-17": 0
           }
         },
@@ -15521,21 +15521,6 @@
           }
         },
         {
-          "name": "NocBerserk",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 1800
-          }
-        },
-        {
           "name": "Gubalibre",
           "latest": 0,
           "weekly_avg": 0,
@@ -15548,6 +15533,21 @@
             "2026-12-19": 1800,
             "2026-12-18": 2400,
             "2026-12-17": 0
+          }
+        },
+        {
+          "name": "NocBerserk",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 1800
           }
         },
         {
@@ -15581,21 +15581,6 @@
           }
         },
         {
-          "name": "Baby Bax Baba Bax",
-          "latest": 0,
-          "weekly_avg": 412,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 1650,
-            "2026-12-20": 0,
-            "2026-12-19": 0,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
           "name": "Alex000392",
           "latest": 0,
           "weekly_avg": 1138,
@@ -15608,6 +15593,21 @@
             "2026-12-19": 2200,
             "2026-12-18": 1050,
             "2026-12-17": 300
+          }
+        },
+        {
+          "name": "Baby Bax Baba Bax",
+          "latest": 0,
+          "weekly_avg": 412,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 1650,
+            "2026-12-20": 0,
+            "2026-12-19": 0,
+            "2026-12-18": 0,
+            "2026-12-17": 0
           }
         },
         {
@@ -15716,7 +15716,7 @@
           }
         },
         {
-          "name": "Tomatofake",
+          "name": "ReflexX",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15731,7 +15731,7 @@
           }
         },
         {
-          "name": "ReflexX",
+          "name": "Tomatofake",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15761,21 +15761,6 @@
           }
         },
         {
-          "name": "Ougat",
-          "latest": 1250,
-          "weekly_avg": 1862,
-          "values": {
-            "2026-12-26": 1250,
-            "2026-12-25": 6200,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 550,
-            "2026-12-18": 1200,
-            "2026-12-17": 0
-          }
-        },
-        {
           "name": "User1904",
           "latest": 0,
           "weekly_avg": 0,
@@ -15791,7 +15776,22 @@
           }
         },
         {
-          "name": "Noxnanni",
+          "name": "Ougat",
+          "latest": 1250,
+          "weekly_avg": 1862,
+          "values": {
+            "2026-12-26": 1250,
+            "2026-12-25": 6200,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 550,
+            "2026-12-18": 1200,
+            "2026-12-17": 0
+          }
+        },
+        {
+          "name": "Filippos4Paok",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15806,7 +15806,7 @@
           }
         },
         {
-          "name": "Filippos4Paok",
+          "name": "Noxnanni",
           "latest": 0,
           "weekly_avg": 0,
           "values": {
@@ -15851,21 +15851,6 @@
           }
         },
         {
-          "name": "Erdbeermarmelade",
-          "latest": 0,
-          "weekly_avg": 0,
-          "values": {
-            "2026-12-26": 0,
-            "2026-12-25": 0,
-            "2026-12-24": 0,
-            "2026-12-22": 0,
-            "2026-12-20": 0,
-            "2026-12-19": 1000,
-            "2026-12-18": 0,
-            "2026-12-17": 0
-          }
-        },
-        {
           "name": "Cmdr William T Riker",
           "latest": 0,
           "weekly_avg": 562,
@@ -15878,6 +15863,21 @@
             "2026-12-19": 1550,
             "2026-12-18": 900,
             "2026-12-17": 700
+          }
+        },
+        {
+          "name": "Erdbeermarmelade",
+          "latest": 0,
+          "weekly_avg": 0,
+          "values": {
+            "2026-12-26": 0,
+            "2026-12-25": 0,
+            "2026-12-24": 0,
+            "2026-12-22": 0,
+            "2026-12-20": 0,
+            "2026-12-19": 1000,
+            "2026-12-18": 0,
+            "2026-12-17": 0
           }
         },
         {
@@ -20412,11 +20412,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-28T12:35:31Z",
-  "stand_berlin": "28.12.2026, 13:35",
+  "generated_at": "2026-12-28T13:48:41Z",
+  "stand_berlin": "28.12.2026, 14:48",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-28T12:35:31",
+  "snapshot": "2026-12-28T13:48:41",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20675,13 +20675,13 @@
     },
     {
       "date": "2026-12-28",
-      "avg": 0.424,
+      "avg": 0.4227,
       "n": 100,
       "source": "live"
     }
   ],
   "presence": {
-    "as_of": "2026-12-28T13:35:37+01:00",
+    "as_of": "2026-12-28T14:48:46+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-27",
