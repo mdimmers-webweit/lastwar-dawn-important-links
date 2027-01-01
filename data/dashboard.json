@@ -19934,11 +19934,11 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T05:22:22Z",
-  "stand_berlin": "31.12.2026, 06:22",
+  "generated_at": "2027-01-01T00:09:20Z",
+  "stand_berlin": "01.01.2027, 01:09",
   "source": "google_sheets",
   "source_file": "DawN - Base + Tabs (live)",
-  "snapshot": "2026-12-31T05:22:22",
+  "snapshot": "2027-01-01T00:09:20",
   "links": {
     "title": "DawN",
     "tagline": "Important links",
@@ -20203,139 +20203,18 @@
     }
   ],
   "presence": {
-    "as_of": "2026-12-31T06:22:28+01:00",
+    "as_of": "2027-01-01T01:11:27+01:00",
     "offline_flag_hours": 8,
     "online": {
       "date": "2026-12-31",
-      "sampled": 70,
+      "sampled": 71,
       "offline": [
         {
-          "name": "Xx RvE Xx",
+          "name": "SEKRETIK",
           "hours_offline": 15.0
-        },
-        {
-          "name": "Alex000392",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Cmdr William T Riker",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "damboddambod",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "DesertSniper",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Diniz Infaaaa",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Fred67290",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Itamar1130",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Jiintan",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Marc vinny25",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Megalocasiadon",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Munsoned",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "NocBerserk",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Noxnanni",
-          "hours_offline": 11.0
-        },
-        {
-          "name": "Omori UG)>",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Omori ⵡⴰⴷ",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Ougat",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Outerspace Chase",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "rePlay",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Ringwraiths",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "Sandboxman",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "WT1110",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "xxxJOCHARUIxxx",
-          "hours_offline": 11.0,
-          "inferred": true
-        },
-        {
-          "name": "PunisherR93",
-          "hours_offline": 10.0
-        },
-        {
-          "name": "iamJazzyy",
-          "hours_offline": 9.0
-        },
-        {
-          "name": "Lawima",
-          "hours_offline": 9.0
         }
       ],
-      "offline_count": 26
+      "offline_count": 1
     },
     "gifts": {
       "date": "2026-12-31",
@@ -20648,13 +20527,19 @@
     "absences": {
       "threshold_hours": 8,
       "iso_week": "2026-W53",
-      "snapshots": 5,
+      "snapshots": 6,
       "per_member": [
         {
           "name": "Ougat",
           "count": 3,
           "max_hours": 20.6,
           "max_hours_lower_bound": true
+        },
+        {
+          "name": "SEKRETIK",
+          "count": 3,
+          "max_hours": 15.0,
+          "max_hours_lower_bound": false
         },
         {
           "name": "Fred67290",
@@ -20697,12 +20582,6 @@
           "count": 2,
           "max_hours": 19.7,
           "max_hours_lower_bound": true
-        },
-        {
-          "name": "SEKRETIK",
-          "count": 2,
-          "max_hours": 15.0,
-          "max_hours_lower_bound": false
         },
         {
           "name": "Xx RvE Xx",
@@ -21005,9 +20884,9 @@
           "max_hours_lower_bound": true
         }
       ],
-      "week_total": 76,
+      "week_total": 77,
       "rejected_readings": 348,
-      "vs_cycle_total": 76,
+      "vs_cycle_total": 77,
       "vs_cycle_note": "current_iso_week"
     }
   }
